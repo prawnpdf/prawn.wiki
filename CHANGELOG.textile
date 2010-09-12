@@ -50,11 +50,12 @@ _In prawn-core:_
 <i>In prawn-layout:</i>
 
 * As previously mentioned, prawn-layout now includes padded_box, lazy_bounding_box, header, and footer
+* Hash syntax for cells now supports any key that Cell.new supports.
 * Merged prawn-grid, a tool for doing <a href="http://tinyurl.com/mg7j2t">grid based layouts</a>. (Andrew O'Brien)
 * Fix a bug involving colspan width calculations (Jesús GS)
 * Allow font_style to be set on individual cells, and properly handle font size changes: (Sean Kirby)
 * Add License files to repository
-* Other minor cleanups
+* Other minor cleanups (Łukasz Piestrzeniewicz)
 
 _In prawn-format_
 
