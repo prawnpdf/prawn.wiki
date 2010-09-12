@@ -31,10 +31,11 @@ h3. Installing Dependencies
 
 Prawn requires the pdf/reader library, which in turn has a dependency on Ascii85, so you'll need to install it:<pre>  $ gem install pdf-reader</pre>
 
-Or, use this in environment.rb: <code>
+Or, use this in environment.rb: 
+<pre>
   config.gem "pdf-reader", :lib => "pdf/reader"
   config.gem "Ascii85", :lib => "ascii85"
-</code>
+</pre>
 
 Then run:
 <pre> 
