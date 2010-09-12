@@ -12,4 +12,8 @@ We maintain two mainline branches meant for public consumption, *stable* and *ma
 
 The *stable* branch is designed to not change, and represents whatever the current official stable version of Prawn is, with potentially some additional bug fixes and cleanup that hasn't made it out to a tagged or gem packaged release yet.   So if you are interested in using Prawn in production despite our warnings not to, this is the branch you should be tracking.  You are of course, responsible for being aware of when a new major release happens, so that you can lock to a particular revision or gem version so that API changes don't affect you.
 
+The *master* branch is Prawn's bleeding edge, and will always represent the codebase you can expect to evolve into the _next_ major release of Prawn.  Here, we pay absolutely no attention to API changes, and may break things without warning.   Generally speaking, we won't check purely experimental code into *master*, and we try to prevent the build from breaking.   This means you can certainly make use of it if you're particularly vigilant, but should be prepared for turbulence.
+
+Every time there is a new major release, *master* gets merged into *stable*, and then the process repeats from there.
+
 h3. Release numbering / time frame
