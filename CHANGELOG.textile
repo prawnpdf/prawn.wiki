@@ -1,5 +1,7 @@
 Please be sure to read through these changes carefully when migrating between versions of Prawn, and "let us know":http://groups.google.com/group/prawn-ruby if you run into any problems or find something missing from these notes.
 
+These notes are for our end user, gem based releases.  If you're interested in what's going on in our git-based development snapshots, check out "http://wiki.github.com/sandal/prawn/changelog-dev":CHANGELOG-DEV , but understand that you should use that code at your own risk.
+
 h2. Prawn 0.8.4: 2010-02-24
 
 _(NOTE: 0.8.1-3 were gem packaging errors, please ignore these, as 0.8.4 is the first major 0.8 based release)_
