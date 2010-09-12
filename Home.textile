@@ -1,1 +1,1 @@
-Welcome to the prawn wiki!
+[[http://github.com/sandal/prawn/tree/master/examples]]
