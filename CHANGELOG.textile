@@ -46,7 +46,7 @@ _In prawn-core:_
 
 * We now have support for PDF outlines.  This produces a nested index that appears alongside the PDF in supported viewers.  (Jonathan Greenberg)
 
-<pre>
+```ruby
     Prawn::Document.generate(outlined document) do
       text "Page 1. This is the first Chapter. "
       start_new_page
@@ -59,7 +59,7 @@ _In prawn-core:_
         end
      end
   end
-</pre>
+```
 
 There are a number of ways to add sections and page indexes, so be sure to check out the rest of the examples as well as the documentation for Prawn::Outline.  
 
@@ -67,7 +67,7 @@ There are a number of ways to add sections and page indexes, so be sure to check
 
 * Added :origin option to scale and rotate.   (Daniel Nelson)
 
-<pre>
+```ruby
    x      = 300
    y      = 300
    width  = 150
@@ -77,7 +77,7 @@ There are a number of ways to add sections and page indexes, so be sure to check
    pdf.rotate(angle, :origin => [x, y]) do
      pdf.stroke_rectangle([x, y], width, height)
    end
-</pre>
+```
 
 For those who understand matrix transformations at the PDF level, there is also a low level transformation_matrix() call that is a direct wrapper on the "cm" operator.  
 
@@ -85,11 +85,11 @@ For those who understand matrix transformations at the PDF level, there is also 
 
 * repeat() now works with dynamic content  (Jonathan Greenberg)  
 
-<pre>
+```ruby
   repeat(:all, :dynamic => true) do
     draw_text page_number, :at => [500, 0]
   end
-</pre>
+```
 
 Note that :dynamic => true should only be used when the content in the block changes from page to page.  Static repeaters (the default) are far more efficient due to their use of PDF XObjects.
 
@@ -241,7 +241,7 @@ Brad Ediger's "prawn-security":http://github.com/madriska/prawn-security extensi
 
 Example:
 
-<pre>
+```ruby
   require "prawn"
   require "prawn/security"  
 
@@ -250,7 +250,7 @@ Example:
     encrypt_document :user_password => 'foo', :owner_password => 'bar',
       :permissions => { :print_document => false }
   end
-</pre>
+```
 
 
 h3. Changed since 0.5.1:
