@@ -16,6 +16,8 @@ We have made a lot of decisions in this cycle, in the hopes that we can see a Pr
 
 * After conducting a vote amongst contributors and considering the options, we plan to stick with y=0 being at the bottom of the document for the foreseeable future.  I understand that many folks would prefer things to be done the other way around, but we feel like making this change will create more problems than it solves.   We will however, look at creating higher level APIs to solve some of the warts that result from this convention.
 
+* We plan to release Prawn 1.0 some time  in Q2 2010.  Soft feature freeze will happen no later than April 1st, 2010 with a hard freeze about 1 month before 1.0's release.   More details will come soon.
+
 
 
 
