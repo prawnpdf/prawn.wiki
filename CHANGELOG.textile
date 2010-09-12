@@ -26,7 +26,7 @@ h3. Changed Since 0.6.3
 
 _ In prawn/core: _
 
-* The :kerning option for documents was previously only capable of disabling kerning.  It is now possible to attempt to force kerning via :kerning => true
+* The <tt>:kerning</tt> option for documents was previously only capable of disabling kerning.  It is now possible to attempt to force kerning via <tt>:kerning => true</tt>
 
 Support for prawn/format is dropped.
 
