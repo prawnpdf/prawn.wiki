@@ -37,7 +37,11 @@ _No user facing changes to prawn-layout or prawn-security_
 
 h3. Features / Fixes / Cleanup
 
+_In prawn-core:_
+
 * Fixed yet another encoding issue with AFM fonts (Daniel Nelson)
+
+_No significant changes to prawn-layout or prawn-security_
 
 h2. Prawn 0.7.2: 2010-01-31
 
