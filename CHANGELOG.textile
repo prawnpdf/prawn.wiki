@@ -76,7 +76,7 @@ There are a number of ways to add sections and page indexes, so be sure to check
 
 For those who understand matrix transformations at the PDF level, there is also a low level transformation_matrix() call that is a direct wrapper on the "cm" operator.  
 
-* It is now possible to rotate text boxes.  See the :rotation and :rotate_around options.  (Daniel Nelson)
+* It is now possible to rotate text boxes.  See the :rotate and :rotate_around options.  (Daniel Nelson)
 
 * repeat() now works with dynamic content  (Jonathan Greenberg)  
 
