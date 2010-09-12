@@ -2,7 +2,7 @@ In the past, Prawn's release cycle was not well defined.  However, this has chan
 
 h3. Git Branches
 
-We maintain two mainline branches meant for public consumption, *stable* and *master*.
+We maintain three mainline branches meant for public consumption, *0-8-stable*, *stable* and *master*. 
 
 The *stable* branch is designed to not change, and represents whatever the current official stable version of Prawn is, with potentially some additional bug fixes and cleanup that hasn't made it out to a tagged or gem packaged release yet.   So if you are interested in using Prawn in production despite our warnings not to, this is the branch you should be tracking.  You are of course, responsible for being aware of when a new major release happens, so that you can lock to a particular revision or gem version so that API changes don't affect you.
 
