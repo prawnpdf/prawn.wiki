@@ -35,8 +35,8 @@ h3. Features / Fixes / Cleanup
 _In prawn/core:_
 
 * Vertical text alignment now supported via the <tt>:valign</tt> option [Daniel Nelson]
-* Added a document option :optimize_objects, that reduces the amount of PDF objects in output at the expense of rendering time [Brad Ediger]
-* Added on_page_create() hook to document, see examples/general/context_sensitive_headers.rb for details [Lenny Marks]
+* Added a document option <tt>:optimize_objects</tt>, that reduces the amount of PDF objects in output at the expense of rendering time [Brad Ediger]
+* Added <tt>on_page_create()</tt> hook to document, see _examples/general/context_sensitive_headers.rb_ for details [Lenny Marks]
 * Refactored color setting code  [Wojciech Piekutowski] 
 * Minor fixes to transaction support [Brad Ediger]
 
