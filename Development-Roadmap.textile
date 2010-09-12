@@ -1,3 +1,5 @@
+h2. NOTE: THIS DOCUMENT IS CURRENTLY OUT OF DATE.  WE WILL HAVE AN UPDATED AND OFFICIAL ROADMAP SET IN PLACE BY APRIL 15th, 2010.
+
 Prawn is currently alpha software edging towards beta.
 
 It's not production ready, and unless you're willing to keep up with the latest changes in the source, you might want to wait until after an official 1.0 release to work with it.  That said, if you're interested in helping out or knowing what's left to be done, this is the document for you.
