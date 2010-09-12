@@ -128,3 +128,7 @@ _In prawn-core:_
 _In prawn-format_
 
 * External links now supported (Phil Morris)
+
+_In prawn-security_
+
+* Birthday!
