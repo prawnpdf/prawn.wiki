@@ -6,7 +6,7 @@ This is a bug fix release that fixes issues with some of the new features in Pra
 
 h3. General Information
 
-With this release, we welcome Daniel Nelson as a core committer to Prawn.  Though most of the heavily lifting on Prawn is primarily done by our casual contributors, we need a couple people upstream to keep things organized and provide us with a bus-factor greater than 1.  Based on his recent work and expected things to come, we're glad to have Daniel join us.  
+With this release, we welcome Daniel Nelson as a core committer to Prawn.  Though most of the heavy lifting on Prawn is primarily done by our casual contributors, we need a couple people upstream to keep things organized and provide us with a bus-factor greater than 1.  Based on his recent work and expected things to come, we're glad to have Daniel join us.  
 
 Updated core committer list: Gregory Brown, Brad Ediger, James Healy, Daniel Nelson  (Jamis Buck has retired)
 
@@ -17,6 +17,12 @@ This is a major release that includes many new features, fixes, and overall chan
 h3. General Information
 
 Brad Ediger's "prawn-security":http://github.com/madriska/prawn-security extension is now an official part of Prawn, and has been added as a dependency to the prawn metagem.  This adds support for encryption, password protection, and permissions to Prawn.   
+
+h3. Bugfixes since 0.6.1
+
+_All changes were to prawn-core_
+
+
 
 Example:
 
