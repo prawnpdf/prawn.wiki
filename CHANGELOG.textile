@@ -4,8 +4,22 @@ h2. Prawn 0.5.1  : 2009-09-22
 
 This is a major release that includes many new features, fixes, and overall changes.  Prawn 0.4 users should look to upgrade to Prawn 0.5 as soon as possible, as Prawn 0.4 is no longer officially supported.
 
+Note that our bug trackers have moved from lighthouse, and are now on Github:
+   core: "http://github.com/sandal/prawn/issues":http://github.com/sandal/prawn/issues
+   layout: "http://github.com/sandal/prawn-layout/issues":http://github.com/sandal/prawn-layout/issues
+   format: "http://github.com/sandal/prawn-format/issues":http://github.com/sandal/prawn-format/issues
+
+Also note that Jamis Buck has retired as a Prawn core developer, so the new home for prawn-format is:
+http://github.com/sandal/prawn-format
+
 h3. Removed since 0.4.1:
+
+_In prawn-core:_
 
 h3. Changed since 0.4.1:
 
+_In prawn-core:_
+
 h3. New Features
+
+_In prawn-core:_
