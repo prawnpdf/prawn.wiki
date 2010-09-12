@@ -2,7 +2,7 @@ Please be sure to read through these changes carefully when migrating between ve
 
 h2. Prawn 0.5.1  : 2009-09-22
 
-This is a major release that includes many new features, fixes, and overall changes.
+This is a major release that includes many new features, fixes, and overall changes.  This release replaces 0.4.1 as the current stable version of Prawn to be used in production environments.
 
 h3. Removed since 0.4.1:
 
