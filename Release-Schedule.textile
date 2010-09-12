@@ -4,7 +4,9 @@ h3. Git Branches
 
 We maintain three mainline branches meant for public consumption, *0-8-stable*, *stable* and *master*. 
 
-The *stable* branch is designed to not change, and represents whatever the current official stable version of Prawn is, with potentially some additional bug fixes and cleanup that hasn't made it out to a tagged or gem packaged release yet.   So if you are interested in using Prawn in production despite our warnings not to, this is the branch you should be tracking.  You are of course, responsible for being aware of when a new major release happens, so that you can lock to a particular revision or gem version so that API changes don't affect you.
+The *0-8-stable* branch is the Prawn 0.8 codebase, which is the final gem release of Prawn before its 1.0 release.  This branch will get bug fixes and cleanup, but will not deviate at all from the existing 0.8 API, and will see no feature additions.  This is the branch you want to use if you want the best shot at having reliable code in a production environment, but does not include some of the fancy features we've got in our stable development snapshots.
+
+The *stable* branch has historically been the branch we cut gem releases from in Prawn.  However, in preparation for 1.0 and in anticipation of major fluctuation, we will be doing git-only releases from the stable branch between now and 1.0.  The stable branch tracks the current development snapshot version (0.9 as of 2010.03.28), and will only change when a new major release is made.   We encourage contributors, testers, and those who need some of our newer, more advanced features to use this branch, and we will do our best to make it suitable for day to day work.  But for those who might be frustrated by major changes on a monthly basis, it'd be best to lock against *0-8-stable* instead.
 
 The *master* branch is Prawn's bleeding edge, and will always represent the codebase you can expect to evolve into the _next_ major release of Prawn.  Here, we pay absolutely no attention to API changes, and may break things without warning.   Generally speaking, we won't check purely experimental code into *master*, and we try to prevent the build from breaking.   This means you can certainly make use of it if you're particularly vigilant, but should be prepared for turbulence.
 
@@ -13,6 +15,11 @@ Every time there is a new major release, *master* gets merged into *stable*, and
 h3. Release numbering / time frame
 
 Since Prawn 0.5.1, our releases have been calendar-time based rather than feature milestone based.  We hope this rolling release cycle will make Prawn releases smaller and more manageable for users.  We plan to use "Semantic Versioning":http://semver.org/ by 1.0, but for now, the following conventions apply.
+
+h4. Releases are git-only until 1.0
+
+If you need to run Prawn as a gem and want to use a supported version, use the latest 0.8.x release via rubygems.org
+Otherwise, you're expected to configure Prawn manually or build a gem from source for 0.9+ up until 1.0.   We know this might be an inconvenience for some of our users, and we will resume regular gem releases after 1.0.
 
 h4. Bleeding edge code is numbered 0.k.0 (e.g. 0.8.0, ...)
 
