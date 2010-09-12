@@ -2,15 +2,16 @@ Prawn is currently alpha software edging towards beta.
 
 It's not production ready, and unless you're willing to keep up with the latest changes in the source, you might want to wait until after an official 1.0 release to work with it.  That said, if you're interested in helping out or knowing what's left to be done, this is the document for you.
 
-h2. Prawn's components.
+h2. Prawn's Components.
 
 Currently, Prawn is made up of three components:  *prawn-core*, *prawn-format*, and *prawn-layout*.
 We have also broken our TTF support out into its own package *ttfunk*, but this can be considered part of *prawn-core*.  In addition to these three components, we'll be adding a 4th before 1.0, called *prawn-security* that handles document encryption and password protection.   
 
 All of these components will get installed for you when you do:  @gem install prawn@
 
-
 There are also two third party extensions: Prawnto (for rails support), and prawn-fast-png (for linking to RMagick).  While we find both of these projects excellent, they are not officially maintained by the Prawn developers, and therefore aren't part of our development roadmap.
+
+_Our expectations for Prawn 1.0 are that prawn-core will be very stable and capable.  Our other components may still continue to evolve after the 1.0 release, but will have a baseline level of functionality for everyday PDF needs.  But it is important to remember the main goal of this project is to provide a solid foundation for low level PDF work, *not* to make every PDF reporting task easy out of the box._
 
 h2. Release Schedule
 
