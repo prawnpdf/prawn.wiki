@@ -1,1 +1,1 @@
-[exampes]http://github.com/sandal/prawn/tree/master/examples
+[[http://github.com/sandal/prawn/tree/master/examples]] is a good spot to look for examples.
