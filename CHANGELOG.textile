@@ -22,7 +22,7 @@ Prawn is currently under heavy flux due to our attempts to identify and lock dow
 
 h3. Changed Since 0.7.2
 
-_in prawn-core_
+_In prawn-core:_
 
 * We now omit /Encoding from font dict for AFM symbol fonts. [Fixes an issue w. ZapfDigbats font] (Brad Ediger)
 * Replaced most page related methods on Prawn::Document with the Prawn::Core::Page object (Gregory Brown)
@@ -32,6 +32,8 @@ _in prawn-core_
 * PDF version is raised to 1.4 when PNG images are included w. alpha channels. (Brad Ediger)
 * You can no longer provide :at to the text() method.  Instead, you will want to use draw_text() or text_box() if you need control over positioning. (Daniel Nelson) --- *_This one will probably break your code, so pay attention!_*
 * Prawn::ObjectStore is now Prawn::Core::ObjectStore (Gregory Brown)
+
+_No user facing changes to prawn-layout or prawn-security_
 
 h3. Features / Fixes / Cleanup
 
