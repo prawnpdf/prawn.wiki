@@ -36,30 +36,16 @@ h3. Policies:
     * We will support the latest point release and the one preceeding it, giving users a little bit more time
       to migrate than we have afforded in the past.
 
+h3.  Approved Changes
 
-Timeline:
-
-Phase 1 (Before May 1st)
-
-Our current approach to handling coordinates and positioning sucks horribly.
-We are going to strip out all of our features for this task (bounding_box, span, column_box, etc), and rethink them from the ground up.
-This is a severe design flaw, and though it pains us to make such sweeping changes, we need to do it.
-
-Gregory will give 24 hours notice before attempting to work on this, and then freeze master until it is ready to merge.
-We'll do what we can to make this a quick transition.
-
-Phase 2: Sprinting towards 1.0 (May 1st - June 15th)
-
-By May 1st we'll have our initial 1.0 defect and feature list clearly lined up in the github tracker.
-In order for a ticket to have a 1.0 label assigned to it, it needs the following:
+All issues with a 1.0 tag have been approved by the core team, and contain the following information:
 
     * A status label.  Can be:  blocker, important, would_be_nice
     * A type label.   Can be: defect, chore, feature
-    * If it is a feature, it needs an implementer and a sponsor.  The implementer can be anyone
+    * If it is a feature, it has an implementer and a sponsor.  The implementer can be anyone
       interested in contributing to Prawn, the sponsor is a core developer who will ensure
       proper code review and forward maintenance of any accepted features.
-    * If it is a defect, it needs a minimal test case or example that reproduces the problem.
-
+    * If it is a defect, it has a minimal test case or example that reproduces the problem.
 
 After May 1st, we will be closed for feature requests until the 1.0 release or until all other
 tickets are closed.  In order for a new non-trivial feature to be added, it will require unanimous
@@ -68,6 +54,8 @@ tickets are closed.  In order for a new non-trivial feature to be added, it will
 Defects that have not been resolved by June 15th will have their features removed from
 Prawn if the defect is sufficiently severe to warrant it.  If a fix is found during the lockdown
 period, these features can be reinstated.
+
+h3. Timeline
 
 Phase 3: Lock down, cleanup, speedup (June 15th to July 15th)
 
@@ -80,9 +68,10 @@ Phase 3: Lock down, cleanup, speedup (June 15th to July 15th)
 1.0:  On or around July 15th.
 
 
-Core Functionality for "Basic Documents":
 
-Prawn provides a high level system for accomplishing the following things:
+h3. Core Functionality for "Basic Documents":
+
+Throughout our refactoring and major revisions, certain features may be cut from Prawn.  However, we guarantee that the following featureset will be supported, and will tweak the roadmap as necessary to ensure that they are implemented and stable. 
 
 GENERAL:
 
@@ -95,7 +84,6 @@ GENERAL:
     * Ability to repeat a set of drawing and/or text operations across pages in a flexible and efficient way
     * Convenient measurement tools to allow you to enter coordinates in your units of choice.
 
-
 TEXT:
 
     * Support for any standard TTF fonts in UTF-8, with subsetting
@@ -106,7 +94,6 @@ TEXT:
     * Text wrapping with all your normal alignment options (:left, :right, :center, :justify)
     * Low level text positioning via absolute positioning
     * High level text positioning that handles overflow automatically (page flow, truncation, ellipses, ...)
-
 
 INLINE FORMATTING:
 
@@ -128,7 +115,6 @@ INLINE FORMATTING:
     * Callback
           o enables inline formatting to be extensible
 
-
 GRAPHICS:
 
     * Complete set of drawing primitives: lines, curves, rectangles, rounded rectangles, polygons,
@@ -143,7 +129,6 @@ GRAPHICS:
           o skew
           o transformation_matrix
 
-
 LAYOUT:
 
     * Grid layout: Define a grid on a page and draw relative to it.
@@ -154,7 +139,6 @@ LAYOUT:
           o Style individual columns / rows / cells arbitrarily: padding, width (min/max for autosize), height, border width/color, background color, font family/size/style, color, alignment, (other Text::Box options for text cells)
           o Place images, stamps, and arbitrary content inside table cells
           o Embed subtables within table cells
-
 
 SECURITY:
 
