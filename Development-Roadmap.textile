@@ -20,6 +20,22 @@ h3. Release numbering / time frame
 
 Releases from 0.5.1 forward will be time based rather than feature milestone based.  We hope this rolling release cycle will make Prawn releases smaller and more manageable for users.
 
+h4. New major releases come in the form of 0.k.1
+
+Prawn 0.5.1 will be a new major release.   It will break compatibility with Prawn 0.4, introducing many new features and other goodies.
+
+New releases will be done monthly, starting on 2009-09-15, and will represent everything currently in master that is stable enough for public release.  We will repeat this process until we feel we're ready for a 1.0 release.
+
+Since every new major release will add new stuff, potentially take away old stuff, and break API compatibility, be absolutely sure you read the release notes before an upgrade.
+
+h4. New minor releases come in the form of 0.k.j
+
+As we fix bugs in 0.5, you'll see releases like 0.5.1, 0.5.2, 0.5.3, etc.
+APIs will not change in minor releases, but you should still read the release notes to know what you're getting yourself into.
+
+So long as you don't depend on some buggy behavior, it should *always* be safe to upgrade from a 0.k.j release to a 0.k.j+1 release.
+The only notable exception is explained below (release candidates)
+
 h4. Release candidates come in the form 0.k.0.j
 
 _Here be dragons_
@@ -28,5 +44,4 @@ For example, the current version of Prawn at the time of writing is 0.5.0.1, mea
 
 Generally speaking, these snapshots are developer previews only and will hopefully be rare in the future (perhaps having one before the 1.0 release).   But these releases will not be tagged and are not officially supported, and API changes and feature add/removal can happen at will.
 
-
-h4. New major releases come in the form of 0.k.1
+If you accidentally install a release candidate gem, it should be fairly obvious because the gem will tell you upon install.   If you wish to avoid this entirely, just build against the *stable* branch in git, which after 0.5.1, will never contain pre-release code.
