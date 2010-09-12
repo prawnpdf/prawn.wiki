@@ -6,6 +6,15 @@ h2. Prawn 0.9.1: 2010-03-28 (IN DRAFT, IGNORE FOR NOW)
 
 This is a major release that includes many new features, fixes, and overall changes. The best place to go to get a sense of what has changed and what's new is directly to the examples distributed with the source.  The following notes list just some of the highlights in what has changed over the last several weeks.  
 
-* Prawn's code has been unified into a single git repository, with prawn-security and prawn-layout merged into what was previously known as prawn-core.  This means we've done away with the metagem.
+* Prawn's code has been unified into a single git repository, with prawn-security and prawn-layout merged into what was previously known as prawn-core.  This means we've done away with the metagem. (Brad Ediger)
 
-* We have created a new set of Prawn::Core::* tools that form the beginnings of our extension API.  This will help make writing code that manipulates low level features in Prawn much better.
+* We have created a new set of Prawn::Core::* tools that form the beginnings of our extension API.  This will help make writing code that manipulates low level features in Prawn much better.  (Daniel, Gregory, Brad)
+
+* We have reinstated our inline styling support, both in the form of an HTML-ish tag subset, and a lower level interface that lets you specify formatting explicitly for each segment of text.   We have support for bold, italic, underline, strikethrough, internal and external links, subscripts, superscripts, font type, size and color, among other things. (Daniel Nelson)
+
+For a practical example of using the new formatting system, have a look at Gregory's Jambalaya typesetter and its example code:
+http://github.com/madriska/jambalaya
+
+* We have now support for full justification of text and m17n-safe hyphenation. (Daniel Nelson)
+
+* We have a brand new table generation API that provides a much greater deal of control over rows and columns and individual cell styling.  We also now have support for nested tables.  The downside is that this code is very new, and is still missing some of the features that our Prawn 0.8 table code supported.  Rest assured, we plan to flesh out the missing bits long before our 1.0 release (Brad Ediger).
