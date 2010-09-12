@@ -16,3 +16,4 @@ h3. Third Party Extensions
 *  "Fictional Work TM Bundle":http://github.com/JEG2/fictional_work.tmbundle A TextMate Bundle demo that uses Prawn to turn plaintext into PDF
 * "prawn-oval-text":http://github.com/Bluejade/prawn-oval-text Render text into the shape of a circle or oval
 * "shapes":http://github.com/Bluejade/prawn-shapes Graphic extension for drawing shapes including arcs, pie slices, semi- and quarter-circles, stars and half-stars
+* "prawn-graph":http://github.com/HHRy/prawn-graph Extends Prawn to allow native support for drawing vector graphs and charts with no extra dependancies. Just pure PDF Vector Graphs.
