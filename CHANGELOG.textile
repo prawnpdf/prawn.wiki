@@ -22,7 +22,7 @@ _In prawn-layout:_
 
 * Tables should now work in column boxes [#7] (Brad Ediger)
 
-No changes were made to prawn-security
+No changes were made to *prawn-security*
 
 h2. Prawn 0.7.1: 2010-01-03
 
