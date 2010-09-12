@@ -8,7 +8,12 @@ h3. Bugfixes since 0.6.1
 
 _All changes were to prawn-core_
 
-
+* Stamped content no longer cut off when too close to document boundaries (Daniel Nelson)
+* Reopening pages no longer creates an invalid content length, so page numbering should now work (Brad Ediger)
+* Updated some copyright info (Brad Ediger)
+* Include procedure sets on every page for PDF <= 1.3 compatibility. (Brad Ediger)
+* Updated stamp example (Daniel Nelson)
+* create_stamp now is able to work prior to page creation (Daniel Nelson)
 
 h3. General Information
 
