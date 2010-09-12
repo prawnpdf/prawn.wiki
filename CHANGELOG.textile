@@ -12,7 +12,7 @@ Prawn is currently under heavy flux due to our attempts to identify and lock dow
 
 * We have not yet merged James Healy's templates branch, but this is only because we haven't had time to rebase it against all the core changes.  So if you've been waiting on this feature, we will hopefully get it into 0.9 for you.
 
-* We had planned to write up the necessary steps for getting *prawn-format* back into the fold, but because there is too much going on under the hood in Prawn, we're going to hold off on that.  The basic plan we have is to provide a low level API for doing inline styling in the near future (certainly before 1.0), and then encourage folks to rewrite prawn-format on top of that.  More news to come in a later release.
+* We had planned to write up the necessary steps for getting *prawn-format* back into the fold, but instead, we are working on a replacement that will be supported in core.  More details to come soon.
 
 * This is the last release that will use Gregory's legacy prawn-layout API (specifically tables).   Brad Ediger has been hard at work on a refactored version with a significantly different API, and we will merge that upstream within the next couple weeks.  When that happens, Brad will provide some notes on how to use the new code on the Prawn mailing list.
 
