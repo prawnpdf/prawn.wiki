@@ -22,6 +22,8 @@ Prawn is currently under heavy flux due to our attempts to identify and lock dow
 
 h3. Changed Since 0.7.2
 
+_in prawn-core_
+
 * We now omit /Encoding from font dict for AFM symbol fonts. [Fixes an issue w. ZapfDigbats font] (Brad Ediger)
 * Replaced most page related methods on Prawn::Document with the Prawn::Core::Page object (Gregory Brown)
 * Low level text methods moved from Prawn::Text to Prawn::Core::Text (Daniel Nelson)
