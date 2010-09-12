@@ -36,7 +36,7 @@ Users will appreciate the following items:
 Those extending Prawn will want to know about these changes as well:
 
 * Fixed PDF format identifier to conform to spec (Brad Ediger)
-* Added a simple system for defining extensions to Prawn::Document via Prawn::Extendable (James Edward Gray II)
+* Added a simple system for defining extensions to Prawn::Document via Document.extensions (James Edward Gray II)
 * Fixed a bug in NameTree insertion when nodes are already in insertion order [#48] (JeanLuc)
 * Added ByteString to denote literal byte streams (Brad Ediger)
 
