@@ -1,5 +1,26 @@
 Please be sure to read through these changes carefully when migrating between versions of Prawn, and "let us know":http://groups.google.com/group/prawn-ruby if you run into any problems or find something missing from these notes.
 
+h2. Prawn 0.6.3
+
+h3. Bug fixes since 0.6.2
+
+_In prawn-core:_
+
+* Fixed a bug in annotations that prevented proper references from being generated [#58] (jlh)
+* Prawn::Reference on_encode() method removed, this should fix marshaling issue in transactions. [#56] (Brad Ediger)
+* Document extensions now work in inherited classes [#57] (Gregory Brown)
+
+_ In prawn-layout:_
+
+* Cursor is now placed directly at the bottom of a table after generation, as in Prawn 0.5.x (Gregory Brown)
+
+_ In prawn-format:_
+
+* Fixed internal links in basic forrmatting example [#11] (jlh)
+* width_of() and height_of() now should work as they did in 0.5.x  [#12,#13] (Gregory Brown)
+
+As a result of fixes in core, Prawn::Format should work in classes inherited from Prawn::Document, and links should now work again.
+
 h2. Prawn 0.6.2 : 2009-11-13
 
 h3. General Information
