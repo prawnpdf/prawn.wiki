@@ -8,7 +8,7 @@ h3. Changed since 0.5.1:
 
 _In prawn-core:_
 
-* Improved low-level handling of PDF objects via ObjectStore.  May break extensions that rely on certain low level features. (Brad Ediger)
+* Improved low-level handling of PDF objects via ObjectStore.  May break extensions that rely on certain low level features, see source for details. (Brad Ediger)
 
 _In prawn-layout:_
 _In prawn-format:_
