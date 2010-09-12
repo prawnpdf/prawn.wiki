@@ -21,7 +21,8 @@ _In prawn-core:_
 * Added support for transactional rendering via Document#transaction  and Document#rollback (Brad Ediger)
 * Added a simple system for defining extensions to Prawn::Document via Prawn::Extendable (James Edward Gray II)
 * Added Document#group() to group contents within the same column or page (Brad Ediger)
-* 
+* Added for stroke dashing.  See the dash(), undash() and dashed?() methods on Document  (Daniel Nelson)
+* Fixed a bug in NameTree insertion when nodes are already in insertion order [#48] (Jean Luc)
 
 <i>In prawn-layout:</i>
 _In prawn-format_
