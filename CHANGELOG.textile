@@ -6,8 +6,7 @@ This is a major release that includes many new features, fixes, and overall chan
 
 h3. General Information
 
-Brad Ediger's "prawn-security" extension is now an official part of Prawn, and has been added as a dependency to the prawn metagem.
-This adds support for encryption, password protection, and permissions to Prawn.   
+Brad Ediger's "prawn-security":http://github.com/madriska/prawn-security extension is now an official part of Prawn, and has been added as a dependency to the prawn metagem.  This adds support for encryption, password protection, and permissions to Prawn.   
 
 Example:
 
