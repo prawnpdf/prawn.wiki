@@ -11,6 +11,8 @@ _In prawn-core:_
 * Improved low-level handling of PDF objects via ObjectStore.  May break extensions that rely on certain low level features, see source for details. (Brad Ediger)
 * Using text() with both :at and :align now raises an error.  These two options never worked together, but may cause unexpected errors in code that was previously failing silently. (Gregory Brown)
 * text_box() now returns the portion of the text that did not fit in the box. [#2] ( (Sam Livingston-Gray)
+* Stretchy bounding boxes now calculate height as the largest distance the box has been stretched to, rather than the last evaluated distance from the top of the box.  See the bounding box examples for clarification. (Gregory Brown)
+* bounding_box() now returns the generated bounding box.  This is only really useful for checking things like the final height of a stretchy box, and isn't meant to be used as alternative API to the block form. (Gregory Brown)
 
 _In prawn-layout:_
 _In prawn-format:_
@@ -28,7 +30,6 @@ Users will appreciate the following items:
 * Added transparency support for PDF Vector graphics, see Prawn::Graphics::Transparency.  (Daniel Nelson)
 * Added "stamps" which allow for repeatable elements via XObjects.  See Prawn::Stamp. (Daniel Nelson)
 * Added stroke cap and join styles, see Graphics::CapStyle  and Graphics::JoinStyle (Daniel Nelson)
-* Stretchy bounding boxes now calculate height as the largest distance the box has been stretched to, rather than the last evaluated distance from the top of the box.  See the bounding box examples for clarification. (Gregory Brown)
 * Added Document#move_cursor_to() to allow for moving the y position relative to the bottom boundary. (Gregory Brown)
 * Added Document#number_pages() for "Page k of n" style page numbering templates.
 * Updated some outdated documentation
