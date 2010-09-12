@@ -17,3 +17,16 @@ The *master* branch is Prawn's bleeding edge, and will always represent the code
 Every time there is a new major release, *master* gets merged into *stable*, and then the process repeats from there.
 
 h3. Release numbering / time frame
+
+Releases from 0.5.1 forward will be time based rather than feature milestone based.  We hope this rolling release cycle will make Prawn releases smaller and more manageable for users.
+
+h4. Release candidates come in the form 0.k.0.j
+
+_Here be dragons_
+
+For example, the current version of Prawn at the time of writing is 0.5.0.1, meaning Prawn 0.5, RC 1
+
+Generally speaking, these snapshots are developer previews only and will hopefully be rare in the future (perhaps having one before the 1.0 release).   But these releases will not be tagged and are not officially supported, and API changes and feature add/removal can happen at will.
+
+
+h4. New major releases come in the form of 0.k.1
