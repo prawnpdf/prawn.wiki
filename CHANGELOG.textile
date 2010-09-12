@@ -31,6 +31,8 @@ _In prawn-layout:_
 
 Note that this version is not compatible with Prawn 0.4.x.  To use the new prawn-layout code you *must* upgrade to Prawn 0.5.1.  However, the API should be mostly backwards compatible.
 
+_No user facing API changes were made in prawn-format_
+
 h3. Features / Fixes / Cleanup
 
 _In prawn-core:_
