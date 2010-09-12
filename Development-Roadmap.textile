@@ -54,9 +54,6 @@ _Outside of these four areas, we are planning to include only those features whi
 All issues with a 1.0 tag have been approved by the core team, and contain the following information:
     * A status label.  Can be:  blocker, important, would_be_nice
     * A type label.   Can be: defect, chore, feature
-    * If it is a feature, it has an implementer and a sponsor.  The implementer can be anyone
-      interested in contributing to Prawn, the sponsor is a core developer who will ensure
-      proper code review and forward maintenance of any accepted features.
     * If it is a defect, it has a minimal test case or example that reproduces the problem.
 
 Defects that have not been resolved by June 15th will have their features removed from Prawn if the defect is sufficiently severe to warrant it.  If a fix is found during the lockdown period, these features can be reinstated.
@@ -69,7 +66,10 @@ Feature requests are now closed until the 1.0 release or until all approved tick
 
 h4. May 15th:
 
-Remove any features that do not have implementers and sponsors.
+Remove any feature requests that do not have implementers and sponsors:
+
+The implementer can be anyone interested in contributing to Prawn, the sponsor is a core developer who will ensure
+proper code review and forward maintenance of any accepted features.
 
 h4. May 23rd:
 
@@ -77,9 +77,11 @@ Decide whether to keep or revert DocumentBuilder.
 
 h4. June 1st:
 
-If DocumentBuilder was kept, spec freeze at this time.   We should know all of the ways we plan to modify the public API and have tickets assigned for them.
+* Remove any features in Prawn's codebase that do not have sponsors
 
-Spec freeze on positioning.  At this point, we should know what changes we want to make (if at all) to Prawn's box model, and have tickets set up for them.   If a decision is not reached by this point, Prawn will ship with the existing bounding_box functionality, and the 0.8.x features (span, column_box, ...) will be reinstated.
+* If DocumentBuilder was kept, spec freeze at this time.   We should know all of the ways we plan to modify the public API and have tickets assigned for them.
+
+* Spec freeze on positioning.  At this point, we should know what changes we want to make (if at all) to Prawn's box model, and have tickets set up for them.   If a decision is not reached by this point, Prawn will ship with the existing bounding_box functionality, and the 0.8.x features (span, column_box, ...) will be reinstated.
 
 h4. June 15th to July 15th:
 
