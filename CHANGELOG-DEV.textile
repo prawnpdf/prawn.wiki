@@ -2,6 +2,26 @@ Please be sure to read through these changes carefully when migrating between ve
 
 NOTE: These notes are about our git-based development snapshots.  Use these releases at your own risk, or if you prefer more stability, check out the "CHANGELOG":http://wiki.github.com/sandal/prawn/changelog for our officially supported gem releases.
 
+h2. Prawn 0.10.2 : 2010-05-08
+
+Added missing reference PDFs.  See 0.10.1 for major changes
+
+h2. Prawn 0.10.1 : 2010-05-08
+
+This is a major release that includes many new features, fixes, and overall changes. The best place to go to get a sense of what has changed and what's new is directly to the examples distributed with the source.  The following notes list just some of the highlights in what has changed over the last several weeks.  
+
+* James Healy's templates have finally been merged.  There are still some unresolved issues, but they should be in good working order for basic needs.
+
+* You can now use pretty much every option in table cells that you can use with ordinary text, including inline formatting
+
+* column_box, span, padded_box, and lazy_bounding_box removed in anticipation of a possible major API change or replacement for bounding_box in the near future.  
+
+* prawn-grid temporarily removed, will return before 1.0.
+
+* removed document-wide text_options in favor of specific global features (e.g. Document#default_kerning)
+
+* Text::Box refactored to be far more extensible
+
 h2. Prawn 0.9.1: 2010-03-28
 
 This is a major release that includes many new features, fixes, and overall changes. The best place to go to get a sense of what has changed and what's new is directly to the examples distributed with the source.  The following notes list just some of the highlights in what has changed over the last several weeks.  
