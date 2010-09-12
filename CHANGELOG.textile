@@ -14,13 +14,7 @@ _In prawn-core:_
 * Stretchy bounding boxes now calculate height as the largest distance the box has been stretched to, rather than the last evaluated distance from the top of the box.  See the bounding box examples for clarification. (Gregory Brown)
 * bounding_box() now returns the generated bounding box.  This is only really useful for checking things like the final height of a stretchy box, and isn't meant to be used as alternative API to the block form. (Gregory Brown)
 
-_In prawn-layout:_
-
-No user facing API changes.
-
-_In prawn-format:_
-
-No user facing API changes.
+_No user facing API changes were made in prawn-format or prawn-layout._
 
 h3. Features / Fixes / Cleanup
 
