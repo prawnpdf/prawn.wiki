@@ -1,6 +1,8 @@
 Please be sure to read through these changes carefully when migrating between versions of Prawn, and "let us know":http://groups.google.com/group/prawn-ruby if you run into any problems or find something missing from these notes.
 
-h2. Prawn 0.8.1 (NOTES ARE IN DRAFT, IGNORE FOR NOW. See 0.7 notes below)
+h2. Prawn 0.8.3: 2010-02-24
+
+(NOTE: 0.8.1 and 0.8.2 were gem packaging errors, please ignore these, as this is the first major 0.8 release)
 
 This is a major release that includes many new features, fixes, and overall changes.  Prawn 0.7 users should look to upgrade to Prawn 0.8 as soon as possible, as Prawn <= 0.7 is no longer officially supported.
 
