@@ -25,7 +25,8 @@ h4. New minor releases come in the form of 0.k.j (e.g. 0.6.2, 0.6.3, ...)
 APIs will not change in minor releases, but you should still read the release notes to know what you're getting yourself into.
 
 So long as you don't depend on some buggy behavior, it should *always* be safe to upgrade from a 0.k.j release to a 0.k.j+1 release.
-The only notable exception is explained below (release candidates)
+
+The only notable exception is explained below.
 
 h4. Release candidates come in the form 0.k.0.j
 
