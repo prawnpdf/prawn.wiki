@@ -20,6 +20,21 @@ Prawn is currently under heavy flux due to our attempts to identify and lock dow
 
 * Finally, we've relaxed our "no users, only contributors" policy within the Prawn community.   We are asking that folks identify development discussions on the mailing list with the [dev] subject tag, but welcome general user discussion as well now.  Details: "http://groups.google.com/group/prawn-ruby/browse_thread/thread/01105170193b2671":http://groups.google.com/group/prawn-ruby/browse_thread/thread/01105170193b2671
 
+h3. Changed Since 0.7.2
+
+* We now omit /Encoding from font dict for AFM symbol fonts. [Fixes an issue w. ZapfDigbats font] (Brad Ediger)
+* Replaced most page related methods on Prawn::Document with the Prawn::Core::Page object (Gregory Brown)
+* Low level text methods moved from Prawn::Text to Prawn::Core::Text (Daniel Nelson)
+* Background images for documents are now positioned absolutely, so images should be the size of the document, not the size of the margin box. [#84] (Brian Jensen)
+* Line wrapping is no longer set by :wrap_block,  but instead by :wrap_object.  See documentation for Text::Box for details, and have a look at our DefaultLineWrap object. (Daniel Nelson)
+* PDF version is raised to 1.4 when PNG images are included w. alpha channels. (Brad Ediger)
+* You can no longer provide :at to the text() method.  Instead, you will want to use draw_text() or text_box() if you need control over positioning. (Daniel Nelson)
+* Prawn::ObjectStore is now Prawn::Core::ObjectStore (Gregory Brown)
+
+h3. Features / Fixes / Cleanup
+
+* Fixed yet another encoding issue with AFM fonts (Daniel Nelson)
+
 h2. Prawn 0.7.2: 2010-01-31
 
 h3. General Information
