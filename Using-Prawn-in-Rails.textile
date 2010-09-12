@@ -29,10 +29,11 @@ Note that when installing your Rails app on a staging or production server, you 
 
 h3. Installing Dependencies
 
-Prawn requires the pdf/reader library, so you'll need to install it:<pre>  $ gem install pdf-reader</pre>
+Prawn requires the pdf/reader library, which in turn has a dependency on Ascii85, so you'll need to install it:<pre>  $ gem install pdf-reader</pre>
 
 Or, use this in environment.rb: <code>
-  config.gem "pdf-reader"
+  config.gem "pdf-reader", :lib => "pdf/reader"
+  config.gem "Ascii85", :lib => "ascii85"
 </code>
 
 Then run:
