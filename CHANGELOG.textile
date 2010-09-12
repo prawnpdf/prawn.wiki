@@ -39,7 +39,6 @@ For details, see: http://github.com/AndrewO/prawn_grid/blob/ea701e625085c39fd1b3
 * Allow font_style to be set on individual cells, and properly handle font size changes: [Sean Kirby]
 * Add License files to repository (License of Ruby)
 * Other minor cleanups
- 
 
 h3. Features / Fixes / Cleanup
 
