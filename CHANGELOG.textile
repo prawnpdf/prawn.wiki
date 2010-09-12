@@ -20,6 +20,13 @@ h3. Changed since 0.4.1:
 
 _In prawn-core:_
 
+* Document::Font#width_of becomes Document#width_of (Jamis Buck)
+* padded_box, lazy_bounding_box, header, and footer moved to prawn/layout
+* Raise Errors::NotOnPage if font is called without a current page (Brad Ediger)
+* Prawn::Document.text_options removed.  
+* :spacing is now :leading for Document#text()
+
+
 h3. New Features
 
 _In prawn-core:_
