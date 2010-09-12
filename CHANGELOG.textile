@@ -28,8 +28,7 @@ _In prawn-core:_
 
 _In prawn-layout:_
 
-Note that this version is not compatible with Prawn 0.4.x.  To use the new prawn-layout code you *must* upgrade to Prawn 0.5.1
-However, the API should be mostly backwards compatible.
+Note that this version is not compatible with Prawn 0.4.x.  To use the new prawn-layout code you *must* upgrade to Prawn 0.5.1.  However, the API should be mostly backwards compatible.
 
 h3. Features / Fixes / Cleanup
 
