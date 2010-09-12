@@ -9,7 +9,9 @@ We have also broken our TTF support out into its own package *ttfunk*, but this 
 
 All of these components will get installed for you when you do:  @gem install prawn@
 
-_Our expectation for Prawn 1.0 is mainly that *prawn-core* will be very stable and capable.  Our other components may still continue to grow and change after the 1.0 release, but will have a baseline level of functionality for everyday PDF needs.  But it is important to remember the main goal of this project is to provide a solid foundation for low level PDF work, *not* to make every PDF reporting task easy out of the box.  The key benefit of this approach is that Prawn will be able to evolve to fit the needs of our users through extensions even once the core library has stabilized and cooled down._
+_Our expectation for Prawn 1.0 is mainly that *prawn-core* will be very stable and capable.  Our other components may still continue to grow and change after the 1.0 release, but will have a baseline level of functionality for everyday PDF needs. _
+
+_It is important to remember the main goal of this project is to provide a solid foundation for low level PDF work, *not* to make every PDF reporting task easy out of the box.  The key benefit of this approach is that Prawn will be able to evolve to fit the needs of our users through extensions even once the core library has stabilized and cooled down._
 
 There are also two third party extensions: Prawnto (for rails support), and prawn-fast-png (for linking to RMagick).  While we find both of these projects excellent, they are not officially maintained by the Prawn developers, and therefore aren't part of our development roadmap.
 
