@@ -28,7 +28,7 @@ h3. Changed Since 0.7.2
 * Background images for documents are now positioned absolutely, so images should be the size of the document, not the size of the margin box. [#84] (Brian Jensen)
 * Line wrapping is no longer set by :wrap_block,  but instead by :wrap_object.  See documentation for Text::Box for details, and have a look at our DefaultLineWrap object. (Daniel Nelson)
 * PDF version is raised to 1.4 when PNG images are included w. alpha channels. (Brad Ediger)
-* You can no longer provide :at to the text() method.  Instead, you will want to use draw_text() or text_box() if you need control over positioning. (Daniel Nelson)
+* You can no longer provide :at to the text() method.  Instead, you will want to use draw_text() or text_box() if you need control over positioning. (Daniel Nelson) --- _This one will probably your break code, so pay attention!_
 * Prawn::ObjectStore is now Prawn::Core::ObjectStore (Gregory Brown)
 
 h3. Features / Fixes / Cleanup
