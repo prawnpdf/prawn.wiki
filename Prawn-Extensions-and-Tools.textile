@@ -8,7 +8,6 @@ h3. Tools used by Prawn that may be useful elsewhere
 
 h3. Third Party Extensions
 
-* "prawn-security":http://github.com/madriska/prawn-security/ Prawn/Security: Popular Password Protection & Permissions for Prawn PDFs.
 * "prawn-js":http://github.com/yob/prawn-js A small extension to prawn that simplifies embedding JavaScript in your PDF files
 * "Prawnto":http://github.com/thorny-sun/prawnto A featureful Rails plugin leveraging Prawn to produce compiled pdf views
 * "prawn-fast-png":http://github.com/amberbit/prawn-fast-png An extension of Prawn that improves the performance when embedding PNG images containing an alpha channel
