@@ -75,6 +75,7 @@ There are a number of ways to add sections and page indexes, so be sure to check
 For those who understand matrix transformations at the PDF level, there is also a low level transformation_matrix() call that is a direct wrapper on the "cm" operator.  
 
 * It is now possible to rotate text boxes.  See the :rotation and :rotate_around options.  (Daniel Nelson)
+
 * repeat() now works with dynamic content  (Jonathan Greenberg)  
 
 <pre>
@@ -85,6 +86,8 @@ For those who understand matrix transformations at the PDF level, there is also 
 
 Note that :dynamic => true should only be used when the content in the block changes from page to page.  Static repeaters (the default) are far more efficient due to their use of PDF XObjects.
 
+* Added support for rounded_rectangle() and rounded_polygon() (Jonathan Greenberg)
+* Text::Box now supports a :skip_encoding option (Daniel Nelson)
 * Fixed yet another encoding issue with AFM fonts (Daniel Nelson)
 
 _No significant changes to prawn-layout or prawn-security_
