@@ -49,7 +49,7 @@ There are four major areas in which we've decided to leave the featureset unfroz
 
 These features need to grow organically and depend heavily on our available time, so we cannot say for sure what these features will look like or how much things will change.  However, these will be locked down by June 15th, alongside all other specified features, so they will still have plenty of time to cool before release.
 
-Outside of these four areas, we are planning to include only those features which have been pre-approved for 1.0 inclusion.  These have been marked accordingly in the Github issue tracker.
+_Outside of these four areas, we are planning to include only those features which have been pre-approved for 1.0 inclusion.  These have been marked accordingly in the Github issue tracker._
 
 All issues with a 1.0 tag have been approved by the core team, and contain the following information:
     * A status label.  Can be:  blocker, important, would_be_nice
