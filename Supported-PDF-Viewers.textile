@@ -3,6 +3,8 @@ Due to limited resources for testing, only the following PDF viewer applications
 * Preview on OS X 10.5 / 10.6
 * Adobe Acrobat Reader (latest released version) on all platforms 
 
+However, this is only an indication of what viewers we test every release on.  Since we code in adherence to the PDF specification, pretty much every viewer should work, in theory.
+
 h2. Rationale
 
 We are a small development team, and we do not have the resources to test every release on every possible OS / reader combination.
