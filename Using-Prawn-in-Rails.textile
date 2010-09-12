@@ -1,3 +1,85 @@
 Prawn works just fine in Rails, and is easy to setup and configure.
 
 In this guide, we'll be going over the way that the core Prawn developers tend to use Prawn in their applications.  The approach we take doesn't involve heavy integration between Prawn and Rails, but instead provides the bare minimum to use Prawn in a way similar to what you'd do in an ordinary Ruby application.  If you are looking for something that looks and feels a bit more Rails-ish, you'll want to check out "Prawnto":http://www.cracklabs.com/prawnto instead, a third party plugin that allows you to use Prawn in your views.  But if you just want to get your Prawn code up and running in Rails with minimal fuss and don't care about the window dressing, read on.
+
+h3.  Vendoring Prawn Into Your Project
+
+Though you are free to use our released gems, we'll be up front and say that we don't use them much ourselves.  Prawn changes rapidly, and the easiest way to keep up with bug fixes and new releases is through git.  We generally vendor Prawn using git submodules, like this:
+
+<pre>
+  $ git submodule add git://github.com/sandal/prawn.git vendor/prawn
+</pre>
+
+In most cases, you're going to want to track the stable branch of Prawn, but you can also check out individual tagged releases or live on the bleeding edge with master.   But assuming you're not overly cautious or overly ambitious:
+
+<pre>
+  $ cd vendor/prawn/
+  $ git checkout origin/stable
+  $ git checkout -b stable
+</pre>
+
+Now, prawn-core depends on some helper utilities, such as ttfunk and pdf-inspector (for running tests), so you'll want to pull these in as well.  From the vendor/prawn dir, do:
+
+<pre>
+  $ git submodule init
+  $ git submodule update
+</pre>
+
+h3. Telling Rails Where To Find Prawn
+
+At this point, you've got *prawn-core* downloaded, you just need to tell Rails where to find it.
+
+In your _config/environment.rb_ file, add the following:
+
+<pre>
+  config.load_paths << "#{RAILS_ROOT}/vendor/prawn/lib"
+</pre>
+
+Then create a file called _config/initializers/prawn.rb_ and in it, add the following line:
+
+<pre>
+  require "prawn/core"
+</pre>
+
+Now, *prawn-core* should be ready to go.  To test it, try this out:
+
+<pre>
+  $ ./script/console 
+  Loading development environment (Rails 2.3.3)
+  >> Prawn::BASEDIR
+  => "/home/myuser/devel/myproj/vendor/prawn"
+</pre>
+
+You want to make sure that the BASEDIR is the path to your rails app, otherwise it's likely that your initializer loaded a gem version of Prawn instead.  If that happens, double check your _config/environment.rb_ and make sure you properly updated your <tt>load_paths</tt>.
+
+h3. Adding Prawn Extensions
+
+You might also want to make use of *prawn-layout* or *prawn-security*.  The process is essentially the same, so we trust you to be able to figure it out.  Here's a quick recap of the process:
+
+  1. Use <tt>git submodule add repos_url vender/project-name</tt> to pull down the extension you want
+  2. Lock the downloaded submodule to the stable branch if you aren't sure what else to do.
+  3. Update submodules (optional for prawn-layout and prawn-security, only helps with running tests/examples)
+  4. Add extension's _lib/_ folder to your <tt>load_paths</tt> in _config/environment.rb_
+  5. Add requires as needed to _config/initializers/prawn.rb_
+
+h3. Additional Rails Configuration
+
+By this point, you have Prawn downloaded and Rails is loading it and any necessary extensions.  All that remains to be done is a little housekeeping so that your application can actually locate and render your PDF reports.
+
+We like to keep our reports in with the rest of our application, so we create a folder called _app/reports_:
+
+<pre>
+  $ mkdir app/reports
+</pre>
+
+To preserve Rails autoloading support, we add this new folder to the <tt>load_paths</tt> in _config/environment.rb_:
+
+<pre>
+  config.load_paths << "#{RAILS_ROOT}/app/reports"
+</pre>
+
+We're almost done.  All that's left to do is to register a mime type in _config/initializers/mime_types.rb_ so that <tt>respond_to</tt> will work correctly in our controllers.
+
+<pre>
+  Mime::Type.register_alias "application/pdf", :pdf
+</pre>
