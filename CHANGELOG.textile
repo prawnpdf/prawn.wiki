@@ -37,7 +37,9 @@ _In prawn/core:_
 
 _In prawn/layout:_
 
-Minor changes were made to adjust for API changes in prawn-core, but otherwise, no user facing changes.  Version bumped as per new convention.
+* removed header() and footer() methods, use Prawn::Document#repeat instead.
+
+Version bumped as per new convention.
 
 _In  prawn/security:_
 
@@ -50,6 +52,7 @@ _In prawn/core:_
 * Added Document#page_number [Brad Ediger]
 * Added Document#float(), which executes a block and then restores the original y position. [Gregory Brown]
 * Vertical text alignment now supported via the <tt>:valign</tt> option [Daniel Nelson]
+* A much more powerful text_box API.  See documentation and examples for details [Daniel Nelson]
 * Added a document option <tt>:optimize_objects</tt>, that reduces the amount of PDF objects in output at the expense of rendering time [Brad Ediger]
 * Added <tt>on_page_create()</tt> hook to document, see _examples/general/context_sensitive_headers.rb_ for details [Lenny Marks]
 * Refactored color setting code  [Wojciech Piekutowski] 
