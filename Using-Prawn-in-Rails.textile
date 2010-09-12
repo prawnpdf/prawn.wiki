@@ -103,7 +103,6 @@ Rendering this report from a controller is easy!
 
 <pre>
   class HelloController < ApplicationController
-
      def index
       output = HelloReport.new.to_pdf
 
@@ -114,7 +113,6 @@ Rendering this report from a controller is easy!
         end
       end
     end
-
   end
 </pre>
 
