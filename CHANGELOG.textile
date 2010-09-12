@@ -1,6 +1,6 @@
 Please be sure to read through these changes carefully when migrating between versions of Prawn, and "let us know":http://groups.google.com/group/prawn-ruby if you run into any problems or find something missing from these notes.
 
-h2. Prawn 0.7.1: 2010-01-04 
+h2. Prawn 0.7.1: 2010-01-03
 
 This is a major release that includes many new features, fixes, and overall changes.  Prawn 0.6 users should look to upgrade to Prawn 0.7 as soon as possible, as Prawn <= 0.6 is no longer officially supported.
 
