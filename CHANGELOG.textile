@@ -2,7 +2,7 @@ Please be sure to read through these changes carefully when migrating between ve
 
 h2. Prawn 0.8.1 (NOTES ARE IN DRAFT, IGNORE FOR NOW. See 0.7 notes below)
 
-This is a major release that includes many new features, fixes, and overall changes.  Prawn 0.6 users should look to upgrade to Prawn 0.7 as soon as possible, as Prawn <= 0.6 is no longer officially supported.
+This is a major release that includes many new features, fixes, and overall changes.  Prawn 0.7 users should look to upgrade to Prawn 0.7 as soon as possible, as Prawn <= 0.7 is no longer officially supported.
 
 
 h2. Prawn 0.7.2: 2010-01-31
