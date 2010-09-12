@@ -14,11 +14,11 @@ _In prawn-core:_
 * Prawn::Reference on_encode() method removed, this should fix marshaling issue in transactions. [#56] (Brad Ediger)
 * Document extensions now work in inherited classes [#57] (Gregory Brown)
 
-_ In prawn-layout:_
+_In prawn-layout:_
 
 * Cursor is now placed directly at the bottom of a table after generation, as in Prawn 0.5.x (Gregory Brown)
 
-_ In prawn-format:_
+_In prawn-format:_
 
 * Fixed internal links in basic forrmatting example [#11] (jlh)
 * width_of() and height_of() now should work as they did in 0.5.x  [#12,#13] (Gregory Brown)
