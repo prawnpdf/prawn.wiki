@@ -12,6 +12,9 @@ Note that our bug trackers have moved from lighthouse, and are now on Github:
 Also note that Jamis Buck has retired as a Prawn core developer, so the new home for prawn-format is:
 "http://github.com/sandal/prawn-format":http://github.com/sandal/prawn-format
 
+Prawn has been restructured so that the *prawn* gem is just a meta-gem that pulls in *prawn-core*, *prawn-layout*, and *prawn-format*.
+This change is backwards compatible, so unless you plan to mix and match gem versions for the various packages in a way other than what we recommend, you don't need to make any changes to the way you load Prawn.
+
 h3. Changed since 0.4.1:
 
 _In prawn-core:_
