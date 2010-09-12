@@ -10,7 +10,14 @@ We have made a lot of decisions in this cycle, in the hopes that we can see a Pr
 
 * The *prawn/format* extension has been removed from the official *prawn* gem, and will not be supported at all until we have an active maintainer for it.   We will provide a comprehensive list of issues that need to be resolved with the library soon, hopefully before the 0.8 release.  But for now, if you need inline styling, you'll need to either hack *prawn/format* yourself to get it working with Prawn 0.7, or stick to Prawn <= 0.6 for those needs.
 
+* The *prawn/layout* extension is currently feature frozen pending a major rewrite, to be conducted by Brad Ediger.  We will be accepting patches for bugs in the old codebase, but any new featurework will need to wait until the rewrite happens.   We hope to have a quick thaw on this, having the new *prawn/layout* codebase in place in time for the 0.8 release, but time will tell.
+
+* We have changed our documentation policy.  All patches we merge into the master branch of officially supported components of Prawn will have adequate API documentation for all public functions that aren't explicitly marked with :nodoc:.  So please help out by documenting your code before submitting a pull request.  While it' s possible a core developer or someone else will do it for you, it definitely helps move things along to add any relevant docs yourself.
+
 * After conducting a vote amongst contributors and considering the options, we plan to stick with y=0 being at the bottom of the document for the foreseeable future.  I understand that many folks would prefer things to be done the other way around, but we feel like making this change will create more problems than it solves.   We will however, look at creating higher level APIs to solve some of the warts that result from this convention.
+
+
+
 
 
 
