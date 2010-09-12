@@ -1,0 +1,9 @@
+Below are some tools and extensions for Prawn built by the community.  Some are quite mature, while others are just getting started.
+Please add your project here if you're building something that uses Prawn that others might like.
+
+* "prawn-security":http://github.com/madriska/prawn-security/ Prawn/Security: Popular Password Protection & Permissions for Prawn PDFs.
+* "prawn-js":http://github.com/yob/prawn-js A small extension to prawn that simplifies embedding JavaScript in your PDF files
+* "Prawnto":http://github.com/thorny-sun/prawnto A featureful Rails plugin leveraging Prawn to produce compiled pdf views
+* "prawn-fast-png": An extension of Prawn that improves the performance when embedding PNG images containing an alpha channel
+* "PrawnVectorImport": Reads an EPS/Illustrator/PDF file and generates code for rendering in Prawn the vector content of that file
+*  "http://github.com/JEG2/fictional_work.tmbundle": A TextMate Bundle demo that uses Prawn to turn plaintext into PDF
