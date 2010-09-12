@@ -62,6 +62,7 @@ Those extending Prawn will want to know about these changes as well:
 
 * Cells should no longer have a gap between their border and background color (corny)
 * Added AndrewO's prawn-grid examples to prawn-layout. (Brad Ediger)
+* Added :row_gutter and :column_gutter options to Grid. (Jordan Byron)
 
 _In prawn-format_
 
