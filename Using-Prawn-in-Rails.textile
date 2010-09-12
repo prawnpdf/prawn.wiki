@@ -92,12 +92,10 @@ Suppose we have the following code in _app/reports/hello_report.rb_:
 
 <pre>
   class HelloReport < Prawn::Document
-
     def to_pdf
       text "Hello world"
       render
     end
-
   end
 </pre>
 
