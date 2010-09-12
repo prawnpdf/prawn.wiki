@@ -1,5 +1,29 @@
 Please be sure to read through these changes carefully when migrating between versions of Prawn, and "let us know":http://groups.google.com/group/prawn-ruby if you run into any problems or find something missing from these notes.
 
+h2. Prawn 0.7.2: 2010-01-31
+
+h3. General Information
+
+Thanks again to our vigilant users for quickly spotting bugs in the 0.7 codebase.
+
+h3.Fixes and cleanup since 0.7.1
+
+_In prawn-core:_
+
+* Transaction rollback now properly sets page_number [#79] (Brad Ediger)
+* Raise an error rather than entering an infinite loop in Text::Box :shrink_to_fit (Brad Ediger)
+* Character wrapping should now work again on Ruby 1.8.6 (Daniel Nelson)
+* Resolved an encoding issue with character wrapping (Daniel Nelson)
+* /Encoding no longer included in font dict for AFM fonts (Brad Ediger)
+* Update fill_color, stroke_color, font, and font_families documentation (Simon Hürlimann)
+* Remove several prawn-format references in documentation (Gregory Brown)
+
+_In prawn-layout:_
+
+* Tables should now work in column boxes [#7] (Brad Ediger)
+
+No changes were made to prawn-security
+
 h2. Prawn 0.7.1: 2010-01-03
 
 This is a major release that includes many new features, fixes, and overall changes.  Prawn 0.6 users should look to upgrade to Prawn 0.7 as soon as possible, as Prawn <= 0.6 is no longer officially supported.
