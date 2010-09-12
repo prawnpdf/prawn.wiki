@@ -3,3 +3,7 @@ Prawn is currently alpha software edging towards beta.
 It's not production ready, and unless you're willing to keep up with the latest changes in the source, you might want to wait until after an official 1.0 release to work with it.  That said, if you're interested in helping out or knowing what's left to be done, this is the document for you.
 
 h2. Release Schedule
+
+In the past, Prawn's release cycle was not well defined.  However, we're working on changing that, and this is the new plan.
+
+We maintain two mainline branches meant for public consumption, _stable_ and _master_.
