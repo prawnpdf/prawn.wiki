@@ -4,6 +4,8 @@ h2. Prawn 0.5.1  : 2009-09-22
 
 This is a major release that includes many new features, fixes, and overall changes.  Prawn 0.4 users should look to upgrade to Prawn 0.5 as soon as possible, as Prawn 0.4 is no longer officially supported.
 
+h3. General Information
+
 Note that our bug trackers have moved from lighthouse, and are now on Github:
    core: "http://github.com/sandal/prawn/issues":http://github.com/sandal/prawn/issues
    layout: "http://github.com/sandal/prawn-layout/issues":http://github.com/sandal/prawn-layout/issues
@@ -12,8 +14,7 @@ Note that our bug trackers have moved from lighthouse, and are now on Github:
 Also note that Jamis Buck has retired as a Prawn core developer, so the new home for prawn-format is:
 "http://github.com/sandal/prawn-format":http://github.com/sandal/prawn-format
 
-Prawn has been restructured so that the *prawn* gem is just a meta-gem that pulls in *prawn-core*, *prawn-layout*, and *prawn-format*.
-This change is backwards compatible, so unless you plan to mix and match gem versions for the various packages in a way other than what we recommend, you don't need to make any changes to the way you load Prawn.
+Prawn has been restructured so that the *prawn* gem is just a meta-gem that pulls in *prawn-core*, *prawn-layout*, and *prawn-format*. This change is backwards compatible, so unless you plan to mix and match gem versions for the various packages in a way other than what we recommend, you don't need to make any changes to the way you load Prawn.
 
 h3. Changed since 0.4.1:
 
