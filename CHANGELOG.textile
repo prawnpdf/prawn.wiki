@@ -9,6 +9,8 @@ h3. Changed since 0.5.1:
 _In prawn-core:_
 
 * Improved low-level handling of PDF objects via ObjectStore.  May break extensions that rely on certain low level features, see source for details. (Brad Ediger)
+* Using text() with both :at and :align now raises an error.  These two options never worked together, but may cause unexpected errors in code that was previously failing silently. (Gregory Brown)
+* text_box() now returns the portion of the text that did not fit in the box. [#2] ( (Sam Livingston-Gray)
 
 _In prawn-layout:_
 _In prawn-format:_
@@ -17,16 +19,26 @@ h3. Features / Fixes / Cleanup
 
 _In prawn-core:_
 
-* Fixed PDF format identifier to conform to spec (Brad Ediger)
+Users will appreciate the following items:
+
 * Added support for transactional rendering via Document#transaction  and Document#rollback (Brad Ediger)
-* Added a simple system for defining extensions to Prawn::Document via Prawn::Extendable (James Edward Gray II)
 * Added Document#group() to group contents within the same column or page (Brad Ediger)
 * Added for stroke dashing.  See the dash(), undash() and dashed?() methods on Document  (Daniel Nelson)
-* Fixed a bug in NameTree insertion when nodes are already in insertion order [#48] (JeanLuc)
 * Added a :margin option for Document#new and Document#start_new_page, can be specified as a single value or CSS shorthand. [#18] (Henrik Nyh)
 * Added transparency support for PDF Vector graphics, see Prawn::Graphics::Transparency.  (Daniel Nelson)
 * Added "stamps" which allow for repeatable elements via XObjects.  See Prawn::Stamp. (Daniel Nelson)
-* 
+* Added stroke cap and join styles, see Graphics::CapStyle  and Graphics::JoinStyle (Daniel Nelson)
+* Stretchy bounding boxes now calculate height as the largest distance the box has been stretched to, rather than the last evaluated distance from the top of the box.  See the bounding box examples for clarification. (Gregory Brown)
+* Added move_cursor_to() to allow for moving the y position relative to the bottom boundary. (Gregory Brown)
+
+
+Those extending Prawn will want to know about these changes as well:
+
+* Fixed PDF format identifier to conform to spec (Brad Ediger)
+* Added a simple system for defining extensions to Prawn::Document via Prawn::Extendable (James Edward Gray II)
+* Fixed a bug in NameTree insertion when nodes are already in insertion order [#48] (JeanLuc)
+* Added ByteString to denote literal byte streams (Brad Ediger)
+
 
 * Updated some outdated documentation
 
