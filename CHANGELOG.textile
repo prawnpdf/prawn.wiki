@@ -43,7 +43,7 @@ _In prawn-core:_
 * Added Document#indent to allow temporary resetting x position to allow for indentation. (Jeremy Friesen)
 * Added support for document metadata properties (John Weathers)
 * Many improvements to documentation (Mikel Lindsaar)
-* Output a newline after %EOF to make Ghostscript and ImageMagick happy
+* Output a newline after %EOF to make Ghostscript and ImageMagick happy (Brad Ediger)
 * A whole bunch of refactorings and cleanup (Petrik de Heus)
 * Minor documentation fix (Brandon Hauff)
 
