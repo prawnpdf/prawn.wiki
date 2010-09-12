@@ -45,8 +45,7 @@ _In prawn-core:_
 <i>In prawn-layout:</i>
 
 * As previously mentioned, prawn-layout now includes padded_box, lazy_bounding_box, header, and footer
-* Merged prawn-grid, a tool for doing grid based layouts. [Andrew O'Brien]
-For details, see: http://github.com/AndrewO/prawn_grid/blob/ea701e625085c39fd1b3dd8fb4b4d2561c102e5c/doc/PrawnGrid.pdf
+* Merged prawn-grid, a tool for doing "grid based layouts.":http://github.com/AndrewO/prawn_grid/blob/ea701e625085c39fd1b3dd8fb4b4d2561c102e5c/doc/PrawnGrid.pdf [Andrew O'Brien] 
 * Fix a bug involving colspan width calculations (Jesús GS)
 * Allow font_style to be set on individual cells, and properly handle font size changes: [Sean Kirby]
 * Add License files to repository (License of Ruby)
