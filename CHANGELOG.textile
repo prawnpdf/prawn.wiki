@@ -4,6 +4,19 @@ h2. Prawn 0.8.1 (NOTES ARE IN DRAFT, IGNORE FOR NOW. See 0.7 notes below)
 
 This is a major release that includes many new features, fixes, and overall changes.  Prawn 0.7 users should look to upgrade to Prawn 0.8 as soon as possible, as Prawn <= 0.7 is no longer officially supported.
 
+h3. General Information
+
+Prawn is currently under heavy flux due to our attempts to identify and lock down a suitable API and feature set for 1.0.   Right now, most of the major changes are happening behind the scenes, but by 0.9, users will have a good sense of where we're going with things and what to expect.  For now, here are a few general things to note about 0.8:
+
+* We have not yet merged James Healy's templates branch, but this is only because we haven't had time to rebase it against all the core changes.  So if you've been waiting on this feature, we will hopefully get it into 0.9 for you.
+
+* We had planned to write up the necessary steps for getting *prawn-format* back into the fold, but because there is too much going on under the hood in Prawn, we're going to hold off on that.  The basic plan we have is to provide a low level API for doing inline styling in the near future (certainly before 1.0), and then encourage folks to rewrite prawn-format on top of that.  More news to come in a later release.
+
+* This is the last release that will use Gregory's legacy prawn-layout API (specifically tables).   Brad Ediger has been hard at work on a refactored version with a significantly different API, and we will merge that upstream within the next couple weeks.  When that happens, Brad will provide some notes on how to use the new code on the Prawn mailing list.
+
+* This is also the last release in which Prawn's official extensions are split across gems.  Since we only release versions in lockstep, we aren't really benefiting from the split architecture.  So, we plan to merge everything into the repository at http://github.com/sandal/prawn and also combine *prawn-core*, *prawn-security*, and *prawn-layout* into one gem.
+
+* If you've written low level extensions against Prawn 0.7, they will probably break with this release.  We're working on putting together a set of low level objects to form a core developer API.   See release notes for details, and expect even more of this in 0.9.
 
 h2. Prawn 0.7.2: 2010-01-31
 
