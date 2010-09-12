@@ -26,6 +26,21 @@ _In prawn-core:_
 * Prawn::Document.text_options removed.  
 * :spacing is now :leading for Document#text()
 
+_ In prawn-layout:_
+
+Note that this version is not compatible with Prawn 0.4.x.  To use the new prawn-layout code you *must* upgrade to Prawn 0.5.1
+
+h3. Features / Fixes / Cleanup
+
+* As previously mentioned, prawn-layout now includes padded_box, lazy_bounding_box, header, and footer
+* Merged prawn-grid, a tool for doing grid based layouts. [Andrew O'Brien]
+For details, see: http://github.com/AndrewO/prawn_grid/blob/ea701e625085c39fd1b3dd8fb4b4d2561c102e5c/doc/PrawnGrid.pdf
+* Fix a bug involving colspan width calculations (Jesús GS)
+* Allow font_style to be set on individual cells, and properly handle font size changes: [Sean Kirby]
+* Add License files to repository (License of Ruby)
+* Other minor cleanups
+ 
+
 h3. Features / Fixes / Cleanup
 
 _In prawn-core:_
@@ -36,3 +51,5 @@ _In prawn-core:_
 * Added Document#indent to allow temporary resetting x position to allow for indentation. (Jeremy Friesen)
 * Many improvements to documentation (Mikel Lindsaar)
 * A whole bunch of refactorings and cleanup (Petrik de Heus)
+
+
