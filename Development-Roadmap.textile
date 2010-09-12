@@ -68,8 +68,7 @@ h4. May 15th:
 
 Remove any feature requests that do not have implementers and sponsors:
 
-The implementer can be anyone interested in contributing to Prawn, the sponsor is a core developer who will ensure
-proper code review and forward maintenance of any accepted features.
+_(NOTE: The implementer can be anyone interested in contributing to Prawn, the sponsor is a core developer who will ensure proper code review and forward maintenance of any accepted features.)_
 
 h4. May 23rd:
 
