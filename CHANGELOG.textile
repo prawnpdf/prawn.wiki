@@ -35,6 +35,14 @@ _In prawn/core:_
 * <tt>Font#descender</tt> now returns a positive value, since it is only used as a magnitude throughout Prawn's calculations. [Daniel Nelson]
 * The <tt>:kerning</tt> option for documents was previously only capable of disabling kerning.  It is now possible to attempt to force kerning via <tt>:kerning => true</tt> [Daniel Nelson]
 
+_In prawn/layout:_
+
+Minor changes were made to adjust for API changes in prawn-core, but otherwise, no user facing changes.  Version bumped as per new convention.
+
+_In  prawn/security:_
+
+No changes.  Version bumped as per new convention.
+
 h3. Features / Fixes / Cleanup
 
 _In prawn/core:_
@@ -46,6 +54,8 @@ _In prawn/core:_
 * Added <tt>on_page_create()</tt> hook to document, see _examples/general/context_sensitive_headers.rb_ for details [Lenny Marks]
 * Refactored color setting code  [Wojciech Piekutowski] 
 * Minor fixes to transaction support [Brad Ediger]
+
+No user facing features or fixes in *prawn-layout* or *prawn-security*.
 
 h2. Prawn 0.6.3: 2009-11-17
 
