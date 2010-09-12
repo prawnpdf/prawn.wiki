@@ -1,0 +1,7 @@
+h2. Prawn 0.5.1  : 2009-09-22
+
+h3. Removed since 0.4.1:
+
+h3. Changed since 0.4.1:
+
+h3. New Features
