@@ -15,6 +15,34 @@ _It is important to remember the main goal of this project is to provide a solid
 
 There are also two third party extensions: Prawnto (for rails support), and prawn-fast-png (for linking to RMagick).  While we find both of these projects excellent, they are not officially maintained by the Prawn developers, and therefore aren't part of our development roadmap.
 
+h2. Important Things Before 0.5.1
+
+* Freeze all featurework (we need to get this release out!)
+* Ensure API docs are up to date
+* Update supporting documentation and website
+* Write some great release notes that document the changes from 0.4 clearly.
+
+h2. Important Things Before 0.6
+
+* Pull in patches that have been approved, review those that need it.
+* Add prawn-security to the prawn metagem
+* Bring in transactional rendering and associated features
+* Page numbering
+
+h2. Important Things Before 1.0
+
+* Come up with a hacking guide and some patch guidelines
+* Rewrite table implementation for greater extensibility
+* Allow arbitrary content within table cells (images, vector drawings, etc)
+* Improve header / footer support in prawn-layout (similar to PDF::Wrapper)
+* Come up with good prawn-grid examples
+* Build PDF::Writer compatibility layer (most importantly, to discover what Prawn is missing)
+* Investigate issues with tables within stretchy bounding boxes, and bounding box problems in general
+* Make stretchy bounding boxes smarter about how they stretch.
+* Establish an official and explicit "Developer API" for extensions
+* Come up with a list of who contributed what to Prawn
+* Write a short manual that shows how to use Prawn the way we do.
+
 h2. Release Schedule
 
 In the past, Prawn's release cycle was not well defined.  However, we're working on changing that, and this is the new plan.
