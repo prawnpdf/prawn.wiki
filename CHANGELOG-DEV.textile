@@ -2,7 +2,7 @@ Please be sure to read through these changes carefully when migrating between ve
 
 NOTE: These notes are about our git-based development snapshots.  Use these releases at your own risk, or if you prefer more stability, check out the "CHANGELOG":http://wiki.github.com/sandal/prawn/changelog for our officially supported gem releases.
 
-h2. Prawn 0.9.1: 2010-03-28 (IN DRAFT, IGNORE FOR NOW)
+h2. Prawn 0.9.1: 2010-03-28
 
 This is a major release that includes many new features, fixes, and overall changes. The best place to go to get a sense of what has changed and what's new is directly to the examples distributed with the source.  The following notes list just some of the highlights in what has changed over the last several weeks.  
 
