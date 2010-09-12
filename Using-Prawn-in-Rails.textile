@@ -128,3 +128,7 @@ h3. What If Prawn Still Isn't Working?
 If you have trouble following the instructions in this guide, you may want to read the relevant git / Rails documentation before asking Prawn developers for help.   The process described above could be used for vendoring pretty much any ruby library, and we've provided this guide only because the question comes up often.  Since Prawn is at a very young age, we much prefer to spend our time focusing on its development rather than on how to integrate it with other Ruby projects (including Rails).
 
 That said, if you get stuck and can't find better help elsewhere, feel free to contact us on the "Prawn mailing list":http://groups.google.com/group/prawn-ruby
+
+h3. Acknowledgments
+
+This guide, while based on the workflow of the core Prawn developers, was inspired by and is indeed quite similar to a "great article":http://kangaroobox.blogspot.com/2009/07/generating-pdfs-in-rails-using-prawn.html by Richard Hurt.  You might want to check that out for a few extra ideas.   
