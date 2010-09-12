@@ -15,7 +15,12 @@ _In prawn-core:_
 * bounding_box() now returns the generated bounding box.  This is only really useful for checking things like the final height of a stretchy box, and isn't meant to be used as alternative API to the block form. (Gregory Brown)
 
 _In prawn-layout:_
+
+No user facing API changes.
+
 _In prawn-format:_
+
+No user facing API changes.
 
 h3. Features / Fixes / Cleanup
 
@@ -42,6 +47,10 @@ Those extending Prawn will want to know about these changes as well:
 * Added ByteString to denote literal byte streams (Brad Ediger)
 
 <i>In prawn-layout:</i>
+
+* Cells should no longer have a gap between their border and background color (corny)
+* Added AndrewO's prawn-grid examples to prawn-layout. (Brad Ediger)
+
 _In prawn-format_
 
 h2. Prawn 0.5.1  : 2009-09-22
