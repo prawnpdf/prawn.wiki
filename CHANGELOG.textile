@@ -2,7 +2,7 @@ Please be sure to read through these changes carefully when migrating between ve
 
 h2. Prawn 0.5.1  : 2009-09-22
 
-This is a major release that includes many new features, fixes, and overall changes.  Prawn 0.4 users should look to upgrade to Prawn 0.5 as soon as possible, as Prawn 0.4 is no longer officially supported.
+This is a major release that includes many new features, fixes, and overall changes.  Prawn 0.4 users should look to upgrade to Prawn 0.5 as soon as possible, as Prawn 0.4 is no longer officially supported.  This also goes for Prawn 0.5.0.1, which was mainly released as an unstable developer preview.
 
 h3. General Information
 
