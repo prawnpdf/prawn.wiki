@@ -8,7 +8,7 @@ h3. General Information
 
 We have made a lot of tough decisions in this cycle, in the hopes that we can see a Prawn 1.0 in the near future.   Specifically, these are the issues to be aware of:
 
-* The *prawn/format* extension has been removed from the official prawn gem, and will no longer be supported so long as we do not have an active maintainer for it.   We will provide a comprehensive list of issues that need to be resolved with the library soon, hopefully before the 0.8 release.  But for now, if you need inline styling, you'll need to either hack prawn/format yourself to get it working with Prawn 0.7, or stick to Prawn <= 0.6 for those needs.
+* The *prawn/format* extension has been removed from the official *prawn* gem, and will not be supported at all until we have an active maintainer for it.   We will provide a comprehensive list of issues that need to be resolved with the library soon, hopefully before the 0.8 release.  But for now, if you need inline styling, you'll need to either hack prawn/format yourself to get it working with Prawn 0.7, or stick to Prawn <= 0.6 for those needs.
 
 
 
