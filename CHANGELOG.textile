@@ -47,8 +47,8 @@ Those extending Prawn will want to know about these changes as well:
 
 _In prawn-format_
 
-* Fixed an encoding bug
-* Refactored to use new extension system in prawn-core
+* Fixed an encoding bug (Jose Espinal)
+* Refactored to use new extension system in prawn-core (James Edward Gray II)
 
 h2. Prawn 0.5.1  : 2009-09-22
 
