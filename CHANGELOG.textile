@@ -7,12 +7,18 @@ This is a major release that includes many new features, fixes, and overall chan
 h3. Changed since 0.5.1:
 
 _In prawn-core:_
+
 _In prawn-layout:_
 _In prawn-format:_
 
 h3. Features / Fixes / Cleanup
 
 _In prawn-core:_
+
+* Fixed PDF format identifier to conform to spec (Brad Ediger)
+* Improved low-level handling of PDF objects via ObjectStore  (BradEdiger)
+* Added support for transactional rendering via Document#transaction  and Document#rollback (Brad Ediger)
+
 <i>In prawn-layout:</i>
 _In prawn-format_
 
