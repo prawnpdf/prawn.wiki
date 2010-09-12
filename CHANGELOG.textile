@@ -2,6 +2,12 @@ Please be sure to read through these changes carefully when migrating between ve
 
 h2. Prawn 0.6.2 : 2009-11-13
 
+h3. General Information
+
+With this release, we welcome Daniel Nelson as a core committer to Prawn.  Though most of the heavy lifting on Prawn is primarily done by our casual contributors, we need a couple people upstream to keep things organized and provide us with a bus-factor greater than 1.  Based on his recent work and expected things to come, we're glad to have Daniel join us.  
+
+Updated core committer list: Gregory Brown, Brad Ediger, James Healy, Daniel Nelson  (Jamis Buck has retired)
+
 This is a bug fix release that fixes issues with some of the new features in Prawn 0.6.   It should not introduce any incompatibilities with Prawn 0.6.1, so please upgrade immediately.
 
 h3. Bugfixes since 0.6.1
@@ -16,12 +22,6 @@ _All changes were to prawn-core_
 * create_stamp now is able to work prior to page creation (Daniel Nelson)
 
 NOTE: There is still "one known issue":http://github.com/sandal/prawn/issues#issue/56 that is somewhat severe that we have not resolved.  Currently transactions will not work when using TTF fonts in your document.  We're aware of the fact that this means that transactions are currently not m17n-friendly, and we will absolutely fix this before Prawn 0.7.  If we get this issue fixed soon, we'll get another 0.6 maintenance release out shortly after we get it resolved.   
-
-h3. General Information
-
-With this release, we welcome Daniel Nelson as a core committer to Prawn.  Though most of the heavy lifting on Prawn is primarily done by our casual contributors, we need a couple people upstream to keep things organized and provide us with a bus-factor greater than 1.  Based on his recent work and expected things to come, we're glad to have Daniel join us.  
-
-Updated core committer list: Gregory Brown, Brad Ediger, James Healy, Daniel Nelson  (Jamis Buck has retired)
 
 h2. Prawn 0.6.1 : 2009-11-10
 
