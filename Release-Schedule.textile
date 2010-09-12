@@ -23,15 +23,3 @@ Since every new major release will add new stuff, potentially take away old stuf
 h4. New minor releases come in the form of 0.k.j (e.g. 0.6.2, 0.6.3, ...)
 
 Maintenance releases will be done as needed, but we generally won't sit on any remotely important bug fix for more than a week or two before getting a new version out.  APIs will not change in minor releases, but you should still read the release notes to know what you're getting yourself into.
-
-So long as you don't depend on some buggy behavior, it should *always* be safe to upgrade from a 0.k.j release to a 0.k.j+1 release.
-
-The only notable exception is explained below.
-
-h4. Release candidates come in the form a.b.0.c
-
-_Here be dragons_
-
-Generally speaking, these snapshots are developer previews only and will hopefully be rare in the future (perhaps having one before the 1.0 release).   But these releases will not be tagged and are not officially supported, and API changes and feature add/removal can happen at will.
-
-If you accidentally install a release candidate gem, it should be fairly obvious because the gem will tell you upon install.   If you wish to avoid this entirely, just build against the *stable* branch in git, which since 0.5.1, will never contain pre-release code from edge.
