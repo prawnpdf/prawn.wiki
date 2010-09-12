@@ -31,7 +31,7 @@ h3. Community Resources:
 
 h3. Policies:
 
-    * Extension API backwards compatible across the 1.x family
+    * Extension API will remain backwards compatible across the 1.x family
     * User API can change, but deprecation warnings will be given for a full point release [1.x->1.(x+1)] before
       a change or removal is made.
     * Point releases will be done monthly, as we have in the past.
