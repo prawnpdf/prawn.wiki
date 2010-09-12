@@ -10,7 +10,7 @@ We have made a lot of decisions in this cycle, in the hopes that we can see a Pr
 
 * The *prawn/format* extension has been removed from the official *prawn* gem, and will not be supported at all until we have an active maintainer for it.   We will provide a comprehensive list of issues that need to be resolved with the library soon, hopefully before the 0.8 release.  But for now, if you need inline styling, you'll need to either hack *prawn/format* yourself to get it working with Prawn 0.7, or stick to Prawn <= 0.6 for those needs.
 
-* After conducting a vote and considering the options, we plan to stick with y=0 being at the bottom of the document for the foreseeable future.  I understand that many folks would prefer things to be done the other way around, but we feel like making this change will create more problems than it solves.   We will however, look at creating higher level APIs to solve some of the warts that result from this convention.
+* After conducting a vote amongst contributors and considering the options, we plan to stick with y=0 being at the bottom of the document for the foreseeable future.  I understand that many folks would prefer things to be done the other way around, but we feel like making this change will create more problems than it solves.   We will however, look at creating higher level APIs to solve some of the warts that result from this convention.
 
 
 
