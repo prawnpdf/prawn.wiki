@@ -42,7 +42,7 @@ _In prawn-core:_
 * Many improvements to documentation (Mikel Lindsaar)
 * A whole bunch of refactorings and cleanup (Petrik de Heus)
 
-_In prawn-layout:_
+<i>In prawn-layout:</i>
 
 * As previously mentioned, prawn-layout now includes padded_box, lazy_bounding_box, header, and footer
 * Merged prawn-grid, a tool for doing grid based layouts. [Andrew O'Brien]
