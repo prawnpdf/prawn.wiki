@@ -27,8 +27,9 @@ h3. Changed Since 0.6.3
 _In prawn/core:_
 
 * The <tt>:kerning</tt> option for documents was previously only capable of disabling kerning.  It is now possible to attempt to force kerning via <tt>:kerning => true</tt> [Daniel Nelson]
-
 * Text wrapping now automatically uses character based wrapping if a word is too long to fit on a single line.   The <tt>:wrap</tt> option has been removed in favor of a more flexible <tt>:wrap_block</tt>.  See API docs for text_box() for details. [Daniel Nelson]
+* Font#descender now returns a positive value, since it is only used as a magnitude throughout Prawn's calculations. [Daniel Nelson]
+* Fixed an issue where text descender could hang below the bottom of a bounding box (or margins). [Daniel Nelson]
 
 h3. Features / Fixes / Cleanup
 
