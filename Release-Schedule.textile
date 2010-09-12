@@ -1,5 +1,3 @@
-h2. Release Schedule
-
 In the past, Prawn's release cycle was not well defined.  However, this has changed, and we now do our best to follow the process described below.
 
 h3. Git Branches
