@@ -28,7 +28,7 @@ So long as you don't depend on some buggy behavior, it should *always* be safe t
 
 The only notable exception is explained below.
 
-h4. Release candidates come in the form 0.k.0.j
+h4. Release candidates come in the form a.b.0.c
 
 _Here be dragons_
 
