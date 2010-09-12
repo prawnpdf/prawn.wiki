@@ -27,6 +27,15 @@ Now, prawn-core depends on some helper utilities, such as ttfunk and pdf-inspect
 
 Note that when installing your Rails app on a staging or production server, you will need to init and update the submodule you just created in your project. That is, run these two commands from the root of your project to bring in Prawn. Then cd into vendor/prawn and run them again to bring in ttfunk and pdf-inspector.
 
+h3. Installing Dependencies
+
+Prawn requires the pdf/reader library, so you'll need to install it:<pre>  $ gem install pdf-reader</pre>
+
+Or, use this in environment.rb:<pre>config.gem "pdf-reader"</pre>
+
+Then run:<pre>  $ rake gems:install
+  $ rake gems:unpack</pre>
+
 h3. Telling Rails Where To Find Prawn
 
 At this point, you've got *prawn-core* downloaded, you just need to tell Rails where to find it.
