@@ -1,0 +1,24 @@
+Due to limited resources for testing, only the following PDF viewer applications are officially supported for use with Prawn:
+
+* Preview on OS X 10.5 / 10.6
+* Adobe Acrobat Reader (latest released version) on all platforms 
+
+h2. Rationale
+
+We are a small development team, and we do not have the resources to test every release on every possible OS / reader combination.
+
+Compatibility patches for any unsupported viewer will be accepted as long as they do not break the supported viewers. 
+
+h2. Potential Remedies
+
+1. Any unsupported viewer can be officially supported if someone volunteers to test and maintain compatibility with it. This way, rather than closing tickets, we will just assign them to that person, and it will be up to them to find a suitable patch.  It'll be this person's job to make sure we pull in their fixes and that they make it into official releases. 
+
+2. For those who can't commit to long term maintenance, we will happily accept any compatibility patch that doesn't break officially supported viewers. So, if you have a problem, roll your sleeves up, and your fix will make its way into the official builds. 
+
+3. We welcome open conversation. Please feel free to discuss this support policy on the "Prawn mailing list":http://groups.google.com/group/prawn-ruby.
+
+4. Just because a PDF viewer isn't officially supported doesn't mean it won't work. However, use non-supported viewers at your own risk.
+
+h2. Compatibility Notes for Unsupported Viewers
+
+If you have any comments on compatibility with unsupported PDF viewers, please feel free to add them here. Anyone with a Github account can edit this page and add notes.
