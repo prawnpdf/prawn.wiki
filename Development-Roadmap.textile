@@ -2,6 +2,16 @@ Prawn is currently alpha software edging towards beta.
 
 It's not production ready, and unless you're willing to keep up with the latest changes in the source, you might want to wait until after an official 1.0 release to work with it.  That said, if you're interested in helping out or knowing what's left to be done, this is the document for you.
 
+h3. Prawn's components.
+
+Currently, Prawn is made up of three components:  *prawn-core*, *prawn-format*, and *prawn-layout*.
+We have also broken our TTF support out into its own package *ttfunk*, but this can be considered part of *prawn-core*.
+
+There are also two third party extensions: Prawnto (for rails support), and prawn-fast-png (for linking to RMagick)
+
+
+
+
 h2. Release Schedule
 
 In the past, Prawn's release cycle was not well defined.  However, we're working on changing that, and this is the new plan.
