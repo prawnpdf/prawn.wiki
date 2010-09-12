@@ -8,6 +8,8 @@ h3. General Information
 
 We have made a lot of decisions in this cycle, in the hopes that we can see a Prawn 1.0 in the near future.   Specifically, these are the issues to be aware of:
 
+* Because we never used RubyForge for anything but gem hosting, and RubyForge's gem index has been shut down in favor of Gemcutter, we will no longer be uploading files to RubyForge.  Please see "Prawn's Gemcutter page":http://gemcutter.org/gems/prawn for gem related stuff. 
+
 * The *prawn/format* extension has been removed from the official *prawn* gem, and will not be supported at all until we have an active maintainer for it.   We will provide a comprehensive list of issues that need to be resolved with the library soon, hopefully before the 0.8 release.  But for now, if you need inline styling, you'll need to either hack *prawn/format* yourself to get it working with Prawn 0.7, or stick to Prawn <= 0.6 for those needs.
 
 * The *prawn/layout* extension is currently feature frozen pending a major rewrite, to be conducted by Brad Ediger.  We will be accepting patches for bugs in the old codebase, but any new featurework will need to wait until the rewrite happens.   We hope to have a quick thaw on this, having the new *prawn/layout* codebase in place in time for the 0.8 release, but time will tell.
