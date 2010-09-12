@@ -28,10 +28,10 @@ h2. Important Things Before 0.6
 * Add prawn-security to the prawn metagem
 * Bring in transactional rendering and associated features
 * Page numbering
+* Come up with a hacking guide and some patch guidelines
 
 h2. Important Things Before 1.0
 
-* Come up with a hacking guide and some patch guidelines
 * Rewrite table implementation for greater extensibility
 * Allow arbitrary content within table cells (images, vector drawings, etc)
 * Fallback font support to make m17n easier
