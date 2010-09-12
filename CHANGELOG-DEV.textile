@@ -15,3 +15,5 @@ This is a major release that includes many new features, fixes, and overall chan
 * We have now support for full justification of text and m17n-safe hyphenation. (Daniel Nelson)
 
 * We have a brand new table generation API that provides a much greater deal of control over rows and columns and individual cell styling.  We also now have support for nested tables.  The downside is that this code is very new, and is still missing some of the features that our Prawn 0.8 table code supported.  Rest assured, we plan to flesh out the missing bits long before our 1.0 release (Brad Ediger).
+
+Again, be sure to note that the above list isn't comprehensive.  However, it should provide a good starting point for exploring some of the new functionality.
