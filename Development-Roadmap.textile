@@ -34,6 +34,7 @@ h2. Important Things Before 1.0
 * Come up with a hacking guide and some patch guidelines
 * Rewrite table implementation for greater extensibility
 * Allow arbitrary content within table cells (images, vector drawings, etc)
+* Fallback font support to make m17n easier
 * Improve header / footer support in prawn-layout (similar to PDF::Wrapper)
 * Come up with good prawn-grid examples
 * Build PDF::Writer compatibility layer (most importantly, to discover what Prawn is missing)
