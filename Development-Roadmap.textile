@@ -8,7 +8,7 @@ Currently, Prawn is made up of four components:  *prawn-core*, *prawn-format*,  
 
 All of these components will get installed for you when you do:  @gem install prawn@
 
-*HOWEVER, PLEASE NOTE THAT prawn-format IS CURRENTLY UNMAINTAINED AND WILL BE REMOVED IN PRAWN 0.7*
+_HOWEVER, PLEASE NOTE THAT prawn-format IS CURRENTLY UNMAINTAINED AND WILL BE REMOVED IN PRAWN 0.7_
 
 _Our expectation for Prawn 1.0 is mainly that *prawn-core* will be very stable and capable.  Our other components may still continue to grow and change after the 1.0 release, but will have a baseline level of functionality for everyday PDF needs._
 
