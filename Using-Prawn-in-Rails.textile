@@ -86,7 +86,7 @@ We're almost done.  All that's left to do is to register a mime type in _config/
 
 Now everything should be all set, so let's give it a quick test.
 
-h3.  Rendering PDFs from your controllers.
+h3.  Rendering PDFs
 
 Suppose we have the following code in _app/reports/hello_report.rb_:
 
