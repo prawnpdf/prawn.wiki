@@ -1,1 +1,3 @@
+Prawn is a pure Ruby PDF generation library that aims to make low level PDF generation tasks easy.
+
 h2. Getting Started
