@@ -26,7 +26,7 @@ _In prawn-core:_
 * Prawn::Document.text_options removed.  
 * :spacing is now :leading for Document#text()
 
-_ In prawn-layout:_
+_In prawn-layout:_
 
 Note that this version is not compatible with Prawn 0.4.x.  To use the new prawn-layout code you *must* upgrade to Prawn 0.5.1
 However, the API should be mostly backwards compatible.
