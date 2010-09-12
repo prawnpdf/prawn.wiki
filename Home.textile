@@ -5,3 +5,9 @@ h2. Getting Started
 Prawn has a lot of examples available for you to try out.  These are split out by package, see "prawn-core":http://github.com/sandal/prawn/tree/stable/examples/  for most core functionality, "prawn-layout":http://github.com/sandal/prawn-layout/tree/stable/examples/ for tables and grid based layout helpers, and "prawn-format":http://github.com/sandal/prawn-format/tree/stable/examples/ for inline styling.  Although these examples are mainly designed to test our featureset rather than solve practical problems, you'll get a good sense of what Prawn can do by looking through them.  If the examples seem to cover most of your needs, there is a good chance that Prawn will work out for you.
 
 After you've successfully read through and run some examples (either via git or Rubygems), you'll want to read out "project roadmap.":http://wiki.github.com/sandal/prawn/development-roadmap  This document explains a lot of the finer points of how we run the project, and will help you decide what versions of Prawn you should be using in your projects.
+
+Once you've done these two things, you'll be ready to start hacking on your first Prawn project.  We wish you luck, and will be happy to help when you run into problems.
+
+h2.  Keeping Track of Changes.
+
+Prawn changes rapidly, and API compatibility may break on every major release.  Though this is described in detail in the roadmap, the short story is that you're expected to read the [[CHANGELOG]] on every new release, large or small.
