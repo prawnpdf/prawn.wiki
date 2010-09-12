@@ -6,4 +6,4 @@ h2. Release Schedule
 
 In the past, Prawn's release cycle was not well defined.  However, we're working on changing that, and this is the new plan.
 
-We maintain two mainline branches meant for public consumption, _stable_ and _master_.
+We maintain two mainline branches meant for public consumption, *stable* and *master*.
