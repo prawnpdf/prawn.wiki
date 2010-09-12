@@ -1,3 +1,5 @@
+Please be sure to read through these changes carefully when migrating between versions of Prawn, and "let us know":http://groups.google.com/group/prawn-ruby if you run into any problems or find something missing from these notes.
+
 h2. Prawn 0.5.1  : 2009-09-22
 
 h3. Removed since 0.4.1:
