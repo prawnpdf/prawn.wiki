@@ -29,8 +29,8 @@ Users will appreciate the following items:
 * Added "stamps" which allow for repeatable elements via XObjects.  See Prawn::Stamp. (Daniel Nelson)
 * Added stroke cap and join styles, see Graphics::CapStyle  and Graphics::JoinStyle (Daniel Nelson)
 * Stretchy bounding boxes now calculate height as the largest distance the box has been stretched to, rather than the last evaluated distance from the top of the box.  See the bounding box examples for clarification. (Gregory Brown)
-* Added move_cursor_to() to allow for moving the y position relative to the bottom boundary. (Gregory Brown)
-
+* Added Document#move_cursor_to() to allow for moving the y position relative to the bottom boundary. (Gregory Brown)
+* Added Document#number_pages() for "Page k of n" style page numbering templates.
 
 Those extending Prawn will want to know about these changes as well:
 
