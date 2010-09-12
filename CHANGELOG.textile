@@ -25,6 +25,7 @@ _In prawn-core:_
 * Raise Errors::NotOnPage if font is called without a current page (Brad Ediger)
 * Prawn::Document.text_options removed.  
 * :spacing is now :leading for Document#text()
+* Font#normalize_encoding now non-destructive, use Font#normalize_encoding!() to modify in place.
 
 _In prawn-layout:_
 
@@ -38,8 +39,11 @@ _In prawn-core:_
 * Added Document#min_version to internals, to allow extensions to set a minimum PDF version other than the one Prawn provides.  (James Healy)
 * Added Document#column_box to allow flowing text from column to column (Paul Ostazeski)
 * Added Document#indent to allow temporary resetting x position to allow for indentation. (Jeremy Friesen)
+* Added support for document metadata properties (John Weathers)
 * Many improvements to documentation (Mikel Lindsaar)
+* Output a newline after %EOF to make Ghostscript and ImageMagick happy
 * A whole bunch of refactorings and cleanup (Petrik de Heus)
+* Minor documentation fix (Brandon Hauff)
 
 <i>In prawn-layout:</i>
 
