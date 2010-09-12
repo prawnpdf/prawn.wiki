@@ -11,12 +11,16 @@ This adds support for encryption, password protection, and permissions to Prawn.
 
 Example:
 
+<pre>
+  require "prawn"
+  require "prawn/security"  
+
   Prawn::Document.generate("hello_foo.pdf") do
     text "Hello, world!"
     encrypt_document :user_password => 'foo', :owner_password => 'bar',
       :permissions => { :print_document => false }
   end
-
+</pre>
 
 
 h3. Changed since 0.5.1:
