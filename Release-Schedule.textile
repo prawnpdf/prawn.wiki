@@ -18,8 +18,7 @@ Since Prawn 0.5.1, our releases have been calendar-time based rather than featur
 
 h4. Releases are git-only until 1.0
 
-If you need to run Prawn as a gem and want to use a supported version, use the latest 0.8.x release via rubygems.org
-Otherwise, you're expected to configure Prawn manually or build a gem from source for 0.9+ up until 1.0.   We know this might be an inconvenience for some of our users, and we will resume regular gem releases after 1.0.
+If you need to run Prawn as a gem and want to use a supported version, use the latest 0.8.x release via rubygems.org.  Otherwise, you're expected to configure Prawn manually or build a gem from source for 0.9+ up until 1.0.   We know this might be an inconvenience for some of our users, and we will resume regular gem releases after 1.0.
 
 h4. Bleeding edge code is numbered 0.k.0 (e.g. 0.8.0, ...)
 
