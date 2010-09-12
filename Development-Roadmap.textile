@@ -1,4 +1,4 @@
-DRAFT:  IGNORE FOR NOW!
+The following is a specification for Prawn 1.0, but it should be considered as a set of guidelines, not hard and fast rules.  We reserve the right to deviate from this plan, but will make a good faith effort to stick to it.
 
 h2. Our Vision (to be realized in 1.0)
 
