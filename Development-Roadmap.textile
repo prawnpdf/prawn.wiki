@@ -67,24 +67,26 @@ May 8th:
 
 Feature requests are now closed until the 1.0 release or until all approved tickets are closed.  In order for a new non-trivial feature to be added before the release, it will require unanimous agreement from the core developers.  We do reserve the right to add features as needed to ensure we provide support for "Basic Document Generation", as defined at the bottom of this document.
 
-May 23rd:
+h4. May 23rd:
 
 Decide whether to keep or revert DocumentBuilder.  
 
-June 1st:
+h4. June 1st:
 
 If DocumentBuilder was kept, spec freeze at this time.   We should know all of the ways we plan to modify the public API and have tickets assigned for them.
 
 Spec freeze on positioning.  At this point, we should know what changes we want to make (if at all) to Prawn's box model, and have tickets set up for them.   If a decision is not reached by this point, Prawn will ship with the existing bounding_box functionality, and the 0.8.x features (span, column_box, ...) will be reinstated.
 
-June 15th to July 15th:
+h4. June 15th to July 15th:
 
     * No new major features will be added, APIs will be locked down
     * Documentation audit cross-project
     * As much performance tuning as we can squeeze out.
     * Additional community documentation and testing
 
-On or around July 15th:  1.0 Release and major Unicorn and Rainbow party!
+h4. On or around July 15th:  
+
+1.0 Release and major Unicorn and Rainbow party!
 
 h3. Core Functionality for "Basic Documents":
 
