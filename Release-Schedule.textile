@@ -20,6 +20,8 @@ h4. Releases are git-only until 1.0
 
 If you need to run Prawn as a gem and want to use a supported version, use the latest 0.8.x release via rubygems.org.  Otherwise, you're expected to configure Prawn manually or build a gem from source for 0.9+ up until 1.0.   We know this might be an inconvenience for some of our users, and we will resume regular gem releases after 1.0.
 
+Downstream packagers are encouraged to NOT package Prawn's 0.9+ release until 1.0.  It will only confuse your users.
+
 h4. Bleeding edge code is numbered 0.k.0 (e.g. 0.8.0, ...)
 
 You don't want to be using these unless you're helping test or developing new features, because they're not actually releases.   They'll never be tagged, and seldom (if ever) publicly released as gems.
