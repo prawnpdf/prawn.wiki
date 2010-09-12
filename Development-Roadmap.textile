@@ -14,36 +14,20 @@ _Our expectation for Prawn 1.0 is mainly that *prawn-core* will be very stable a
 
 _It is important to remember the main goal of this project is to provide a solid foundation for low level PDF work, *not* to make every PDF reporting task easy out of the box.  The key benefit of this approach is that Prawn will be able to evolve to fit the needs of our users through extensions even once the core library has stabilized and cooled down._
 
-There are also two third party extensions: Prawnto (for rails support), and prawn-fast-png (for linking to RMagick).  While we find both of these projects excellent, they are not officially maintained by the Prawn developers, and therefore aren't part of our development roadmap.
-
-h2. Important Things Before 0.5.1
-
-* Freeze all featurework (we need to get this release out!)
-* Ensure API docs are up to date
-* Update supporting documentation and website
-* Write some great release notes that document the changes from 0.4 clearly.
-
-h2. Important Things Before 0.6
-
-* Pull in patches that have been approved, review those that need it.
-* Add prawn-security to the prawn metagem
-* Bring in transactional rendering and associated features
-* Page numbering
-* Come up with a hacking guide and some patch guidelines
+There are also a number of  "third party extensions to Prawn":http://wiki.github.com/sandal/prawn/prawn-extensions-and-tools .  While we find these projects very exciting, they are not officially maintained by the Prawn developers, and therefore aren't part of our development roadmap.
 
 h2. Important Things Before 1.0
 
+* Come up with a hacking guide and some patch guidelines
 * Rewrite table implementation for greater extensibility
 * Allow arbitrary content within table cells (images, vector drawings, etc)
 * Fallback font support to make m17n easier
-* Improve header / footer support in prawn-layout (similar to PDF::Wrapper)
 * Come up with good prawn-grid examples
 * Build PDF::Writer compatibility layer (most importantly, to discover what Prawn is missing)
 * Investigate issues with tables within stretchy bounding boxes, and bounding box problems in general
-* Make stretchy bounding boxes smarter about how they stretch.
 * Establish an official and explicit "Developer API" for extensions
 * Come up with a list of who contributed what to Prawn
-* Write a short manual that shows how to use Prawn the way we do.
+* Write a series of guides that shows how to use Prawn the way we do.
 
 h2. Release Schedule
 
@@ -63,17 +47,14 @@ h3. Release numbering / time frame
 
 Releases from 0.5.1 forward will be time based rather than feature milestone based.  We hope this rolling release cycle will make Prawn releases smaller and more manageable for users.
 
-h4. New major releases come in the form of 0.k.1
+h4. New major releases come in the form of 0.k.1 (e.g. 0.5.1, 0.6.1, ...)
 
-Prawn 0.5.1 will be a new major release.   It will break compatibility with Prawn 0.4, introducing many new features and other goodies.
-
-New releases will be done monthly, starting on 2009-09-15, and will represent everything currently in master that is stable enough for public release.  We will repeat this process until we feel we're ready for a 1.0 release.
+New releases are done roughly monthly, and will represent everything currently in master that is stable enough for public release.  We will repeat this process until we feel we're ready for a 1.0 release.
 
 Since every new major release will add new stuff, potentially take away old stuff, and break API compatibility, be absolutely sure you read the release notes before an upgrade.
 
-h4. New minor releases come in the form of 0.k.j
+h4. New minor releases come in the form of 0.k.j (e.g. 0.6.2, 0.6.3, ...)
 
-As we fix bugs in 0.5, you'll see releases like 0.5.1, 0.5.2, 0.5.3, etc.
 APIs will not change in minor releases, but you should still read the release notes to know what you're getting yourself into.
 
 So long as you don't depend on some buggy behavior, it should *always* be safe to upgrade from a 0.k.j release to a 0.k.j+1 release.
@@ -83,8 +64,6 @@ h4. Release candidates come in the form 0.k.0.j
 
 _Here be dragons_
 
-For example, the current version of Prawn at the time of writing is 0.5.0.1, meaning Prawn 0.5, RC 1
-
 Generally speaking, these snapshots are developer previews only and will hopefully be rare in the future (perhaps having one before the 1.0 release).   But these releases will not be tagged and are not officially supported, and API changes and feature add/removal can happen at will.
 
-If you accidentally install a release candidate gem, it should be fairly obvious because the gem will tell you upon install.   If you wish to avoid this entirely, just build against the *stable* branch in git, which after 0.5.1, will never contain pre-release code.
+If you accidentally install a release candidate gem, it should be fairly obvious because the gem will tell you upon install.   If you wish to avoid this entirely, just build against the *stable* branch in git, which since 0.5.1, will never contain pre-release code from edge.
