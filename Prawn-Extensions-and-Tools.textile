@@ -2,7 +2,7 @@ Below are some tools and extensions for Prawn built by the community.  Some are 
 
 h3. Tools used by Prawn that may be useful elsewhere
 
-* "pdf-reader":http://github.com/yob/pdf-reader The PDF::Reader library implements a PDF parser conforming as much as possible to the PDF
+* "pdf-reader":http://github.com/yob/pdf-reader The PDF::Reader library implements a PDF parser 
 * "pdf-inspector":http://github.com/sandal/pdf-inspector A collection of PDF::Reader based analysis classes for inspecting PDF output.
 * "ttfunk":http://github.com/sandal/ttfunk TTF Font Processing
 
