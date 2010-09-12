@@ -18,6 +18,9 @@ Prawn is currently under heavy flux due to our attempts to identify and lock dow
 
 * If you've written low level extensions against Prawn 0.7, they will probably break with this release.  We're working on putting together a set of low level objects to form a core developer API.   See release notes for details, and expect even more of this in 0.9.
 
+* Finally, we've relaxed our "no users, only contributors" policy within the Prawn community.   We are asking that folks identify development discussions on the mailing list with the [dev] subject tag, but welcome general user discussion as well now.  Details:
+http://groups.google.com/group/prawn-ruby/browse_thread/thread/01105170193b2671
+
 h2. Prawn 0.7.2: 2010-01-31
 
 h3. General Information
