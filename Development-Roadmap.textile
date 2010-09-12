@@ -65,8 +65,7 @@ h3. Timeline
 
 May 8th:
 
-Feature requests are now closed until the 1.0 release or until all approved tickets are closed.  
-In order for a new non-trivial feature to be added before the release, it will require unanimous agreement from the core developers.
+Feature requests are now closed until the 1.0 release or until all approved tickets are closed.  In order for a new non-trivial feature to be added before the release, it will require unanimous agreement from the core developers.  We do reserve the right to add features as needed to ensure we provide support for "Basic Document Generation", as defined at the bottom of this document.
 
 May 23rd:
 
