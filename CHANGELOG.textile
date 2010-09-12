@@ -20,7 +20,7 @@ _In prawn-layout:_
 
 _In prawn-format:_
 
-* Fixed internal links in basic forrmatting example [#11] (jlh)
+* Fixed internal links in basic formatting example [#11] (jlh)
 * width_of() and height_of() now should work as they did in 0.5.x  [#12,#13] (Gregory Brown)
 
 As a result of fixes in core, Prawn::Format should work in classes inherited from Prawn::Document, and links should now work again.
