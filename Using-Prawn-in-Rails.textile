@@ -105,7 +105,6 @@ Rendering this report from a controller is easy!
   class HelloController < ApplicationController
 
      def index
-
       output = HelloReport.new.to_pdf
 
       respond_to do |format|
