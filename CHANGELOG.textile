@@ -26,7 +26,13 @@ _In prawn-core:_
 * Prawn::Document.text_options removed.  
 * :spacing is now :leading for Document#text()
 
-
-h3. New Features
+h3. Features / Fixes / Cleanup
 
 _In prawn-core:_
+
+* Unsupported image types now throw a better error [James Healy]
+* Added Document#min_version to internals, to allow extensions to set a minimum PDF version other than the one Prawn provides.  (James Healy)
+* Added Document#column_box to allow flowing text from column to column (Paul Ostazeski)
+* Added Document#indent to allow temporary resetting x position to allow for indentation. (Jeremy Friesen)
+* Many improvements to documentation (Mikel Lindsaar)
+* A whole bunch of refactorings and cleanup (Petrik de Heus)
