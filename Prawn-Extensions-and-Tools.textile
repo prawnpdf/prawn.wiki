@@ -9,6 +9,7 @@ h3. Tools used by Prawn that may be useful elsewhere
 h3. Third Party Extensions
 
 * "prawn-js":http://github.com/yob/prawn-js A small extension to prawn that simplifies embedding JavaScript in your PDF files
+* "prawn-forms":http://github.com/yob/prawn-forms A prawn extension library for adding interactive forms
 * "Prawnto":http://github.com/thorny-sun/prawnto A featureful Rails plugin leveraging Prawn to produce compiled pdf views
 * "prawn-fast-png":http://github.com/amberbit/prawn-fast-png An extension of Prawn that improves the performance when embedding PNG images containing an alpha channel
 * "PrawnVectorImport":http://github.com/Bluejade/PrawnVectorImport Reads an EPS/Illustrator/PDF file and generates code for rendering in Prawn the vector content of that file
