@@ -10,7 +10,7 @@ Note that our bug trackers have moved from lighthouse, and are now on Github:
    format: "http://github.com/sandal/prawn-format/issues":http://github.com/sandal/prawn-format/issues
 
 Also note that Jamis Buck has retired as a Prawn core developer, so the new home for prawn-format is:
-http://github.com/sandal/prawn-format
+"http://github.com/sandal/prawn-format":http://github.com/sandal/prawn-format
 
 h3. Removed since 0.4.1:
 
