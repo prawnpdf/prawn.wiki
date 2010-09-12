@@ -72,6 +72,10 @@ There are a number of ways to add sections and page indexes, so be sure to check
    end
 </pre>
 
+For those who understand matrix transformations at the PDF level, there is also a low level transformation_matrix() call that is a direct wrapper on the "cm" operator.   (Michaël Witrant)
+
+
+
 * Fixed yet another encoding issue with AFM fonts (Daniel Nelson)
 
 _No significant changes to prawn-layout or prawn-security_
@@ -80,7 +84,7 @@ h2. Prawn 0.7.2: 2010-01-31
 
 h3. General Information
 
-Thanks again to our vigilant users for quickly spotting bugs in the 0.7 codebase.
+Thanks again to our vigilant users for quickly spotting bugs in the 0.7 codebase
 
 h3. Fixes and cleanup since 0.7.1
 
