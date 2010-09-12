@@ -32,6 +32,7 @@ _In prawn-core:_
 * PDF version is raised to 1.4 when PNG images are included w. alpha channels. (Brad Ediger)
 * You can no longer provide :at to the text() method.  Instead, you will want to use draw_text() or text_box() if you need control over positioning. (Daniel Nelson) --- *_This one will probably break your code, so pay attention!_*
 * Prawn::ObjectStore is now Prawn::Core::ObjectStore (Gregory Brown)
+* BoundingBox now requires :width to be set, raises an error otherwise (Gregory Brown)
 
 _No user facing changes to prawn-layout or prawn-security_
 
