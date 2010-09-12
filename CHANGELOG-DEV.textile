@@ -4,6 +4,8 @@ NOTE: These notes are about our git-based development snapshots.  Use these rele
 
 h2. Prawn 0.9.1: 2010-03-28 (IN DRAFT, IGNORE FOR NOW)
 
-This is a major release that includes many new features, fixes, and overall changes.  The following notes list just some of the highlights in what has changed over the last several weeks.
+This is a major release that includes many new features, fixes, and overall changes. The best place to go to get a sense of what has changed and what's new is directly to the examples distributed with the source.  The following notes list just some of the highlights in what has changed over the last several weeks.  
 
 * Prawn's code has been unified into a single git repository, with prawn-security and prawn-layout merged into what was previously known as prawn-core.  This means we've done away with the metagem.
+
+* We have created a new set of Prawn::Core::* tools that form the beginnings of our extension API.  This will help make writing code that manipulates low level features in Prawn much better.
