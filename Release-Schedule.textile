@@ -14,6 +14,10 @@ h3. Release numbering / time frame
 
 Since Prawn 0.5.1, our releases have been calendar-time based rather than feature milestone based.  We hope this rolling release cycle will make Prawn releases smaller and more manageable for users.
 
+h4. Bleeding edge code is numbered 0.k.0 (e.g. 0.8.0, ...)
+
+You don't want to be using these, because they're not actually releases.   They'll never be tagged, and seldom (if ever) publicly released as gems.
+
 h4. New major releases come in the form of 0.k.1 (e.g. 0.5.1, 0.6.1, ...)
 
 New releases are done roughly monthly, and will represent everything currently in master that is stable enough for public release.  We will repeat this process until we feel we're ready for a 1.0 release.
