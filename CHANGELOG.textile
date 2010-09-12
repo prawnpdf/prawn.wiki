@@ -39,7 +39,7 @@ h3. Features / Fixes / Cleanup
 
 _In prawn-core:_
 
-* We now have support for PDF outlines.  This produces a nested index that appears alongside the PDF in supported viewers.  Here's a quick example to get you going:
+* We now have support for PDF outlines.  This produces a nested index that appears alongside the PDF in supported viewers.  (Jonathan Greenberg)
 
 <pre>
     Prawn::Document.generate(outlined document) do
@@ -56,9 +56,9 @@ _In prawn-core:_
   end
 </pre>
 
-There are a number of ways to add sections and page indexes, so be sure to check out the rest of the examples as well as the documentation for Prawn::Outline.  (Jonathan Greenberg)
+There are a number of ways to add sections and page indexes, so be sure to check out the rest of the examples as well as the documentation for Prawn::Outline.  
 
-* Added matrix transformations for scaling, rotation, and translation of arbitrary content.  Example:
+* Added matrix transformations for scaling, rotation, and translation of arbitrary content.   (Michaël Witrant)
 
 <pre>
    x      = 300
@@ -72,9 +72,18 @@ There are a number of ways to add sections and page indexes, so be sure to check
    end
 </pre>
 
-For those who understand matrix transformations at the PDF level, there is also a low level transformation_matrix() call that is a direct wrapper on the "cm" operator.   (Michaël Witrant)
+For those who understand matrix transformations at the PDF level, there is also a low level transformation_matrix() call that is a direct wrapper on the "cm" operator.  
 
+* It is now possible to rotate text boxes.  See the :rotation and :rotate_around options.  (Daniel Nelson)
+* repeat() now works with dynamic content  (Jonathan Greenberg)  
 
+<pre>
+  repeat(:all, :dynamic => true) do
+    draw_text page_number, :at => [500, 0]
+  end
+</pre>
+
+Note that :dynamic => true should only be used when the content in the block changes from page to page.  Static repeaters (the default) are far more efficient due to their use of PDF XObjects.
 
 * Fixed yet another encoding issue with AFM fonts (Daniel Nelson)
 
