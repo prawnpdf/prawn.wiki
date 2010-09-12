@@ -6,7 +6,7 @@ h3. General Information
 
 Thanks again to our vigilant users for quickly spotting bugs in the 0.7 codebase.
 
-h3.Fixes and cleanup since 0.7.1
+h3. Fixes and cleanup since 0.7.1
 
 _In prawn-core:_
 
