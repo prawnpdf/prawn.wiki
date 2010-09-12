@@ -12,11 +12,17 @@ We have made a lot of decisions in this cycle, in the hopes that we can see a Pr
 
 * The *prawn/layout* extension is currently feature frozen pending a major rewrite, to be conducted by Brad Ediger.  We will be accepting patches for bugs in the old codebase, but any new featurework will need to wait until the rewrite happens.   We hope to have a quick thaw on this, having the new *prawn/layout* codebase in place in time for the 0.8 release, but time will tell.
 
+* We are making our version numbering a bit more consistent across our subprojects.  You'll notice in this release that prawn-core, prawn-layout, and prawn-security all carry the same version number: 0.7.1.   If we do any maintenance releases, we'll bump the third version number on any of the codebases we touch.   When Prawn 0.8 is released, all subprojects will ship with the version 0.8.1, whether or not they've had any API breaking changes.  We are hoping this helps people easily see what versions are compatible with each other.
+
 * We have changed our documentation policy.  All patches we merge into the master and stable branches of officially supported components of Prawn will have adequate API documentation for all public functions that aren't explicitly marked with :nodoc:.  So please help out by documenting your code before submitting a pull request.  While it's possible a core developer or someone else will do it for you, it definitely helps move things along to add any relevant docs yourself.
 
 * After conducting a vote amongst contributors and considering the options, we plan to stick with y=0 being at the bottom of the document for the foreseeable future.  I understand that many folks would prefer things to be done the other way around, but we feel like making this change will create more problems than it solves.   We will however, look at creating higher level APIs to solve some of the warts that result from this convention.
 
 * We plan to release Prawn 1.0 some time  in Q2 2010.  Soft feature freeze will happen no later than April 1st, 2010 with a hard freeze about 1 month before 1.0's release.   More details will come soon, but what this means is that if you have any major changes you want to introduce to Prawn, you should start that conversation as soon as possible on our mailing list.
+
+h3. Changed Since 0.6.3
+
+h3. Features / Fixes / Cleanup
 
 
 
