@@ -11,7 +11,7 @@ Our users are already writing extensions to Prawn that do all sorts of exciting 
 
 In essence we're bringing the sort of modularity and aggressive code re-use found in web development to the printable document problem space.  With your help, we can make what used to be a giant pain in the ass into something enjoyable.  Please put the platform to good use, share with your fellow hackers, and enjoy!
 
-h3. Broad Goals
+h3. Broad Goals:
 
     * Increase our developer API to the point of being comprehensive in nature
     * Remove high level features that are rare or incomplete, or poorly implemented
@@ -27,8 +27,7 @@ h3. Community Resources:
     * We want to write a wide range of topical guides to help people understand Prawn in the larger sense.  
       Please let us know what topics would be most interesting to you.
 
-
-Policies:
+h3. Policies:
 
     * Extension API backwards compatible across the 1.x family
     * User API can change, but deprecation warnings will be given for a full point release [1.x->1.(x+1)] before
