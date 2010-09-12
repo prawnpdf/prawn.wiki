@@ -12,7 +12,7 @@ Every time there is a new major release, *master* gets merged into *stable*, and
 
 h3. Release numbering / time frame
 
-Releases from 0.5.1 forward will be time based rather than feature milestone based.  We hope this rolling release cycle will make Prawn releases smaller and more manageable for users.
+Since Prawn 0.5.1, our releases have been calendar-time based rather than feature milestone based.  We hope this rolling release cycle will make Prawn releases smaller and more manageable for users.
 
 h4. New major releases come in the form of 0.k.1 (e.g. 0.5.1, 0.6.1, ...)
 
