@@ -22,7 +22,13 @@ _In prawn-core:_
 * Added a simple system for defining extensions to Prawn::Document via Prawn::Extendable (James Edward Gray II)
 * Added Document#group() to group contents within the same column or page (Brad Ediger)
 * Added for stroke dashing.  See the dash(), undash() and dashed?() methods on Document  (Daniel Nelson)
-* Fixed a bug in NameTree insertion when nodes are already in insertion order [#48] (Jean Luc)
+* Fixed a bug in NameTree insertion when nodes are already in insertion order [#48] (JeanLuc)
+* Added a :margin option for Document#new and Document#start_new_page, can be specified as a single value or CSS shorthand. [#18] (Henrik Nyh)
+* Added transparency support for PDF Vector graphics, see Prawn::Graphics::Transparency.  (Daniel Nelson)
+* Added "stamps" which allow for repeatable elements via XObjects.  See Prawn::Stamp. (Daniel Nelson)
+* 
+
+* Updated some outdated documentation
 
 <i>In prawn-layout:</i>
 _In prawn-format_
