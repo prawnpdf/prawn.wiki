@@ -39,6 +39,25 @@ h3. Features / Fixes / Cleanup
 
 _In prawn-core:_
 
+* We now have support for PDF outlines.  This produces a nested index that appears alongside the PDF in supported viewers.  Here's a quick example to get you going:
+
+<pre>
+    Prawn::Document.generate(outlined document) do
+      text "Page 1. This is the first Chapter. "
+      start_new_page
+      text "Page 2. More in the first Chapter. "
+      start_new_page
+      define_outline do
+        section 'Chapter 1', :page => 1, :closed => true do
+           page 1, :title => 'Page 1'
+           page 2, :title => 'Page 2'
+        end
+     end
+  end
+</pre>
+
+There are a number of ways to add sections and page indexes, so be sure to check out the rest of the examples as well.  (Jonathan Greenberg)
+
 * Fixed yet another encoding issue with AFM fonts (Daniel Nelson)
 
 _No significant changes to prawn-layout or prawn-security_
