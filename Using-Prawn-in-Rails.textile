@@ -4,6 +4,8 @@ In this guide, we'll be going over the way that the core Prawn developers tend t
 
 h3.  Vendoring Prawn Into Your Project
 
+If you are using Bundler to manage your gem dependencies and you want to pull in Prawn with git, you need to add ":submodules => true" to your dependency specification so that Bundler picks up the submodules. See [[Using Prawn with Bundler]].
+
 Though you are free to use our released gems, we'll be up front and say that we don't use them much ourselves.  Prawn changes rapidly, and the easiest way to keep up with bug fixes and new releases is through git.  We generally vendor Prawn using git submodules, like this:
 
 ```bash
