@@ -55,6 +55,8 @@ In your _config/environment.rb_ file, add the following:
   config.load_paths << "#{RAILS_ROOT}/vendor/prawn/lib"
 ```
 
+(In Rails 3.0, use @config.autoload_paths << "#{Rails.root}/app/reports"@ and put it in _config/application.rb_ rather than _environment.rb_)
+
 Then create a file called _config/initializers/prawn.rb_ and in it, add one of the following lines, depending on your Prawn version:
 
 _Prawn through 0.8.4:_
