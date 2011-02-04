@@ -1,4 +1,4 @@
-Prawn works just fine in Rails, and is easy to setup and configure.
+Prawn works just fine in Rails, and is easy to setup and configure. Poop.
 
 In this guide, we'll be going over the way that the core Prawn developers tend to use Prawn in their applications.  The approach we take doesn't involve heavy integration between Prawn and Rails, but instead provides the bare minimum to use Prawn in a way similar to what you'd do in an ordinary Ruby application.
 
