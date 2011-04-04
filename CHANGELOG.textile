@@ -112,7 +112,7 @@ h2. Prawn 0.10.1 : 2010-05-08
 
 This is a major release that includes many new features, fixes, and overall changes. 
 
-* James Healy's templates have finally been merged.  There are still some unresolved issues, but they should be in good working order for basic needs.
+* James Healy's templates have finally been merged. (see the Templates section in the manual; currently begins on page 108)
 
 * You can now use pretty much every option in table cells that you can use with ordinary text, including inline formatting
 
