@@ -14,6 +14,6 @@ h3. Third Party Extensions
 * "prawn-fast-png":http://github.com/amberbit/prawn-fast-png An extension of Prawn that improves the performance when embedding PNG images containing an alpha channel
 * "PrawnVectorImport":http://github.com/Bluejade/PrawnVectorImport Reads an EPS/Illustrator/PDF file and generates code for rendering in Prawn the vector content of that file
 *  "Fictional Work TM Bundle":http://github.com/JEG2/fictional_work.tmbundle A TextMate Bundle demo that uses Prawn to turn plaintext into PDF
-* "prawn-oval-text":http://github.com/Bluejade/prawn-oval-text Render text into the shape of a circle or oval
+* "prawn-oval-text":http://github.com/Bluejade/prawn-oval-text Render text into the shape of a circle or oval (updated for Prawn 0.11.1 and released as a gem)
 * "shapes":http://github.com/Bluejade/prawn-shapes Graphic extension for drawing shapes including arcs, pie slices, semi- and quarter-circles, stars and half-stars
 * "prawn-graph":http://github.com/HHRy/prawn-graph Extends Prawn to allow native support for drawing vector graphs and charts with no extra dependancies. Just pure PDF Vector Graphs.
