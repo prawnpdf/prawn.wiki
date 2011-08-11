@@ -1,7 +1,5 @@
 Please be sure to read through these changes carefully when migrating between versions of Prawn, and "let us know":http://groups.google.com/group/prawn-ruby if you run into any problems or find something missing from these notes.
 
-These notes are for our end user, gem based releases.  If you're interested in what's going on in our git-based development snapshots, check out "http://wiki.github.com/sandal/prawn/changelog-dev":CHANGELOG-DEV , but understand that you should use that code at your own risk.
-
 h2. Prawn 0.11.1:
 
 This is a major release that brings us very close to 1.0. There are API changes, many significant, new features, and even a manual. Besides what is listed here, there are dozens of bug fixes and other changes to make Prawn that much nicer.
