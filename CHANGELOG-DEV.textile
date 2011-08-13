@@ -5,7 +5,7 @@ NOTE: These notes are about our git-based development snapshots.  Use these rele
 
 h2. Prawn 0.12.0:
 
-We continue our trek to Prawn 1.0 with 0.12.0. This release fixes many bugs and adds some new features. A full list of changes is available via `git log 0.11.2..0.12.0`.
+We continue our trek to Prawn 1.0 with 0.12.0. This release fixes many bugs and adds some new features. A full list of changes is available via `git log 0.11.1..0.12.0`.
 
 h3. Features / Enhancements
 
