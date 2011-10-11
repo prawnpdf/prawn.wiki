@@ -1,5 +1,46 @@
 Please be sure to read through these changes carefully when migrating between versions of Prawn, and "let us know":http://groups.google.com/group/prawn-ruby if you run into any problems or find something missing from these notes.
 
+h2. Prawn 1.0.0.rc1:
+
+Prawn has been production-ready for quite some time, and it's high time we acknowledged that! Here are the important changes; you can see the full list with `git log 0.12.0..1.0.0.rc1`.
+
+h3. Features / Enhancements
+
+* Tables now support image cells (#122) [Brad Ediger]
+
+* Add :inline_format option to text_box() [Brad Ediger]
+
+* Inline-formatted text accepts &lt;br/> for newline [Brad Ediger]
+
+* Remove the old examples/ directory, replacing it with the self-documenting manual. (#187) [Michaël Witrant, Daniel Nelson, Brad Ediger]
+
+* Tables accept a :position argument (#150) [Brad Ediger]
+
+* text() accepts a :color argument (#145) [Gregory Brown / Brad Ediger]
+
+* Table rows() / columns() takes an array argument [Alexander Gitter / Brad Ediger]
+
+* Add even-odd winding rules option for fill / fill_and_stroke (#281) [Richard Fairhurst / Brad Ediger]
+
+h3. Bugfixes
+
+* Dynamic repeaters respect page ranges (#279) [BJ Lawson / Brad Ediger]
+
+* Fix Document#width_of and sizing of table cells with styled text (#59, #167) [Johan Andersson / Brad Ediger]
+
+* Fix ColumnBox width within indent() [Brad Ediger]
+
+* Fix error when Text::Box#render is called multiple times [Brad Ediger]
+
+* Fix bug with TTF font metrics embedded in the font descriptor (#158) [Brad Ediger]
+
+* Tables with :row_colors now respect an explicit row background color [Brad Ediger]
+
+* Text boxes or table cells with :valign => :bottom now include room for the descender [Brad Ediger]
+
+* Fix exception when certain documents are snapshotted (#261) [Sean Russell / Brad Ediger]
+
+
 h2. Prawn 0.12.0:
 
 We continue our trek to Prawn 1.0 with 0.12.0. This release fixes many bugs and adds some new features. A full list of changes is available via `git log 0.11.1..0.12.0`.
