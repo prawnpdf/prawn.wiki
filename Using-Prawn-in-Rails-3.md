@@ -1,4 +1,4 @@
-h3. Using Bundler
+## Using Bundler
 *put into your gemfile
 `gem 'prawn'`
 
@@ -7,7 +7,7 @@ $ bundle install
 ```
 
 
-h3. Telling Rails Where To Find Prawn
+## Telling Rails Where To Find Prawn
 
 At this point, you've got *prawn-core* downloaded, you just need to tell Rails where to find it.
 
