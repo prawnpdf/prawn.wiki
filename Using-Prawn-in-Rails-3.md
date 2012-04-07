@@ -1,3 +1,6 @@
+These instructions are a modified version of [[Using prawn in rails]] and they don't work yet.
+
+
 ## Using Bundler
 *put into your gemfile
 `gem 'prawn'`
