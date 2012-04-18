@@ -51,11 +51,11 @@ You might also want to make use of *prawn-layout* or *prawn-security*.  If you a
 
 The process for requiring these external libraries is essentially the same as for Prawn itself, so we trust you to be able to figure it out.  Here's a quick recap of the process:
 
-# Use <tt>git submodule add ...</tt> to pull down the extension you want
-# Lock the downloaded submodule to the stable branch if you aren't sure what else to do.
-# Update submodules (optional for *prawn-layout* and *prawn-security*, only helps with running tests and examples)
-# Add extension's _lib/_ folder to your <tt>load_paths</tt> in _config/environment.rb_
-# Add requires as needed to _config/initializers/prawn.rb_
+* Use <tt>git submodule add ...</tt> to pull down the extension you want
+* Lock the downloaded submodule to the stable branch if you aren't sure what else to do.
+* Update submodules (optional for *prawn-layout* and *prawn-security*, only helps with running tests and examples)
+* Add extension's _lib/_ folder to your <tt>load_paths</tt> in _config/environment.rb_
+* Add requires as needed to _config/initializers/prawn.rb_
 
 h3. Additional Rails Configuration
 
