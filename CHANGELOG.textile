@@ -1,5 +1,50 @@
 Please be sure to read through these changes carefully when migrating between versions of Prawn, and "let us know":http://groups.google.com/group/prawn-ruby if you run into any problems or find something missing from these notes.
 
+h2. Prawn 1.0.0.rc2 (_unreleased_)
+
+Here are some of the important changes in the yet-to-be-released 1.0.0.rc2. You can see the full list with `git log 1.0.0.rc1..master`.
+
+h3. Features / Enhancements
+
+* Switch from test-spec to rspec
+
+* Soft mask support [Alexander [Cheba] Mankuta]
+
+* Add a travis config file and TravisCI badge [James Healy, Trung Lê]
+
+* Several manual improvements and updates [Felipe Doria]
+
+* Various performance optimizations [Alex Dowad]
+
+* Allow multiple embedded images [Brad Ediger]
+
+* Allow cells to have dashed and dotted borders, with documentation [Tommy Back]
+
+* Encrypt outline titles (#312)
+
+* Allow importing a stream for page template [Wes Garrison]
+
+* Support for colspan and rowspan in tables [Brad Ediger]
+
+* Add Gemfile and manual/ to gem manifest (#305) [Brad Ediger]
+
+* Make indents consistent across columns [Giuseppe Bertini]
+
+* Add ability to scale background image [Nathan Colgate]
+
+h3. Bugfixes
+
+* Fix implicit flooring bug in PNG alpha channel unfiltering [Stephen Pike]
+
+* Ignore call to pdf.text(nil) [Luis Correa d'Almeida]
+
+* ColumnBox puts spacers only between columns (#302) [Brad Ediger]
+
+* Fix conversion of UTF-16 strings to hex on jruby in 1.9 mode (#283) [James Healy]
+
+* Fix documentation for formatted_text :styles option [Brad Ediger]
+
+
 h2. Prawn 1.0.0.rc1:
 
 Prawn has been production-ready for quite some time, and it's high time we acknowledged that! Here are the important changes; you can see the full list with `git log 0.12.0..1.0.0.rc1`.
