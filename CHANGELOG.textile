@@ -1,8 +1,8 @@
 Please be sure to read through these changes carefully when migrating between versions of Prawn, and "let us know":http://groups.google.com/group/prawn-ruby if you run into any problems or find something missing from these notes.
 
-h2. Prawn 1.0.0.rc2 (_unreleased_)
+h2. Prawn 1.0.0.rc2
 
-Here are some of the important changes in the yet-to-be-released 1.0.0.rc2. You can see the full list with `git log 1.0.0.rc1..master`.
+Here are some of the important changes in version 1.0.0.rc2. You can see the full list with `git log 1.0.0.rc1..1.0.0.rc2`.
 
 h3. Features / Enhancements
 
