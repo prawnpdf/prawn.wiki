@@ -2,48 +2,68 @@ These instructions are a modified version of [[Using prawn in rails]] and they d
 
 
 ## Using Bundler
-*put into your gemfile
-`gem 'prawn'`
+Add prawn to your `Gemfile`:
+
+
+```ruby
+gem 'prawn'
+```
+
+Install:
 
 ```bash
 $ bundle install
 ```
 
-
-## Telling Rails Where To Find Prawn
-
-At this point, you've got *prawn-core* downloaded, you just need to tell Rails where to find it.
-
-In your _config/environment.rb_ file, add the following:
-
-```ruby
-  config.load_paths << "#{RAILS_ROOT}/vendor/prawn/lib"
-```
-
-(In Rails 3.0, use @config.autoload_paths << "#{Rails.root}/app/reports"@ and put it in _config/application.rb_ rather than _environment.rb_)
-
-Then create a file called _config/initializers/prawn.rb_ and in it, add one of the following lines, depending on your Prawn version:
+Create a file called `config/initializers/prawn.rb` and in it, add one of the following lines, depending on your Prawn version:
 
 _Prawn through 0.8.4:_
 ```ruby
-  require "prawn/core"
+require "prawn/core"
 ```
 
 _Prawn 0.9+ or git:_
 ```ruby
-  require "prawn"
+require "prawn"
 ```
 
-Now, Prawn should be ready to go.  To test it, try this out:
+Now, Prawn should be ready to go.
 
-```bash
-  $ ./script/console 
-  Loading development environment (Rails 2.3.3)
-  >> Prawn::BASEDIR
-  => "/home/myuser/devel/myproj/vendor/prawn"
+### Basic test
+
+```ruby
+# config.routes.rb
+
+  resources :widgets, only: [:index]
+
+# app/controllers/widgets_controller.rb
+class WidgetsController < ApplicationController
+  class TestDocument < Prawn::Document
+    def to_pdf
+      text "Hello World!"
+      render
+    end
+  end
+
+  def index
+    output = TestDocument.new.to_pdf
+    respond_to do |format|
+      format.pdf { 
+        send_data output, :filename => "hello.pdf", :type => "application/pdf", :disposition => "inline"
+      }
+      format.html {
+        render :text => "<h1>Use .pdf</h1>".html_safe
+      }
+    end
+  end
+end
 ```
 
-You want to make sure that the BASEDIR is the path to your rails app, otherwise it's likely that your initializer loaded a gem version of Prawn instead.  If that happens, double check your _config/environment.rb_ and make sure you properly updated your <tt>load_paths</tt>.
+Start your rails app and go to http://localhost:4000/widgets
+
+You should see an HTML message to "Use .pdf".  Now try http://localhost:4000/widgets
+
+You should see a PDF rendered inline with "Hello World!" in it.
 
 ### Adding Prawn Extensions
 
