@@ -61,7 +61,7 @@ end
 
 Start your rails app and go to http://localhost:4000/widgets
 
-You should see an HTML message to "Use .pdf".  Now try http://localhost:4000/widgets
+You should see an HTML message to "Use .pdf".  Now try http://localhost:4000/widgets.pdf
 
 You should see a PDF rendered inline with "Hello World!" in it.
 
