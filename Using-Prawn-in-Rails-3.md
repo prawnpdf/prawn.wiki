@@ -87,10 +87,10 @@ We like to keep our reports in with the rest of our application, so we create a 
   $ mkdir app/reports
 ```
 
-To preserve Rails autoloading support, we add this new folder to the <tt>load_paths</tt> in _config/environment.rb_:
+To preserve Rails autoloading support, we add this new folder to the <tt>load_paths</tt> in _config/application.rb_:
 
 ```ruby
-  config.load_paths << "#{RAILS_ROOT}/app/reports"
+  config.autoload_paths << "#{RAILS_ROOT}/app/reports"
 ```
 
 We're almost done.  All that's left to do is to register a mime type in _config/initializers/mime_types.rb_ so that <tt>respond_to</tt> will work correctly in our controllers.
