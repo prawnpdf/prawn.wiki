@@ -92,6 +92,7 @@ To preserve Rails autoloading support, we add this new folder to the <tt>load_pa
 ```ruby
   config.autoload_paths << "#{RAILS_ROOT}/app/reports"
 ```
+### Rails < 3.2 only
 
 We're almost done.  All that's left to do is to register a mime type in _config/initializers/mime_types.rb_ so that <tt>respond_to</tt> will work correctly in our controllers.
 
