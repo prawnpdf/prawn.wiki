@@ -49,10 +49,10 @@ class WidgetsController < ApplicationController
     output = TestDocument.new.to_pdf
     respond_to do |format|
       format.pdf { 
-        send_data output, :filename => "hello.pdf", :type => "application/pdf", :disposition => "inline"
+        send_data output, filename: "hello.pdf", type: "application/pdf", disposition: "inline"
       }
       format.html {
-        render :text => "<h1>Use .pdf</h1>".html_safe
+        render text: "<h1>Use .pdf</h1>".html_safe
       }
     end
   end
@@ -124,8 +124,8 @@ Rendering this report from a controller is easy!
 
       respond_to do |format|
         format.pdf do
-          send_data output, :filename => "hello.pdf", 
-                            :type => "application/pdf"
+          send_data output, filename: "hello.pdf", 
+                            type: "application/pdf"
         end
       end
     end
