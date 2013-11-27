@@ -22,6 +22,8 @@ h3. Features / Enhancements
 
 * Tables can have multi-row headers now [Mike Cochran, Wei-Meng Lee]
 
+* Any destination can now be a valid outline destination [Thomas Leitner]
+
 * Reduced gem fie size by removing TTF fonts from gem package [Josef Stribny]
 
 * Generally improved stream handling (see "PR #446":https://github.com/prawnpdf/prawn/pull/446) [Alexander [Cheba] Mankuta]
