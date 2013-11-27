@@ -10,6 +10,8 @@ h3. Features / Enhancements
 
 * Added support for multi-row headers in tables [Mike Cochran, Wei-Meng Lee]
 
+* Reduce gem fie size by removing TTF fonts from gem package [Josef Stribny]
+
 h3. Bugfixes
 
 * Allow fonts in the same family to be used together in a single table cell. [Brad Ediger]
