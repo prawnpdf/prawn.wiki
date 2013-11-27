@@ -34,7 +34,13 @@ h3. Features / Enhancements
 
 * Generally improved stream handling (see "PR #446":https://github.com/prawnpdf/prawn/pull/446) [Alexander [Cheba] Mankuta]
 
+* Experimental support has been added for pluggable text parsers [Christoph Schiessl / Evan Sharp]
+
+* Experimental support has been added for pluggable image handlers [Evan Sharp / Gregory Brown]
+
 h3. Bugfixes
+
+* The `image` method now properly accepts a `Pathname` object [Matt Patterson]
 
 * Calculate min_width properly for cells with colspan [Hartwig Brandl]
 
