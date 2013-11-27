@@ -18,6 +18,8 @@ We are having major problems with stabilizing our templates feature, and it shou
 
 h3. Features / Enhancements
 
+* Cell font style defaults to whatever the current font style is when not explicitly set. [Tim Vandecasteele]
+
 * Added support for multi-row headers in tables [Mike Cochran, Wei-Meng Lee]
 
 * Reduce gem fie size by removing TTF fonts from gem package [Josef Stribny]
@@ -25,8 +27,6 @@ h3. Features / Enhancements
 * Generally improved stream handling (see "PR #446":https://github.com/prawnpdf/prawn/pull/446) [Alexander [Cheba] Mankuta]
 
 h3. Bugfixes
-
-
 
 * Calculate min_width properly for cells with colspan [Hartwig Brandl]
 
