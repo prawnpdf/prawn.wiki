@@ -10,11 +10,12 @@ h3. Features / Enhancements
 
 * MRI 1.8.7 and 1.9.2 are no longer supported.
 
-* Generally improved stream handling (see "PR #446":https://github.com/prawnpdf/prawn/pull/446) [Alexander [Cheba] Mankuta]
-
 * Added support for multi-row headers in tables [Mike Cochran, Wei-Meng Lee]
 
 * Reduce gem fie size by removing TTF fonts from gem package [Josef Stribny]
+
+* Generally improved stream handling (see "PR #446":https://github.com/prawnpdf/prawn/pull/446) [Alexander [Cheba] Mankuta]
+
 
 h3. Bugfixes
 
