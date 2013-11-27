@@ -12,6 +12,10 @@ h3. Ruby support changes
 
 * MRI 1.8.7 and 1.9.2 are no longer supported.
 
+h3. Deprecations
+
+We are having major problems with stabilizing our templates feature, and it should be considered unmaintained at thsi point. We may change this decision before 1.0, but if we do not the feature will be disabled by the 1.0 release, and possibly extracted into its own gem. See this "mailing list dsucssion":https://groups.google.com/forum/#!topic/prawn-ruby/S6gXA-i0-do for details.
+
 h3. Features / Enhancements
 
 * Added support for multi-row headers in tables [Mike Cochran, Wei-Meng Lee]
@@ -20,8 +24,13 @@ h3. Features / Enhancements
 
 * Generally improved stream handling (see "PR #446":https://github.com/prawnpdf/prawn/pull/446) [Alexander [Cheba] Mankuta]
 
-
 h3. Bugfixes
+
+
+
+* Calculate min_width properly for cells with colspan [Hartwig Brandl]
+
+* Render files directly to file on `render_file` to reduce memory footprint [Bas]
 
 * Allow fonts in the same family to be used together in a single table cell. [Brad Ediger]
 
