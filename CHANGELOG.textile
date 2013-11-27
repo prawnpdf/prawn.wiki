@@ -20,9 +20,9 @@ h3. Features / Enhancements
 
 * Cell font style defaults to whatever the current font style is when not explicitly set. [Tim Vandecasteele]
 
-* Added support for multi-row headers in tables [Mike Cochran, Wei-Meng Lee]
+* Tables can have multi-row headers now [Mike Cochran, Wei-Meng Lee]
 
-* Reduce gem fie size by removing TTF fonts from gem package [Josef Stribny]
+* Reduced gem fie size by removing TTF fonts from gem package [Josef Stribny]
 
 * Generally improved stream handling (see "PR #446":https://github.com/prawnpdf/prawn/pull/446) [Alexander [Cheba] Mankuta]
 
