@@ -14,6 +14,8 @@ h3. Bugfixes
 * Fix incorrect styling of colspan headers in multi-page tables [Jordan Byron]
 * Properly fill background color in colspan/rowspan cells [ Jordan Byron ]
 * Fix issue with font caching that was leading to memory leaks in tables [Kenneth Kalmer]
+* Ensure that graphics state exists before attempting to copy it when starting a new page [aayushkhandelwal11]
+ 
 h2. Prawn 1.0.0.rc2
 
 Here are some of the important changes in version 1.0.0.rc2. You can see the full list with @git log 1.0.0.rc1..1.0.0.rc2@.
