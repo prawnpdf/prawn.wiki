@@ -1,6 +1,6 @@
 Please be sure to read through these changes carefully when migrating between versions of Prawn, and "let us know":http://groups.google.com/group/prawn-ruby if you run into any problems or find something missing from these notes.
 
-h2. Prawn 1.0.0.rc3 (not released yet)
+h2. Prawn 1.0.0.rc3 (not released yet, ETA 2013.12.15)
 
 **FIXME: List is incomplete. Pick up where you left off!**
 
