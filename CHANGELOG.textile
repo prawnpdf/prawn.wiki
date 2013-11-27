@@ -2,11 +2,11 @@ Please be sure to read through these changes carefully when migrating between ve
 
 h2. Prawn 1.0.0.rc3 (not released yet)
 
-Here are some of the important changes in version 1.0.0.rc3. You can see the full list with `git log 1.0.0.rc2..master`
+Here are some of the important changes in version 1.0.0.rc3. You can see the full list with ```git log 1.0.0.rc2..master```
 
 h2. Prawn 1.0.0.rc2
 
-Here are some of the important changes in version 1.0.0.rc2. You can see the full list with `git log 1.0.0.rc1..1.0.0.rc2`.
+Here are some of the important changes in version 1.0.0.rc2. You can see the full list with ```git log 1.0.0.rc1..1.0.0.rc2```.
 
 h3. Features / Enhancements
 
