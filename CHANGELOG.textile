@@ -10,7 +10,6 @@ h3. Features / Enhancements
 
 * Added support for multi-row headers in tables [Mike Cochran, Wei-Meng Lee]
 
-
 h3. Bugfixes
 
 * Allow fonts in the same family to be used together in a single table cell. [Brad Ediger]
@@ -22,6 +21,8 @@ h3. Bugfixes
 * Fix issue with font caching that was leading to memory leaks in tables [Kenneth Kalmer]
 
 * Ensure that graphics state exists before attempting to copy it when starting a new page [aayushkhandelwal11]
+
+* Fix various encryption-related bugs, including an issue with named destinations [Alexander [Cheba] Mankuta]
  
 h2. Prawn 1.0.0.rc2
 
