@@ -8,6 +8,9 @@ h3. Features / Enhancements
 
 * Generally improved stream handling (see "PR #446":https://github.com/prawnpdf/prawn/pull/446) [Alexander [Cheba] Mankuta]
 
+* Added support for multi-row headers in tables (Mike Cochren, Wei-Meng Lee)
+
+
 h3. Bugfixes
 
 * Allow fonts in the same family to be used together in a single table cell. [Brad Ediger]
