@@ -24,6 +24,8 @@ h3. Features / Enhancements
 
 * Any destination can now be a valid outline destination [Thomas Leitner]
 
+* Arbitrary dash/gap patterns in lines are now supported [Thomas Leitner]
+
 * The `stroke_axis` method can now be used to draw rulers on PDF documents [Thomas Leitner]
 
 * Reduced gem fie size by removing TTF fonts from gem package [Josef Stribny]
