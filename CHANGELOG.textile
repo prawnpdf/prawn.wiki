@@ -30,6 +30,8 @@ h3. Features / Enhancements
 
 * Reduced gem fie size by removing TTF fonts from gem package [Josef Stribny]
 
+* Linking to local files is now supported [Mike MacDonald]
+
 * Generally improved stream handling (see "PR #446":https://github.com/prawnpdf/prawn/pull/446) [Alexander [Cheba] Mankuta]
 
 h3. Bugfixes
