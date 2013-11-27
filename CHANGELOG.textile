@@ -6,7 +6,7 @@ Here are some of the important changes in version 1.0.0.rc3. You can see the ful
 
 h3. Features / Enhancements
 
-* Generally improved stream handling (see PR #446) [Alexander [Cheba] Mankuta]
+* Generally improved stream handling (see "PR #446":https://github.com/prawnpdf/prawn/pull/446) [Alexander [Cheba] Mankuta]
 
 h3. Bugfixes
 
