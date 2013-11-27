@@ -4,6 +4,16 @@ h2. Prawn 1.0.0.rc3 (not released yet)
 
 Here are some of the important changes in version 1.0.0.rc3. You can see the full list with @git log 1.0.0.rc2..master@
 
+h3. Features / Enhancements
+
+* Generally improved stream handling (see PR #446) [Alexander [Cheba] Mankuta]
+
+h3. Bugfixes
+
+* Allow fonts in the same family to be used together in a single table cell. [Brad Ediger]
+* Fix incorrect styling of colspan headers in multi-page tables [Jordan Byron]
+* Properly fill background color in colspan/rowspan cells [ Jordan Byron ]
+* Fix issue with font caching that was leading to memory leaks in tables [Kenneth Kalmer]
 h2. Prawn 1.0.0.rc2
 
 Here are some of the important changes in version 1.0.0.rc2. You can see the full list with @git log 1.0.0.rc1..1.0.0.rc2@.
