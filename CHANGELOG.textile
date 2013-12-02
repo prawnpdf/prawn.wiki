@@ -4,17 +4,13 @@ h2. Prawn 1.0.0.rc3 (not released yet, ETA 2013.12.15)
 
 Here are some of the important changes in version 1.0.0.rc3. You can see the full list with @git log 1.0.0.rc2..master@
 
-h3. Ruby support changes
-
-* Officially supported Rubies are now MRI 1.9.3 / 2.0.0, and JRuby 1.7 (>= 1.7.8). 
-
-* MRI 1.8.7 and 1.9.2 are no longer supported.
-
-h3. Important system-wide changes
+h3. Important general notes
 
 1) We are having major problems with stabilizing our templates feature, and it should be considered unsupported at this point. We may change this decision before 1.0, but if we do not the feature will be disabled by the 1.0 release, and possibly extracted into its own gem. See this "mailing list discussion":https://groups.google.com/forum/#!topic/prawn-ruby/S6gXA-i0-do for details as well as what you can do to help.
 
 2) We have extracted most of @Prawn::Core::*@ into a @PDF::Core::*@ namespace. Our goal is to move all of this code into its own gem by the RC4 release, but for now we're distributing it alongside Prawn's source code as a way of testing the waters. The overarching goal is to shift the focus of Prawn towards "PDF document authoring", while allowing @PDF::Core@ to handle all the low-level manipulations of the PDF format itself.
+
+3) We have updated our supported Ruby versions. As of this release we officially support MRI 1.9.3 and 2.0.0, as well as JRuby 1.7 (>= 1.7.8). We have dropped support for MRI 1.8.7 and 1.9.2.
 
 h3. Features / Enhancements
 
