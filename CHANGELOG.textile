@@ -54,7 +54,7 @@ h3. Bugfixes
 
 * Fix various encryption-related bugs, including an issue with named destinations [Alexander [Cheba] Mankuta]
 
-* Fix TTF subsetting issue under JRuby
+* Fix TTF subsetting issue under JRuby [Brad Ediger]
  
 h2. Prawn 1.0.0.rc2
 
