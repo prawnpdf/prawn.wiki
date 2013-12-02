@@ -10,7 +10,7 @@ h3. Important general notes
 
 2) We have extracted most of @Prawn::Core::*@ into a @PDF::Core::*@ namespace. Our goal is to move all of this code into its own gem by the RC4 release, but for now we're distributing it alongside Prawn's source code as a way of testing the waters. The overarching goal is to shift the focus of Prawn towards "PDF document authoring", while allowing @PDF::Core@ to handle all the low-level manipulations of the PDF format itself.
 
-3) We have updated our supported Ruby versions. As of this release we officially support MRI 1.9.3 and 2.0.0, as well as JRuby 1.7 (>= 1.7.8). We have dropped support for MRI 1.8.7 and 1.9.2.
+3) We have updated our supported Ruby versions. As of this release we officially support MRI 1.9.3 and 2.0.0, as well as JRuby 1.7 (>= 1.7.8). We have dropped support for MRI 1.8.7 and 1.9.2, and will no longer attempt to maintain compatibility for those versions of Ruby.
 
 h3. Features / Enhancements
 
