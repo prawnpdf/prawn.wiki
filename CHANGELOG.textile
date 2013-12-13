@@ -1,8 +1,8 @@
 Please be sure to read through these changes carefully when migrating between versions of Prawn, and "let us know":http://groups.google.com/group/prawn-ruby if you run into any problems or find something missing from these notes.
 
-h2. Prawn 1.0.0.rc3 (not released yet, ETA 2013.12.15)
+h2. Prawn 0.13.0 (not released yet, ETA 2013.12.15)
 
-Here are some of the important changes in version 1.0.0.rc3. You can see the full list with @git log 1.0.0.rc2..master@
+Here are some of the important changes in version 0.13.0. You can see the full list with @git log 0.12.0..0.13.0@
 
 h3. Important general notes
 
@@ -34,34 +34,6 @@ h3. Features / Enhancements
 
 * Experimental support has been added for pluggable image handlers [Evan Sharp / Gregory Brown]
 
-h3. Bugfixes
-
-* The `image` method now properly accepts a `Pathname` object [Matt Patterson]
-
-* Calculate min_width properly for cells with colspan [Hartwig Brandl]
-
-* Render files directly to file on `render_file` to reduce memory footprint [Bas]
-
-* Allow fonts in the same family to be used together in a single table cell. [Brad Ediger]
-
-* Fix incorrect styling of colspan headers in multi-page tables [Jordan Byron]
-
-* Properly fill background color in colspan/rowspan cells [ Jordan Byron ]
-
-* Fix issue with font caching that was leading to memory leaks in tables [Kenneth Kalmer]
-
-* Ensure that graphics state exists before attempting to copy it when starting a new page [aayushkhandelwal11]
-
-* Fix various encryption-related bugs, including an issue with named destinations [Alexander [Cheba] Mankuta]
-
-* Fix TTF subsetting issue under JRuby [Brad Ediger]
- 
-h2. Prawn 1.0.0.rc2
-
-Here are some of the important changes in version 1.0.0.rc2. You can see the full list with @git log 1.0.0.rc1..1.0.0.rc2@.
-
-h3. Features / Enhancements
-
 * Switch from test-spec to rspec
 
 * Soft mask support [Alexander [Cheba] Mankuta]
@@ -88,25 +60,6 @@ h3. Features / Enhancements
 
 * Add ability to scale background image [Nathan Colgate]
 
-h3. Bugfixes
-
-* Fix implicit flooring bug in PNG alpha channel unfiltering [Stephen Pike]
-
-* Ignore call to pdf.text(nil) [Luis Correa d'Almeida]
-
-* ColumnBox puts spacers only between columns (#302) [Brad Ediger]
-
-* Fix conversion of UTF-16 strings to hex on jruby in 1.9 mode (#283) [James Healy]
-
-* Fix documentation for formatted_text :styles option [Brad Ediger]
-
-
-h2. Prawn 1.0.0.rc1:
-
-Prawn has been production-ready for quite some time, and it's high time we acknowledged that! Here are the important changes; you can see the full list with `git log 0.12.0..1.0.0.rc1`.
-
-h3. Features / Enhancements
-
 * Tables now support image cells (#122) [Brad Ediger]
 
 * Add :inline_format option to text_box() [Brad Ediger]
@@ -125,6 +78,36 @@ h3. Features / Enhancements
 
 h3. Bugfixes
 
+* The `image` method now properly accepts a `Pathname` object [Matt Patterson]
+
+* Calculate min_width properly for cells with colspan [Hartwig Brandl]
+
+* Render files directly to file on `render_file` to reduce memory footprint [Bas]
+
+* Allow fonts in the same family to be used together in a single table cell. [Brad Ediger]
+
+* Fix incorrect styling of colspan headers in multi-page tables [Jordan Byron]
+
+* Properly fill background color in colspan/rowspan cells [ Jordan Byron ]
+
+* Fix issue with font caching that was leading to memory leaks in tables [Kenneth Kalmer]
+
+* Ensure that graphics state exists before attempting to copy it when starting a new page [aayushkhandelwal11]
+
+* Fix various encryption-related bugs, including an issue with named destinations [Alexander [Cheba] Mankuta]
+
+* Fix TTF subsetting issue under JRuby [Brad Ediger]
+ 
+* Fix implicit flooring bug in PNG alpha channel unfiltering [Stephen Pike]
+
+* Ignore call to pdf.text(nil) [Luis Correa d'Almeida]
+
+* ColumnBox puts spacers only between columns (#302) [Brad Ediger]
+
+* Fix conversion of UTF-16 strings to hex on jruby in 1.9 mode (#283) [James Healy]
+
+* Fix documentation for formatted_text :styles option [Brad Ediger]
+
 * Dynamic repeaters respect page ranges (#279) [BJ Lawson / Brad Ediger]
 
 * Fix Document#width_of and sizing of table cells with styled text (#59, #167) [Johan Andersson / Brad Ediger]
@@ -140,7 +123,6 @@ h3. Bugfixes
 * Text boxes or table cells with :valign => :bottom now include room for the descender [Brad Ediger]
 
 * Fix exception when certain documents are snapshotted (#261) [Sean Russell / Brad Ediger]
-
 
 h2. Prawn 0.12.0:
 
