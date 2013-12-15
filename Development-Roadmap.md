@@ -29,4 +29,4 @@ For Prawn's users, this release will guarantee a stable API that will continue t
 
 **1.1.0  (April 15, 2014)**
 
-The first of hopefully many post-1.0 incremental improvement releases.
+The first of hopefully many post-1.0 incremental improvement releases. Newly introduced features will probably be considered "experimental", but we will be sure to clearly document them as such.
