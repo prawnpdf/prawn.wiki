@@ -13,9 +13,20 @@ Prawn since August 2011. Work done in the now-defunct 1.0.0.rc1 and 1.0.0.rc2 ve
 
 **0.14.0 (January 15, 2014)**
 
+Incremental improvements, with a focus on filling in missing pieces, making APIs more consistent, and incorporating changes based on feedback from 0.13.x.
+
 **0.15.0 (February 15, 2014)**
+
+This release will stabilize and clearly define our public API. The focus will be on improving the documentation and manual, deciding what features will be officially supported in 1.0, and making any final tweaks to external features.
+
+After this release, incompatibilities may only be introduced in Prawn's internals. Improvements may still be added, but existing public features will not be changed unless there is a very strong reason to do so. In other words, everything documented in Prawn's manual for 0.15.0 should still work the same way on 1.0.0!
 
 **1.0.0  (March 15, 2014)**
 
+At this point, we should have very clear documentation that defines the dividing lines between our "official" public API, our experimental features, and our internals. We will begin using semantic versioning to our public API, or something very close to it.
+
+For Prawn's users, this release will guarantee a stable API that will continue to work for a long time. For extension authors, we may not be able to offer something reliable until much later, but we will certainly do our best to make Prawn easier to extend in a reliable way.
+
 **1.1.0  (April 15, 2014)**
 
+The first of hopefully many post-1.0 incremental improvement releases.
