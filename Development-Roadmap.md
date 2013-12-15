@@ -1,3 +1,5 @@
+We are taking yet another crack at getting Prawn to a stable 1.0 release. See the notes below for what we've accomplished so far, and what our plans for the future are.
+
 ### Our progress so far (since November 2013)
 
 * In November 2013, [Gregory Brown](https://github.com/sandal) resumed active maintenance work on Prawn, ending a long period of core team inactivity. This was made possible thanks to funding from Madriska -- a consulting company run by Prawn core team member [Brad Ediger](https://github.com/bradediger).
