@@ -1,4 +1,4 @@
-### Progress to date
+### Our progress so far
 
 * In November 2013, Gregory Brown resumed active maintenance work on Prawn, ending a long period of core team inactivity.
 
