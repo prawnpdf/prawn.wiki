@@ -1,6 +1,11 @@
-### Planned releases
+### Progress to date
+
+* In November 2013, Gregory Brown resumed active maintenance work on Prawn, ending a long period of core team inactivity.
 
 **0.13.0 (December 15, 2013)**
+
+
+### Upcoming releases
 
 **0.14.0 (January 15, 2014)**
 
