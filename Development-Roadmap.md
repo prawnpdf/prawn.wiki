@@ -1,4 +1,4 @@
-### Our progress so far
+### Our progress so far (since November 2013)
 
 * In November 2013, [Gregory Brown](https://github.com/sandal) resumed active maintenance work on Prawn, ending a long period of core team inactivity. This was made possible thanks to funding from Madriska -- a consulting company run by Prawn core team member [Brad Ediger](https://github.com/bradediger).
 
