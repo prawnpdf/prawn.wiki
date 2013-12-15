@@ -8,5 +8,5 @@ h3. Upcoming releases
 
 **1.0.0  (March 15, 2014)**
 
-* 1.1.0  (April 15, 2014)**
+**1.1.0  (April 15, 2014)**
 
