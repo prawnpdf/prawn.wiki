@@ -15,7 +15,7 @@ Prawn since August 2011. Work done in the now-defunct 1.0.0.rc1 and 1.0.0.rc2 ve
 
 **0.14.0 (January 15, 2014)**
 
-Incremental improvements, with a focus on filling in missing pieces, making APIs more consistent, and incorporating changes based on feedback from 0.13.x.
+Incremental improvements, with a focus on filling in missing pieces, making APIs more consistent, and incorporating changes based on feedback from 0.13.x. This will be the last "experimental" release before 1.0.
 
 **0.15.0 (February 15, 2014)**
 
