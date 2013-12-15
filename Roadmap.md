@@ -1,4 +1,4 @@
-### Upcoming releases
+### Planned releases
 
 **0.13.0 (December 15, 2013)**
 
