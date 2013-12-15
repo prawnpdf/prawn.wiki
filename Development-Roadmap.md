@@ -1,4 +1,4 @@
-We are taking yet another crack at getting Prawn to a stable 1.0 release. See the notes below for what we've accomplished so far, and what our plans for the future are.
+We are taking yet another crack at getting Prawn to a stable 1.0 release. See the notes below for what we've accomplished so far, and what our plans for the future are. These notes may be a bit vague and hazy initially, but will hopefully become more specific and clear over time.
 
 ### Our progress so far (since November 2013)
 
