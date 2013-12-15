@@ -1,4 +1,4 @@
-h3. Upcoming releases
+### Upcoming releases
 
 **0.13.0 (December 15, 2013)**
 
