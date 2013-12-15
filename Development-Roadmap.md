@@ -9,9 +9,6 @@ Prawn since August 2011. Work done in the now-defunct 1.0.0.rc1 and 1.0.0.rc2 ve
 
 * Starting with  0.13.0, Gregory has committed to release feature releases monthly, and bug fixes releases on an as-needed basis until the end of April 2014. Some checklists and release management guidelines will also be written up so that others can assist with cutting Prawn releases in the future.
 
-**0.13.0 (December 15, 2013)**
-
-
 ### Upcoming releases
 
 **0.14.0 (January 15, 2014)**
