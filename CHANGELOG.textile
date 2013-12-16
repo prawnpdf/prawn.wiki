@@ -80,7 +80,7 @@ h3. Features / Enhancements
 
 h3. Bugfixes
 
-* The @image@ method now properly accepts a `Pathname` object [Matt Patterson]
+* The @image@ method now properly accepts a @Pathname@ object [Matt Patterson]
 
 * Calculate min_width properly for cells with colspan [Hartwig Brandl]
 
