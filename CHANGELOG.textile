@@ -30,7 +30,7 @@ h3. Features / Enhancements
 
 * Linking to local files is now supported [Mike MacDonald]
 
-* Generally improved stream handling (see "PR #446":https://github.com/prawnpdf/prawn/pull/446) [Alexander [Cheba] Mankuta]
+* Generally improved stream handling (see "PR #446":https://github.com/prawnpdf/prawn/pull/446) [Alexander Mankuta]
 
 * Experimental support has been added for pluggable text parsers [Christoph Schiessl / Evan Sharp]
 
@@ -38,7 +38,7 @@ h3. Features / Enhancements
 
 * Switch from test-spec to rspec [James Healy]
 
-* Soft mask support [Alexander [Cheba] Mankuta]
+* Soft mask support [Alexander Mankuta]
 
 * Add a travis config file and TravisCI badge [James Healy, Trung Lê]
 
@@ -50,7 +50,7 @@ h3. Features / Enhancements
 
 * Allow cells to have dashed and dotted borders, with documentation [Tommy Back]
 
-* Encrypt outline titles (#312)
+* Encrypt outline titles [Brad Ediger / Alexander Mankuta]
 
 * Allow importing a stream for page template [Wes Garrison]
 
@@ -96,7 +96,7 @@ h3. Bugfixes
 
 * Ensure that graphics state exists before attempting to copy it when starting a new page [aayushkhandelwal11]
 
-* Fix various encryption-related bugs, including an issue with named destinations [Alexander [Cheba] Mankuta]
+* Fix various encryption-related bugs, including an issue with named destinations [Alexander Mankuta]
 
 * Fix TTF subsetting issue under JRuby [Brad Ediger]
  
