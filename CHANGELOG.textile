@@ -26,7 +26,7 @@ h3. Features / Enhancements
 
 * The @stroke_axis@ method can now be used to draw rulers on documents [Thomas Leitner]
 
-* Reduced gem fie size by removing TTF fonts from gem package [Josef Stribny]
+* Reduced gem file size by removing TTF fonts from gem package [Josef Stribny]
 
 * Linking to local files is now supported [Mike MacDonald]
 
@@ -64,27 +64,27 @@ h3. Features / Enhancements
 
 * Tables now support image cells (#122) [Brad Ediger]
 
-* Add :inline_format option to text_box() [Brad Ediger]
+* Add @:inline_format@ option to @text_box()@ [Brad Ediger]
 
 * Inline-formatted text accepts &lt;br/> for newline [Brad Ediger]
 
 * Remove the old examples/ directory, replacing it with the self-documenting manual. (#187) [Michaël Witrant, Daniel Nelson, Brad Ediger]
 
-* Tables accept a :position argument (#150) [Brad Ediger]
+* Tables accept a @:position@ argument (#150) [Brad Ediger]
 
-* text() accepts a :color argument (#145) [Gregory Brown / Brad Ediger]
+* text() accepts a @:color@ argument (#145) [Gregory Brown / Brad Ediger]
 
-* Table rows() / columns() takes an array argument [Alexander Gitter / Brad Ediger]
+* Table @rows()@ / @columns()@ takes an array argument [Alexander Gitter / Brad Ediger]
 
-* Add even-odd winding rules option for fill / fill_and_stroke (#281) [Richard Fairhurst / Brad Ediger]
+* Add even-odd winding rules option for @fill@ / @fill_and_stroke@ (#281) [Richard Fairhurst / Brad Ediger]
 
 h3. Bugfixes
 
-* The `image` method now properly accepts a `Pathname` object [Matt Patterson]
+* The @image@ method now properly accepts a `Pathname` object [Matt Patterson]
 
 * Calculate min_width properly for cells with colspan [Hartwig Brandl]
 
-* Render files directly to file on `render_file` to reduce memory footprint [Bas]
+* Render files directly to file on @render_file@ to reduce memory footprint [Bas]
 
 * Allow fonts in the same family to be used together in a single table cell. [Brad Ediger]
 
@@ -102,13 +102,13 @@ h3. Bugfixes
  
 * Fix implicit flooring bug in PNG alpha channel unfiltering [Stephen Pike]
 
-* Ignore call to pdf.text(nil) [Luis Correa d'Almeida]
+* Ignore call to @pdf.text(nil)@ [Luis Correa d'Almeida]
 
 * ColumnBox puts spacers only between columns (#302) [Brad Ediger]
 
 * Fix conversion of UTF-16 strings to hex on jruby in 1.9 mode (#283) [James Healy]
 
-* Fix documentation for formatted_text :styles option [Brad Ediger]
+* Fix documentation for @formatted_text@ @:styles@ option [Brad Ediger]
 
 * Dynamic repeaters respect page ranges (#279) [BJ Lawson / Brad Ediger]
 
