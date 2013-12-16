@@ -24,7 +24,7 @@ h3. Features / Enhancements
 
 * Arbitrary dash/gap patterns in lines are now supported [Thomas Leitner]
 
-* The `stroke_axis` method can now be used to draw rulers on documents [Thomas Leitner]
+* The @stroke_axis@ method can now be used to draw rulers on documents [Thomas Leitner]
 
 * Reduced gem fie size by removing TTF fonts from gem package [Josef Stribny]
 
