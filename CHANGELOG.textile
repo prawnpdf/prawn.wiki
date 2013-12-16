@@ -6,7 +6,7 @@ Here are some of the important changes in version 0.13.0. You can see the full l
 
 h3. Important general notes
 
-*This is a huge release! Please see "the blog post about it":http://elmcitycraftworks.org/post/70158932822, as well as our [[Development roadmap]] for additional context on what to expect, and whether or not you should upgrade.*
+_This is a huge release! Please see "the blog post about it":http://elmcitycraftworks.org/post/70158932822, as well as our [[Development roadmap]] for additional context on what to expect, and whether or not you should upgrade._
 
 1) This release includes the features and fixes from the 1.0.0 RC1 and 1.0.0 RC2 pre-releases, along with a bunch of new stuff. The notes below list everything that has changed since 0.12.0, including the "changes that were introduced in our pre-releases":https://github.com/prawnpdf/prawn/wiki/OUTDATED-RC-CHANGELOG. Yes this is confusing, and we're sorry for it. However, it would be even more confusing to release yet-another RC when so much has changed since our last release. Starting with this release, we'll be going back to 0.x release numbering until we are really ready to ship 1.0.
 
