@@ -6,7 +6,7 @@ A good way to see actual code and what it produces, check out the "self-document
 
 h2.  Keeping Track of Changes.
 
-Prawn changes rapidly, and API compatibility may break on every release.  Though this is described in detail in the roadmap, the short story is that you're expected to read the [[CHANGELOG]] on every new release, large or small.
+Prawn changes rapidly, and API compatibility may break on every release. Please be sure to read the [[CHANGELOG]] on every new release, large or small. For more about our long-term plans, you can also see our [[Development Roadmap]].
 
 If you are looking for more real-time info, you should keep an eye on the "Prawn mailing list":http://groups.google.com/group/prawn-ruby, and watch us here on Github.  We do not have an official policy about notifying users of breaking changes on the bleeding edge, but you're welcome to ask questions as you see new things shaping up.
 
