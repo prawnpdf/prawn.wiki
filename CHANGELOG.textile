@@ -36,7 +36,7 @@ h3. Features / Enhancements
 
 * Experimental support has been added for pluggable image handlers [Evan Sharp / Gregory Brown]
 
-* Switch from test-spec to rspec
+* Switch from test-spec to rspec [James Healy]
 
 * Soft mask support [Alexander [Cheba] Mankuta]
 
