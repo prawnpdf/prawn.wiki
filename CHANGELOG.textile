@@ -12,7 +12,7 @@ _This is a huge release! Please see "the blog post about it":http://elmcitycraft
 
 1) This release includes the features and fixes from the 1.0.0 RC1 and 1.0.0 RC2 pre-releases, along with a bunch of new stuff. The notes below list everything that has changed since 0.12.0, including the "changes that were introduced in our pre-releases":https://github.com/prawnpdf/prawn/wiki/OUTDATED-RC-CHANGELOG. Yes this is confusing, and we're sorry for it. However, it would be even more confusing to release yet-another RC when so much has changed since our last release. Starting with this release, we'll be going back to 0.x release numbering until we are really ready to ship 1.0.
 
-2) We are having major problems with stabilizing our templates feature, and it should be considered unsupported at this point. We may change this decision before 1.0, but if we do not the feature will be disabled by the 1.0 release, and possibly extracted into its own gem. See this "mailing list discussion":https://groups.google.com/forum/#!topic/prawn-ruby/S6gXA-i0-do for details as well as what you can do to help.
+2) We are having major problems with stabilizing our templates feature, and it should be considered unsupported at this point. The feature will be disabled by the 1.0 release, and possibly extracted into its own gem.
 
 3) We have extracted most of @Prawn::Core::*@ into a @PDF::Core::*@ namespace. Our goal is to move all of this code into its own gem before 1.0, but for now we're distributing it alongside Prawn's source code as a way of testing the waters. The overarching goal is to shift the focus of Prawn towards "PDF document authoring", while allowing @PDF::Core@ to handle all the low-level manipulations of the PDF format itself.
 
