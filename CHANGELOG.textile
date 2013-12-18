@@ -1,6 +1,6 @@
 Please be sure to read through these changes carefully when migrating between versions of Prawn, and "let us know":http://groups.google.com/group/prawn-ruby if you run into any problems or find something missing from these notes.
 
-For unreleased changes, see [[ChangelogMaster]]
+For unreleased changes that will be included in future versions of Prawn, see [[MasterCHANGELOG]].
 
 h2. Prawn 0.13.0 -- 2013.12.15
 
