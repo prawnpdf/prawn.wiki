@@ -1,5 +1,9 @@
 Please be sure to read through these changes carefully when migrating between versions of Prawn, and "let us know":http://groups.google.com/group/prawn-ruby if you run into any problems or find something missing from these notes.
 
+h2. Prawn 0.14.0 -- 2013.01.15
+
+Not released yet, see [[CHANGELOG-DEVELOPMENT]]
+
 h2. Prawn 0.13.0 -- 2013.12.15
 
 Here are some of the important changes in version 0.13.0. You can see the full list with @git log 0.12.0..0.13.0@
