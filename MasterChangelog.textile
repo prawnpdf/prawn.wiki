@@ -2,7 +2,7 @@
 
 h3. To be released in 0.13.1
 
-The following changes have been merged into master+stable.
+_The following changes have been merged into master+stable._
 
 h4. Transparent PNG support has been optimized to be both faster and more memory efficient.
 
@@ -35,7 +35,7 @@ This is an internal code cleanup, and should not cause any external behavior cha
 
 h3. To be released in 0.14.0
 
-The following changes have been merged into master
+_The following changes have been merged into master._
 
 h4. Column boxes can now be reflowed to fill their parent boxes on new page creation.
 
