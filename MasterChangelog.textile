@@ -6,7 +6,7 @@ h3. Improvements
 
 h3. Bug Fixes
 
-* Fixed an awkward behavior in @canvas@: executing blocks that did not modify the cursor position was causing the cursor to be set to the very top of the page, now it will be restored to wherever it was before `canvas` was called ("#523":https://github.com/prawnpdf/prawn/issues/523, Gregory Brown)
+* Fixed an awkward behavior in @canvas@: executing blocks that did not modify the cursor position was causing the cursor to be set to the very top of the page, now it will be restored to wherever it was before @canvas@ was called ("#523":https://github.com/prawnpdf/prawn/issues/523, Gregory Brown)
 
 h3. Cleanup
 
