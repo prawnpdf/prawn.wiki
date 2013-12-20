@@ -16,6 +16,12 @@ Also note that if you're running JRuby, you will want to use 1.7.9+, as there ma
 
 ("#600":https://github.com/prawnpdf/prawn/pull/600, Alexander Mankuta)
 
+h4. JPG support has been optimized to be both faster and more memory efficient
+
+This should be a completely backwards compatible change, as only our internals have changed. This improvement should particularly help speed things up on JRuby.
+
+("#610":https://github.com/prawnpdf/prawn/pull/610, Alexander Mankuta)
+
 h4. Width calculations for certain symbols (i.e. Euro and Minus) in built-in fonts have been corrected.
 
 Some bugs were introduced by the AFM gem when we switched over to it about a year ago. We have now switched back to 
