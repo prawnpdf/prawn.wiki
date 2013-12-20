@@ -1,6 +1,8 @@
 <!-- --- title: CHANGELOG-MASTER -->
 
-The following changes have been merged into master and will be included in a future release.
+h3. To be released in 0.13.1
+
+The following changes have been merged into master+stable.
 
 h4. Transparent PNG support has been optimized to be both faster and more memory efficient.
 
@@ -30,3 +32,22 @@ h4. Ruby 1.8 compatibility shims and guards have been removed.
 This is an internal code cleanup, and should not cause any external behavior changes.
 
 ("#605":https://github.com/prawnpdf/prawn/pull/605, Alexander Mankuta)
+
+h3. To be released in 0.14.0
+
+h4. Column boxes can now be reflowed to fill their parent boxes on new page creation.
+
+A practical use case for this is when you want some header text on the first page of
+a document followed by columns of flowing text throughout the rest of the document.
+Try this example to see the resulting behavior:
+
+```ruby
+Prawn::Document.generate('columns.pdf') do
+    bounding_box([0, cursor], width: 100) do
+        10.times { text "Header" }
+    end
+    column_box([0, cursor], columns: 2, width: bounds.width, reflow_margins: true) do
+        200.times { text "Content" }
+    end
+end
+```
