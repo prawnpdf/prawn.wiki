@@ -1,5 +1,7 @@
 <!-- --- title: CHANGELOG-MASTER -->
 
+This page contains notes about features and fixes that will be shipped in future releases. For notes on already released Prawn versions, see our regular [[CHANGELOG]].
+
 h3. To be released in 0.13.1
 
 _The following changes have been merged into master+stable._
