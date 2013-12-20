@@ -10,4 +10,4 @@ h3. Bug Fixes
 
 h3. Cleanup
 
-* Compatibility shims and guards have been removed, because we no longer support Ruby 1.8.(["#605":https://github.com/prawnpdf/prawn/pull/600 Alexander Mankuta)
+* Compatibility shims and guards have been removed, because we no longer support Ruby 1.8.("#605":https://github.com/prawnpdf/prawn/pull/600 Alexander Mankuta)
