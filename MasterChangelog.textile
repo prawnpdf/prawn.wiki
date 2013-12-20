@@ -35,6 +35,8 @@ This is an internal code cleanup, and should not cause any external behavior cha
 
 h3. To be released in 0.14.0
 
+The following changes have been merged into master
+
 h4. Column boxes can now be reflowed to fill their parent boxes on new page creation.
 
 A practical use case for this is when you want some header text on the first page of a document followed by columns of flowing text throughout the rest of the document. Try this example to see the resulting behavior:
