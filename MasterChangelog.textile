@@ -6,7 +6,7 @@ h4. Transparent PNG support has been optimized to be both faster and more memory
 
 This should be a backwards-compatible change for most use cases, but note that if you have been comparing PDFs based on their raw binary contents, this change may break your tests -- we changed the way we handle alpha channels internally.
 
-Also note that if you're running JRuby, you will want to use 1.7.9+, as there may be some performance regressions or bugs in 1.7.8 that can cause this code to run slower than before.
+Also note that if you're running JRuby, you will want to use 1.7.9+, as there may be some performance regressions or bugs in 1.7.8 that can cause this code to run slower than our original PNG code.
 
 ("#600":https://github.com/prawnpdf/prawn/pull/600, Alexander Mankuta)
 
