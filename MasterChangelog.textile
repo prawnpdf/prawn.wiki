@@ -14,7 +14,7 @@ Any @canvas@ block that did not modify the cursor position caused the cursor to 
 
 Blocks that do modify the cursor position will still leave the cursor wherever the user moved it to, as in previous releases. 
 
-h4. Ruby 1.8 compatibility shims and guards have been removed
+h4. Ruby 1.8 compatibility shims and guards have been removed.
 
 This is an internal code cleanup, and should not cause any external behavior changes.
 
