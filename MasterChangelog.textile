@@ -8,11 +8,19 @@ Also note that if you're running JRuby, you will want to use 1.7.9+, as there ma
 
 ("#600":https://github.com/prawnpdf/prawn/pull/600, Alexander Mankuta)
 
+h4. Width calculations for certain special characters (i.e. Euro and Minus) in built-in fonts have been corrected.
+
+Some bugs were introduced by the AFM gem when we switched over to it. We have now switched back to our old implementation, which should fix a number of rendering issues with the built-in AFM fonts that Prawn uses by default.
+
+
+
 h4. Fixed an awkward behavior in @canvas@.
 
 Any @canvas@ block that did not modify the cursor position caused the cursor to be set to the very top of the page, now the cursor is restored to wherever it was before @canvas@ was called. 
 
 Blocks that do modify the cursor position will still leave the cursor wherever the user moved it to, as in previous releases. 
+
+("#523":https://github.com/prawnpdf/prawn/issues/523, Gregory Brown)
 
 h4. Ruby 1.8 compatibility shims and guards have been removed.
 
