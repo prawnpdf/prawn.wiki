@@ -8,11 +8,12 @@ Also note that if you're running JRuby, you will want to use 1.7.9+, as there ma
 
 ("#600":https://github.com/prawnpdf/prawn/pull/600, Alexander Mankuta)
 
-h4. Width calculations for certain special characters (i.e. Euro and Minus) in built-in fonts have been corrected.
+h4. Width calculations for certain symbols (i.e. Euro and Minus) in built-in fonts have been corrected.
 
-Some bugs were introduced by the AFM gem when we switched over to it. We have now switched back to our old implementation, which should fix a number of rendering issues with the built-in AFM fonts that Prawn uses by default.
+Some bugs were introduced by the AFM gem when we switched over to it about a year ago. We have now switched back to 
+our original implementation, which should fix a number of rendering issues with the built-in AFM fonts that Prawn uses by default.
 
-
+("#607":https://github.com/prawnpdf/prawn/pull/607, Gregory Brown)
 
 h4. Fixed an awkward behavior in @canvas@.
 
