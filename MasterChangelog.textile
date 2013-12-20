@@ -1,7 +1,5 @@
 <!-- --- title: CHANGELOG-MASTER -->
 
-h3. Improvements
-
 h4. Transparent PNG support has been optimized to be both faster and more memory efficient.
 
 This should be a backwards-compatible change for most use cases, but note that if you have been comparing PDFs based on their raw binary contents, this change may break your tests -- we changed the way we handle alpha channels internally.
@@ -10,16 +8,14 @@ Also note that if you're running JRuby, you will want to use 1.7.9+, as there ma
 
 ("#600":https://github.com/prawnpdf/prawn/pull/600, Alexander Mankuta)
 
-h3. Bug Fixes
-
 h4. Fixed an awkward behavior in @canvas@.
 
 Any @canvas@ block that did not modify the cursor position caused the cursor to be set to the very top of the page, now the cursor is restored to wherever it was before @canvas@ was called. 
 
 Blocks that do modify the cursor position will still leave the cursor wherever the user moved it to, as in previous releases. 
 
-("#523":https://github.com/prawnpdf/prawn/issues/523, Gregory Brown)
+h4. Ruby 1.8 compatibility shims and guards removed
 
-h3. Cleanup
+This is an internal code cleanup, and should not cause any external behavior changes. However, it did allow us to delete quite a bit of code.
 
-Compatibility shims and guards have been removed, because we no longer support Ruby 1.8.("#605":https://github.com/prawnpdf/prawn/pull/605, Alexander Mankuta)
+("#605":https://github.com/prawnpdf/prawn/pull/605, Alexander Mankuta)
