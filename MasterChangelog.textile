@@ -2,11 +2,16 @@
 
 h3. Improvements
 
-* Transparent PNG support has been optimized to be both faster and consume less memory. ("#600":https://github.com/prawnpdf/prawn/pull/600, Alexander Mankuta)
+Transparent PNG support has been optimized to be both faster and consume less memory.
+This should be a backwards-compatible change for most use cases, but note that if
+you have been comparing PDFs based on their raw binary contents, this change may
+break your tests -- we changed the way we handle alpha channels internally.
+
+("#600":https://github.com/prawnpdf/prawn/pull/600, Alexander Mankuta)
 
 h3. Bug Fixes
 
-* Fixed an awkward behavior in @canvas@: any block that did not modify the cursor position caused the cursor to be set to the very top of the page, now the cursor is restored to wherever it was before @canvas@ was called. 
+Fixed an awkward behavior in @canvas@: any block that did not modify the cursor position caused the cursor to be set to the very top of the page, now the cursor is restored to wherever it was before @canvas@ was called. 
 
 Blocks that do modify the cursor position will still leave the cursor wherever the user moved it to, as in previous releases. 
 
