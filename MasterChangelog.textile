@@ -51,3 +51,7 @@ Prawn::Document.generate('columns.pdf') do
     end
 end
 ```
+
+Note that this behavior is disabled by default, to preserve backwards compatibility.
+We may decide to make this the default behavior in a future release, but for now
+you will need to pass `reflow_margins: true` to enable this feature.
