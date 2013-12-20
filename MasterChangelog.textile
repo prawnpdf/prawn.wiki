@@ -10,7 +10,7 @@ This should be a backwards-compatible change for most use cases, but note that i
 
 h3. Bug Fixes
 
-h4. Fixed an awkward behavior in @canvas@:
+h4. Fixed an awkward behavior in @canvas@.
 
 Any @canvas@ block that did not modify the cursor position caused the cursor to be set to the very top of the page, now the cursor is restored to wherever it was before @canvas@ was called. 
 
