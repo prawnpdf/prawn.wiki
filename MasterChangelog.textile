@@ -1,6 +1,6 @@
 <!-- --- title: CHANGELOG-MASTER -->
 
-This page contains notes about features and fixes that will be shipped in future releases. For notes on already released Prawn versions, see our regular [[CHANGELOG]].
+This page contains notes about features and fixes that will be shipped in future releases. For notes on already released Prawn versions, see our regular [[CHANGELOG]]. Keep in mind that no decisions on these changes are final until we actually cut a release, but the following notes should help you know what to expect in the future.
 
 h3. To be released in 0.13.1
 
