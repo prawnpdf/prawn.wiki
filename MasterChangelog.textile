@@ -16,7 +16,6 @@ Blocks that do modify the cursor position will still leave the cursor wherever t
 
 h4. Ruby 1.8 compatibility shims and guards removed
 
-This is an internal code cleanup, and should not cause any external behavior changes. However, it did allow 
-us to delete quite a bit of code.
+This is an internal code cleanup, and should not cause any external behavior changes.
 
 ("#605":https://github.com/prawnpdf/prawn/pull/605, Alexander Mankuta)
