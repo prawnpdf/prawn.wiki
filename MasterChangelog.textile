@@ -4,45 +4,6 @@ This page contains notes about features and fixes that will be shipped in future
 
 Keep in mind that no decisions on these changes are final until we actually cut a release, but do try out new features and fixes and tell us what you think about them!
 
-h3. To be released in 0.13.1
-
-_The following changes have been merged into master+stable._
-
-h4. Transparent PNG support has been optimized to be both faster and more memory efficient.
-
-This should be a backwards-compatible change for most use cases, but note that if you have been comparing PDFs based on their raw binary contents, this change may break your tests -- we changed the way we handle alpha channels internally.
-
-Also note that if you're running JRuby, you will want to use 1.7.9+, as there may be some performance regressions or bugs in 1.7.8 that can cause this code to run slower than our original PNG code.
-
-("#600":https://github.com/prawnpdf/prawn/pull/600, Alexander Mankuta)
-
-h4. JPG support has been optimized to be both faster and more memory efficient
-
-This should be a completely backwards compatible change, as only our internals have changed. This improvement should particularly help speed things up on JRuby.
-
-("#610":https://github.com/prawnpdf/prawn/pull/610, Alexander Mankuta)
-
-h4. Width calculations for certain symbols (i.e. Euro and Minus) in built-in fonts have been corrected.
-
-Some bugs were introduced by the AFM gem when we switched over to it about a year ago. We have now switched back to 
-our original implementation, which should fix a number of rendering issues with the built-in AFM fonts that Prawn uses by default.
-
-("#607":https://github.com/prawnpdf/prawn/pull/607, Gregory Brown)
-
-h4. Fixed an awkward behavior in @canvas@.
-
-Any @canvas@ block that did not modify the cursor position caused the cursor to be set to the very top of the page, now the cursor is restored to wherever it was before @canvas@ was called. 
-
-Blocks that do modify the cursor position will still leave the cursor wherever the user moved it to, as in previous releases. 
-
-("#523":https://github.com/prawnpdf/prawn/issues/523, Gregory Brown)
-
-h4. Ruby 1.8 compatibility shims and guards have been removed.
-
-This is an internal code cleanup, and should not cause any external behavior changes.
-
-("#605":https://github.com/prawnpdf/prawn/pull/605, Alexander Mankuta)
-
 h3. To be released in 0.14.0
 
 _The following changes have been merged into master._
