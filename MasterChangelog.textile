@@ -12,7 +12,7 @@ h4. Fixed several edge cases in table column width calculation with colspans
 
 There is an extensive discussion about this problem on "#407":https://github.com/prawnpdf/prawn/issues/407, which was partially fixed in earlier releases. This latest code deals with a few remaining edge cases, including tables with empty cells, and also with explicitly setting column widths. If you've been having issues with colspan in tables, try out this latest code and see if it fixes it for you.
 
-("#620":https://github.com/prawnpdf/prawn/pull/620, Hartwig Brandl)
+("#620":https://github.com/prawnpdf/prawn/pull/620, Hartwig Brandl + Gregory Brown)
 
 h4. The lib/prawn/encoding.rb file is no longer loaded multiple times.
 
