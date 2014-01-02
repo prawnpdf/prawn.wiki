@@ -6,7 +6,7 @@ h2. Prawn 0.13.1 -- 2013.12.23
 
 Here are some of the important changes in version 0.13.0. You can see the full list with @git log 0.13.0..0.13.1@
 
-h4. Transparent PNG support has been optimized to be both faster and more memory efficient.
+h4. PNG support has been optimized to be both faster and more memory efficient.
 
 This should be a backwards-compatible change for most use cases, but note that if you have been comparing PDFs based on their raw binary contents, this change may break your tests -- we changed the way we handle alpha channels internally.
 
