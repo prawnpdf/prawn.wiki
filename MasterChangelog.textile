@@ -44,3 +44,9 @@ end
 Note that this behavior is disabled by default, to preserve backwards compatibility. We may decide to make this the default behavior in a future release, but for now you will need to pass @reflow_margins: true@ to enable this feature.
 
 ("#512":https://github.com/prawnpdf/prawn/pull/512, Patrick Hurley)
+
+h4. We're now experimenting with using YARD to generate Prawn's documentation
+
+The hope is that this will make it easy for us to clearly draw the lines between our stable API, experimental API, internals, etc.  We're not necessarily committed to sticking with YARD for the long haul, but we're going to use it and see how it goes.
+
+(Alexander Mankuta)
