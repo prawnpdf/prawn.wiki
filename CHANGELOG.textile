@@ -14,9 +14,7 @@ There is an extensive discussion about this problem on "#407":https://github.com
 
 h4. The lib/prawn/encoding.rb file is no longer loaded multiple times.
 
-This fix prevents Prawn from raising a warning every time you require it.
-We don't expect that the old behavior was breaking anyone's code, but
-we're always happy to accept patches that fix warnings!
+This fix prevents Prawn from raising a warning every time you require it. We don't expect that the old behavior was breaking anyone's code, but we're always happy to accept patches that fix warnings!
 
 ("#618":https://github.com/prawnpdf/prawn/pull/618, Shane Bonham)
 
