@@ -12,7 +12,7 @@ There is an extensive discussion about this problem on "#407":https://github.com
 
 ("#620":https://github.com/prawnpdf/prawn/pull/620, Hartwig Brandl + Gregory Brown)
 
-h4. Prawn source files are longer loaded multiple times.
+h4. Prawn source files are no longer loaded multiple times.
 
 This fix prevents Prawn from raising constant redefinition warnings every time you require it. We don't expect that the old behavior was breaking anyone's code, but we're always happy to accept patches that fix warnings!
 
