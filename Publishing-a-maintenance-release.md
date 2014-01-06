@@ -5,4 +5,5 @@
 * If any new documentation was added to the manual in this release, upload a new version of the manual to the github pages website. (TODO: explain this in more detail)
 * Copy relevant notes from [[MasterCHANGELOG]] to [[CHANGELOG]].
 * Make sure [[CHANGELOG]] is fully up to date. Verify by looking at git history, even if it looks right.
+* Prepare a blog post for elmcitycraftworks.org (we'll later move these announcements to prawnpdf.org)
 
