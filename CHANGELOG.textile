@@ -16,7 +16,7 @@ h4. Prawn source files are longer loaded multiple times.
 
 This fix prevents Prawn from raising constant redefinition warnings every time you require it. We don't expect that the old behavior was breaking anyone's code, but we're always happy to accept patches that fix warnings!
 
-("#618":https://github.com/prawnpdf/prawn/pull/618, "3f3690":https://github.com/prawnpdf/prawn/commit/3f36909f91964151ff7405728e0662cc2e7feff7, Shane Bonham / Gregory Brown)
+("#618":https://github.com/prawnpdf/prawn/pull/618, Shane Bonham / Gregory Brown)
 
 h2. Prawn 0.13.1 -- 2013.12.23
 
