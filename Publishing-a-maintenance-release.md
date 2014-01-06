@@ -1,1 +1,1 @@
-[] Make sure [[CHANGELOG]] is fully up to date. Verify by looking at git history, even if it looks right.
+* [] Make sure [[CHANGELOG]] is fully up to date. Verify by looking at git history, even if it looks right.
