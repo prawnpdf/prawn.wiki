@@ -12,11 +12,11 @@ There is an extensive discussion about this problem on "#407":https://github.com
 
 ("#620":https://github.com/prawnpdf/prawn/pull/620, Hartwig Brandl + Gregory Brown)
 
-h4. The lib/prawn/encoding.rb file is no longer loaded multiple times.
+h4. Prawn source files are longer loaded multiple times.
 
 This fix prevents Prawn from raising a warning every time you require it. We don't expect that the old behavior was breaking anyone's code, but we're always happy to accept patches that fix warnings!
 
-("#618":https://github.com/prawnpdf/prawn/pull/618, Shane Bonham)
+("#618":https://github.com/prawnpdf/prawn/pull/618, "3f3690":https://github.com/prawnpdf/prawn/commit/3f36909f91964151ff7405728e0662cc2e7feff7, Shane Bonham / Gregory Brown)
 
 h2. Prawn 0.13.1 -- 2013.12.23
 
