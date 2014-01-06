@@ -4,24 +4,6 @@ This page contains notes about features and fixes that will be shipped in future
 
 Keep in mind that no decisions on these changes are final until we actually cut a release, but do try out new features and fixes and tell us what you think about them!
 
-h3. To be released in 0.13.2
-
-_The following changes have been merged into master and stable._
-
-h4. Fixed several edge cases in table column width calculation with colspans
-
-There is an extensive discussion about this problem on "#407":https://github.com/prawnpdf/prawn/issues/407, which was partially fixed in earlier releases. This latest code deals with a few remaining edge cases, including tables with empty cells, and also with explicitly setting column widths. If you've been having issues with colspan in tables, try out this latest code and see if it fixes it for you.
-
-("#620":https://github.com/prawnpdf/prawn/pull/620, Hartwig Brandl + Gregory Brown)
-
-h4. The lib/prawn/encoding.rb file is no longer loaded multiple times.
-
-This fix prevents Prawn from raising a warning every time you require it.
-We don't expect that the old behavior was breaking anyone's code, but
-we're always happy to accept patches that fix warnings!
-
-("#618":https://github.com/prawnpdf/prawn/pull/618, Shane Bonham)
-
 h3. To be released in 0.14.0
 
 _The following changes have been merged into master._
