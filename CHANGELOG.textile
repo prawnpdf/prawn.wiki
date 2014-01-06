@@ -4,7 +4,7 @@ For unreleased changes that will be included in future versions of Prawn, see [[
 
 h2. Prawn 0.13.2 -- 2014.01.06
 
-Here are some of the important changes in version 0.13.2. You can see the full list with git log 0.13.1..0.13.2
+Here are some of the important changes in version 0.13.2. You can see the full list with @$ git log 0.13.1..0.13.2@
 
 h4. Fixed several edge cases in table column width calculation with colspans
 
