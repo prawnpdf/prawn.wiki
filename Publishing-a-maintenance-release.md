@@ -6,4 +6,5 @@
 * Copy relevant notes from [[MasterCHANGELOG]] to [[CHANGELOG]].
 * Make sure [[CHANGELOG]] is fully up to date. Verify by looking at git history, even if it looks right.
 * Prepare a blog post for elmcitycraftworks.org (we'll later move these announcements to prawnpdf.org)
+* Announce on prawn-ruby mailing list and on Twitter.
 
