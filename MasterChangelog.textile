@@ -29,6 +29,12 @@ Note that this behavior is disabled by default, to preserve backwards compatibil
 
 ("#512":https://github.com/prawnpdf/prawn/pull/512, Patrick Hurley)
 
+h4. Having multiple different colspans in a table no longer causes a `CannotFit` error to be raised.
+
+This is yet another fix to table cell width calculations.
+
+("#629":https://github.com/prawnpdf/prawn/pull/629, Hartwig Brandl)
+
 h4. We're now experimenting with using YARD to generate Prawn's documentation
 
 The hope is that this will make it easy for us to clearly draw the lines between our stable API, experimental API, internals, etc.  We're not necessarily committed to sticking with YARD for the long haul, but we're going to use it and see how it goes.
