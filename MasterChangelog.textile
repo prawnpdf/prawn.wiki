@@ -46,7 +46,7 @@ Prawn.image_handler.unregister(Prawn::Images::PNG)
 Prawn.image_handler.register(SomeFancyReplacement)
 ```
 
-
+("#636":https://github.com/prawnpdf/prawn/pull/636, Evan Sharp)
 
 h4. Graphic state is now deep copied
 
