@@ -65,6 +65,7 @@ This patch should fix some data corruption issues, particularly related to color
 A more comprehensive fix will be done in a future release, but this should work as a stop-gap measure.
 
 ("#635":https://github.com/prawnpdf/prawn/pull/635, Dylan Markow)
+
 h4. Image handlers can now be unregistered
 
 This small refinement to our extension API for images allows image handlers to be unregistered. A possible use case for this is when you want to add an extension that is meant to replace one of Prawn's built-in image handlers, but not all of them. For example:
