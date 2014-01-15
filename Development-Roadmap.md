@@ -13,6 +13,8 @@ Prawn since August 2011. Work done in the now-defunct 1.0.0.rc1 and 1.0.0.rc2 ve
 
 * On December 23, 2013, [Prawn 0.13.1 was released](https://github.com/prawnpdf/prawn/wiki/CHANGELOG#prawn-0131--20131223), with some bug fixes and cleanup. In particular, performance optimizations were made to our image processing code, and some font width calculations were corrected in our built-in fonts.
 
+* On January 6, 2013 [Prawn 0.13.2 was released](https://github.com/prawnpdf/prawn/wiki/CHANGELOG#prawn-0132--20140106), with some bug fixes and cleanup. In particular, some table width calculation errors were fixed and some innocuous warnings were quieted.
+
 ### Upcoming releases
 
 **0.14.0 (January 15, 2014)**
