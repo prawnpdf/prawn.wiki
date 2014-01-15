@@ -63,7 +63,6 @@ h4. We're now experimenting with using YARD to generate Prawn's documentation
 
 The hope is that this will make it easy for us to clearly draw the lines between our stable API, experimental API, internals, etc.  We're not necessarily committed to sticking with YARD for the long haul, but we're going to use it and see how it goes.
 
-To generate the documentation yourself, run @rake yard@ in Prawn's project directory. We will upload a snapshot of the docs to the web in a future release once we have a chance to review the output 
-more thoroughly.
+To generate the documentation yourself, run @rake yard@ in Prawn's project directory. We will upload a snapshot of the docs to the web in a future release once we have a chance to review the output more thoroughly.
 
 ("#619":https://github.com/prawnpdf/prawn/pull/619, Alexander Mankuta)
