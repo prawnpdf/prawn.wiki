@@ -1,5 +1,5 @@
 We offer commit access to anyone who gets a pull request accepted into Prawn.
-To keep things organized, here are a few guidelines for contributors:
+Here are a few guidelines for committers:
 
 - Every incoming pull request still needs to be reviewed from one of the 
 core team members(*), but contributors can help with the testing, tweaking, 
