@@ -29,6 +29,14 @@ Note that this behavior is disabled by default, to preserve backwards compatibil
 
 ("#512":https://github.com/prawnpdf/prawn/pull/512, Patrick Hurley)
 
+h4. PrintScaling can now be disabled in PDFs
+
+Most PDF clients automatically scales a document if it feels that the document won't fit within the page margins. However, some clients (such as the PDF client in iOS) does not give the user a possibility to disable the print scaling.
+
+This patch adds support to Prawn for disabling print_scaling by supplying the option `:print_scaling => :none` when initializing a `Prawn::Document` object.
+
+("#448":https://github.com/prawnpdf/prawn/pull/448, Erik Flood)
+
 h4. Graphic state is now deep copied
 
 This should fix some data corruption issues, particularly related to colorspace changes and dash settings.
