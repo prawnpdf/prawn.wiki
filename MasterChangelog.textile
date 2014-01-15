@@ -36,7 +36,7 @@ In particular, it is a partial fix to a problem with dynamic repeater which is d
 
 A more comprehensive fix will be done in a future release, but this should work as a stop-gap measure.
 
-("635":https://github.com/prawnpdf/prawn/pull/635, Dylan Markow)
+("#635":https://github.com/prawnpdf/prawn/pull/635, Dylan Markow)
 
 h4. Having multiple different colspans in a table no longer causes a `CannotFit` error to be raised.
 
