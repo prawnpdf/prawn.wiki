@@ -29,6 +29,15 @@ Note that this behavior is disabled by default, to preserve backwards compatibil
 
 ("#512":https://github.com/prawnpdf/prawn/pull/512, Patrick Hurley)
 
+h4. Graphic state is now deep copied
+
+This should fix some data corruption issues, particularly related to colorspace changes and dash settings.
+In particular, it is a partial fix to a problem with dynamic repeater which is discussed in "#473":https://github.com/prawnpdf/prawn/issues/473. As long as you define your repeaters before anything else in your document, you should be able to prevent graphics state corruption. 
+
+A more comprehensive fix will be done in a future release, but this should work as a stop-gap measure.
+
+("635":https://github.com/prawnpdf/prawn/pull/635, Dylan Markow)
+
 h4. Having multiple different colspans in a table no longer causes a `CannotFit` error to be raised.
 
 This is yet another fix to table cell width calculations. The following test illustrates the edge case addressed by this patch:
@@ -46,8 +55,8 @@ it "should work with two different given colspans", :issue => 628 do
   table = Prawn::Table.new data, pdf, :column_widths => column_widths
   table.column_widths.should == column_widths
 end
-
 ```
+
 ("#629":https://github.com/prawnpdf/prawn/pull/629, Hartwig Brandl)
 
 h4. We're now experimenting with using YARD to generate Prawn's documentation
