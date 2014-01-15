@@ -45,7 +45,7 @@ A more comprehensive fix will be done in a future release, but this should work 
 
 ("#635":https://github.com/prawnpdf/prawn/pull/635, Dylan Markow)
 
-h4. Having multiple different colspans in a table no longer causes a `CannotFit` error to be raised.
+h4. Having multiple different colspans in a table no longer causes a @CannotFit@ error to be raised.
 
 This is yet another fix to table cell width calculations. The following test illustrates the edge case addressed by this patch:
 
