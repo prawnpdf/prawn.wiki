@@ -50,7 +50,7 @@ Prawn.image_handler.register(SomeFancyReplacement)
 
 h4. Work has begun on template extraction
 
-We officially dropped support for templates in Prawn as of 0.13.0, and now work on extracting the template code has begun. Templates are now disabled by default, but you can enable an experimental extension that implements them by adding a `require "prawn/templates"` line to your code. This file is currently distributed with Prawn, but will be broken out into an (unsupported) gem in a future release.
+We officially dropped support for templates in Prawn as of 0.13.0, and now work on extracting the template code has begun. Templates are now disabled by default, but you can enable an experimental extension that implements them by adding a @require "prawn/templates"@ line to your code. This file is currently distributed with Prawn, but will be broken out into an (unsupported) gem in a future release.
 
 Right now the `Prawn::Templates` extension is implemented as a module mixin that monkey patches Prawn::Document, which is pretty brittle. We will try to think about ways to build more stable extension points before we cut a `prawn-templates` gem, but suggestions from contributors are welcome!
 
