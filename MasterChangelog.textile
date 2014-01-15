@@ -37,6 +37,17 @@ This patch adds support to Prawn for disabling print_scaling by supplying the op
 
 ("#448":https://github.com/prawnpdf/prawn/pull/448, Erik Flood)
 
+h4. Image handlers can now be unregistered
+
+This small refinement to our extension API for images allows image handlers to be unregistered. A possible use case for this is when you want to add an extension that is meant to replace one of Prawn's built-in image handlers, but not all of them. For example:
+
+```ruby
+Prawn.image_handler.unregister(Prawn::Images::PNG)
+Prawn.image_handler.register(SomeFancyReplacement)
+```
+
+
+
 h4. Graphic state is now deep copied
 
 This patch should fix some data corruption issues, particularly related to colorspace changes and dash settings. It is also a partial fix to a problem with dynamic repeater which is discussed in "#473":https://github.com/prawnpdf/prawn/issues/473. As long as you define your repeaters before anything else in your document, you should be able to prevent graphics state corruption. 
