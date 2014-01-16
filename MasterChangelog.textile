@@ -8,7 +8,7 @@ h3. To be released in 0.14.0
 
 _The following changes have been merged into master._
 
-*TODO: Include a mention of prawn-gmagick both here and in the blog post / mailing list post*
+*This feature release includes minor features, bugfixes, and cleanup. It is generally safe to upgrade to if you've been running 0.13.x, but if you are coming from 0.12.0 or one of the now obsolete 1.0 release candidates, keep in mind a lot has changed since then!*
 
 h4. Column boxes can now be reflowed to fill their parent boxes on new page creation.
 
