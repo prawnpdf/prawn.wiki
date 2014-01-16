@@ -4,7 +4,7 @@ This page contains notes about features and fixes that will be shipped in future
 
 Keep in mind that no decisions on these changes are final until we actually cut a release, but do try out new features and fixes and tell us what you think about them!
 
-h3. To be released in 0.14.0
+h3. 0.14.0 (January 15, 2014)
 
 _This release includes minor improvements, bugfixes, and cleanup. It is generally safe to upgrade to if you've been running 0.13.x, but if you are coming from 0.12.0 or one of the now obsolete 1.0 release candidates, keep in mind a lot has changed since then!_
 
