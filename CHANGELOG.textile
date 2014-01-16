@@ -2,6 +2,95 @@ Please be sure to read through these changes carefully when migrating between ve
 
 For unreleased changes that will be included in future versions of Prawn, see [[MasterCHANGELOG]].
 
+h3. Prawn 0.14.0 -- 2014.01.15
+
+_This release includes minor improvements, bugfixes, and cleanup. It is generally safe to upgrade to if you've been running 0.13.x, but if you are coming from 0.12.0 or one of the now obsolete 1.0 release candidates, keep in mind a lot has changed since then!_
+
+h4. Column boxes can now be reflowed to fill their parent boxes on new page creation.
+
+A practical use case for this is when you want some header text on the first page of a document followed by columns of flowing text throughout the rest of the document. Try this example to see the resulting behavior:
+
+```ruby
+Prawn::Document.generate('columns.pdf') do
+    bounding_box([0, cursor], width: 100) do
+        10.times { text "Header" }
+    end
+    column_box([0, cursor], columns: 2, width: bounds.width, reflow_margins: true) do
+        200.times { text "Content" }
+    end
+end
+```
+
+Note that this behavior is disabled by default, to preserve backwards compatibility. We may decide to make this the default behavior in a future release, but for now you will need to pass @reflow_margins: true@ to enable this feature.
+
+("#512":https://github.com/prawnpdf/prawn/pull/512, Patrick Hurley)
+
+h4. PrintScaling can now be disabled in PDFs
+
+Most PDF clients automatically scales a document if it feels that the document won't fit within the page margins. However, some clients (such as the PDF client in iOS) does not give the user a possibility to disable the print scaling.
+
+This patch adds support to Prawn for disabling print_scaling by supplying the option @:print_scaling => :none@ when initializing a @Prawn::Document@ object.
+
+("#448":https://github.com/prawnpdf/prawn/pull/448, Erik Flood)
+
+h4. Having multiple different colspans in a table no longer causes a @CannotFit@ error to be raised.
+
+This is yet another fix to table cell width calculations. The following test illustrates the edge case addressed by this patch:
+
+```ruby
+it "should work with two different given colspans", :issue => 628 do 
+  data = [
+          [" ", " ", " "], 
+          [{:content=>" ", :colspan=>3}], 
+          [" ", {:content=>" ", :colspan=>2}]
+        ]
+  column_widths = [60, 240, 60]
+  pdf = Prawn::Document.new
+  #the next line raised an Prawn::Errors::CannotFit exception before issue 628 was fixed
+  table = Prawn::Table.new data, pdf, :column_widths => column_widths
+  table.column_widths.should == column_widths
+end
+```
+
+("#629":https://github.com/prawnpdf/prawn/pull/629, Hartwig Brandl)
+
+h4. Graphic state is now deep copied (preventing some kinds of corruption)
+
+This patch should fix some data corruption issues, particularly related to colorspace changes and dash settings. It is also a partial fix to a problem with dynamic repeater which is discussed in "#473":https://github.com/prawnpdf/prawn/issues/473. As long as you define your repeaters before anything else in your document, you should be able to prevent graphics state corruption. 
+
+A more comprehensive fix will be done in a future release, but this should work as a stop-gap measure.
+
+("#635":https://github.com/prawnpdf/prawn/pull/635, Dylan Markow)
+
+h4. Image handlers can now be unregistered
+
+This small refinement to our extension API for images allows image handlers to be unregistered. A possible use case for this is when you want to add an extension that is meant to replace one of Prawn's built-in image handlers, but not all of them. For example:
+
+```ruby
+Prawn.image_handler.unregister(Prawn::Images::PNG)
+Prawn.image_handler.register(SomeFancyReplacement)
+```
+
+("#636":https://github.com/prawnpdf/prawn/pull/636, Evan Sharp)
+
+h4. Work has begun on template extraction
+
+We officially dropped support for templates in Prawn as of 0.13.0, and now work on extracting the template code has begun. Templates are now disabled by default, but you can enable an experimental extension that implements them by adding a @require "prawn/templates"@ line to your code. This file is currently distributed with Prawn, but will be broken out into an (unsupported) gem in a future release.
+
+Right now the @Prawn::Templates@ extension is implemented as a module mixin that monkey patches @Prawn::Document@, which is pretty brittle. We will try to think about ways to build more stable extension points before we cut a @prawn-templates@ gem, but suggestions from contributors are welcome!
+
+This patch is a work-in-progress, so keep an eye on "its pull request":https://github.com/prawnpdf/prawn/pull/640 if you are a templates user.
+
+("d426e1":https://github.com/prawnpdf/prawn/commit/d426e12f73d1cc4f277ef638fcd441fbe34522c6, Gregory Brown)
+
+h4. We're now experimenting with using YARD to generate Prawn's documentation
+
+The hope is that this will make it easy for us to clearly draw the lines between our stable API, experimental API, internals, etc.  We're not necessarily committed to sticking with YARD for the long haul, but we're going to use it and see how it goes.
+
+To generate the documentation yourself, run @rake yard@ in Prawn's project directory. We will upload a snapshot of the docs to the web in a future release once we have a chance to review the output more thoroughly.
+
+("#619":https://github.com/prawnpdf/prawn/pull/619, Alexander Mankuta)
+
 h2. Prawn 0.13.2 -- 2014.01.06
 
 Here are some of the important changes in version 0.13.2. You can see the full list with @git log 0.13.1..0.13.2@
