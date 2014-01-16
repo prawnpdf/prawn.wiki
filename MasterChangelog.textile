@@ -6,7 +6,7 @@ Keep in mind that no decisions on these changes are final until we actually cut 
 
 h3. To be released in 0.14.0
 
-_This release includes minor features, bugfixes, and cleanup. It is generally safe to upgrade to if you've been running 0.13.x, but if you are coming from 0.12.0 or one of the now obsolete 1.0 release candidates, keep in mind a lot has changed since then!_
+_This release includes minor improvements, bugfixes, and cleanup. It is generally safe to upgrade to if you've been running 0.13.x, but if you are coming from 0.12.0 or one of the now obsolete 1.0 release candidates, keep in mind a lot has changed since then!_
 
 h4. Column boxes can now be reflowed to fill their parent boxes on new page creation.
 
