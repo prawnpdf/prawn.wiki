@@ -2,3 +2,9 @@
 * **Experimental API** can change on any MINOR release, without advanced notice.
 * **Extension API** can change on MINOR releases, but deprecation warnings will be displayed for at least 30 days in most cases before a change is made.
 * **Prawn Internals** are subject to change at any time, even in TINY releases. Do not depend on them.
+
+If you are writing a Prawn extension, it's recommended to stick to the Stable + Extension APIs.
+
+If you are writing a Prawn application, it's recommended to stick to Stable APIs only if you do not want to actively read release notes and possibly change your code on each MINOR update.
+
+Using experimental APIs is encouraged for testers and folks working on projects they don't mind updating when new stuff breaks old code.
