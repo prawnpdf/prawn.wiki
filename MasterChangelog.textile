@@ -24,6 +24,12 @@ h4. Upgraded to ttfunk 1.1.0, which provides Unicode astral plane support in TTF
 TODO: more detail needed.
 
 https://github.com/prawnpdf/ttfunk/pull/10
+
+h4. PDF::Core has been extracted into a gem
+
+TODO: more detail needed.
+
+https://github.com/prawnpdf/prawn/pull/613
 ---
 
 Use this next time!
