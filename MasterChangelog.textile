@@ -14,5 +14,7 @@ FIXME: Add a better description
 
 https://github.com/prawnpdf/prawn/pull/647
 
+---
+
 Use this next time!
 https://github.com/blog/1547-release-your-software
