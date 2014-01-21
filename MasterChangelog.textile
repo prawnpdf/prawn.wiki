@@ -14,6 +14,16 @@ FIXME: Add a better description
 
 https://github.com/prawnpdf/prawn/pull/647
 
+
+h3. Scheduled for Prawn 0.15.0
+
+*The following changes have been merged into master*
+
+h4. Upgraded to ttfunk 1.1.0, which provides Unicode astral plane support in TTF files.
+
+TODO: more detail needed.
+
+https://github.com/prawnpdf/ttfunk/pull/10
 ---
 
 Use this next time!
