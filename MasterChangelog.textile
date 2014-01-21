@@ -4,7 +4,15 @@ This page contains notes about features and fixes that will be shipped in future
 
 Keep in mind that no decisions on these changes are final until we actually cut a release, but do try out new features and fixes and tell us what you think about them!
 
-h3. Nothing currently merged. Feed me!
+h3. Scheduled for Prawn 0.14.1
+
+*The following changes have been merged into stable and master*
+
+h4. Low-level features related to templates have been extracted
+
+FIXME: Add a better description
+
+https://github.com/prawnpdf/prawn/pull/647
 
 Use this next time!
 https://github.com/blog/1547-release-your-software
