@@ -30,6 +30,13 @@ h4. PDF::Core has been extracted into a gem
 TODO: more detail needed.
 
 https://github.com/prawnpdf/prawn/pull/613
+
+h4. Prawn::Templates have been extracted into a gem
+
+TODO: more detail here. Completely unsupported!
+
+https://github.com/prawnpdf/prawn-templates
+
 ---
 
 Use this next time!
