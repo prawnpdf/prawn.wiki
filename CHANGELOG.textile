@@ -10,7 +10,7 @@ h4. Column boxes can now be reflowed to fill their parent boxes on new page crea
 
 A practical use case for this is when you want some header text on the first page of a document followed by columns of flowing text throughout the rest of the document. Try this example to see the resulting behavior:
 
-```ruby
+<pre><code>
 Prawn::Document.generate('columns.pdf') do
     bounding_box([0, cursor], width: 100) do
         10.times { text "Header" }
@@ -19,7 +19,7 @@ Prawn::Document.generate('columns.pdf') do
         200.times { text "Content" }
     end
 end
-```
+</code></pre>
 
 Note that this behavior is disabled by default, to preserve backwards compatibility. We may decide to make this the default behavior in a future release, but for now you will need to pass @reflow_margins: true@ to enable this feature.
 
