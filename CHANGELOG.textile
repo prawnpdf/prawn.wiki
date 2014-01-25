@@ -37,7 +37,7 @@ h4. Having multiple different colspans in a table no longer causes a @CannotFit@
 
 This is yet another fix to table cell width calculations. The following test illustrates the edge case addressed by this patch:
 
-```ruby
+<pre><code>
 it "should work with two different given colspans", :issue => 628 do 
   data = [
           [" ", " ", " "], 
@@ -50,7 +50,7 @@ it "should work with two different given colspans", :issue => 628 do
   table = Prawn::Table.new data, pdf, :column_widths => column_widths
   table.column_widths.should == column_widths
 end
-```
+</code></pre>
 
 ("#629":https://github.com/prawnpdf/prawn/pull/629, Hartwig Brandl)
 
