@@ -22,6 +22,9 @@ FIXME: Add a better description
 
 https://github.com/prawnpdf/prawn/pull/647
 
+h4. Table column width calculations now tolerate minor floating point rounding errors
+
+https://github.com/prawnpdf/prawn/pull/639
 
 h3. Scheduled for Prawn 0.15.0
 
