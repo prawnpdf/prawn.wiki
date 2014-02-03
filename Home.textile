@@ -2,7 +2,7 @@ Prawn is a pure Ruby PDF generation library that aims to make low level PDF gene
 
 h2. Getting Started
 
-A good way to see actual code and what it produces, check out the "self-documenting manual":http://prawn.majesticseacreature.com/manual.pdf
+A good way to see actual code and what it produces, check out the "self-documenting manual":http://prawnpdf.org/manual.pdf
 
 h2.  Keeping Track of Changes.
 
