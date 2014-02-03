@@ -10,6 +10,12 @@ _General notes: We now support Ruby 2.1.0!_
 
 _The following changes have been merged into stable and master_
 
+h4. Fix an encoding error on JRuby + Windows
+
+FIXME: Add a better description
+
+https://github.com/prawnpdf/prawn/pull/661
+
 h4. Low-level features related to templates have been extracted
 
 FIXME: Add a better description
