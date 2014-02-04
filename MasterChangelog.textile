@@ -10,7 +10,9 @@ _The following changes have been merged into stable and master_
 
 h4. We now officially now support Ruby 2.1.0
 
-We test against it in CI, but if you run into any problems using Prawn on Ruby 2.1.0 please let us know. MRI Ruby 1.9.3 and 2.0.0, as well as JRuby 1.7 (1.7.9+) will continue to be supported as well.
+We test against it in CI, but if you run into any problems using Prawn on Ruby 2.1.0 please let us know. 
+
+MRI Ruby 1.9.3 and 2.0.0, as well as JRuby 1.7 (1.7.9+) will continue to be supported as well.
 
 h4. Document#render no longer raises encoding errors on JRuby+Windows
 
