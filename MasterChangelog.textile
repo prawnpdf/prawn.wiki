@@ -16,8 +16,7 @@ MRI Ruby 1.9.3 and 2.0.0, as well as JRuby 1.7 (1.7.9+) will continue to be supp
 
 h4. Document#render no longer raises encoding errors on JRuby+Windows
 
-This was a bit of weird edge case with our use of @StringIO@ objects internally, and it is not reproducible on MRI, nor is it reproducible in JRuby on OS X or Linux. But if you happen to be using JRuby on Windows,
-you should be able to safely use @Document#render@ now!
+This was a bit of weird edge case with our use of @StringIO@ objects internally, and it is not reproducible on MRI, nor is it reproducible in JRuby on OS X or Linux. But if you happen to be using JRuby on Windows, you should be able to safely use @Document#render@ now!
 
 ("#661":https://github.com/prawnpdf/prawn/pull/661, Pierre Paridans)
 
