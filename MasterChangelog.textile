@@ -6,7 +6,9 @@ Keep in mind that no decisions on these changes are final until we actually cut 
 
 h3. Scheduled for Prawn 0.14.1
 
-_General notes: We now support Ruby 2.1.0!_
+h4. We now officially now support Ruby 2.1.0
+
+We test against it in CI, but if you run into any problems using Prawn on Ruby 2.1.0 please let us know.
 
 _The following changes have been merged into stable and master_
 
