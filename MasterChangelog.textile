@@ -22,8 +22,7 @@ you should be able to safely use @Document#render@ now!
 
 h4. Table column width calculations now tolerate minor floating point rounding errors
 
-Hartwig Brandl continues on his quest to fix our incredibly buggy table cell width calculations.
-This fix should make it so that minor float rounding errors won't affect the computed size of a cell significantly, and comes in handy when you have to convert other units to PDF points, (i.e. mm to pt):
+Hartwig Brandl continues on his quest to rid the world of bugs in our table cell width calculations. This fix should make it so that minor float rounding errors won't affect the computed size of a cell significantly, and comes in handy when you have to convert other units to PDF points, (i.e. mm to pt):
 
 ("#639":https://github.com/prawnpdf/prawn/pull/639, Hartwig Brandl)
 
