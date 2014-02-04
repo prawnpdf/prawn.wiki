@@ -13,11 +13,12 @@ h4. We now officially now support Ruby 2.1.0
 We test against it in CI, but if you run into any problems using Prawn on Ruby 2.1.0 please let us know.
 MRI Ruby 1.9.3 and 2.0.0, as well as JRuby 1.7 (1.7.9+) will continue to be supported as well.
 
-h4. Fix an encoding error on JRuby + Windows
+h4. @Document#render@ no longer raises encoding errors on JRuby+Windows
 
-FIXME: Add a better description
+This was a bit of weird edge case with our use of @StringIO@ objects internally, and it is not reproducible on MRI, nor is it reproducible in JRuby on OS X or Linux. But if you happen to be using JRuby on Windows,
+you should be able to safely use @Document#render@ now!
 
-https://github.com/prawnpdf/prawn/pull/661
+("#661":https://github.com/prawnpdf/prawn/pull/661, Pierre Paridans)
 
 h4. Low-level features related to templates have been extracted
 
