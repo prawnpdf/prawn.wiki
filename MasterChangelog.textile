@@ -42,7 +42,7 @@ TODO: more detail needed.
 
 https://github.com/prawnpdf/ttfunk/pull/10
 
-h4. Internal gem extractions
+h4. Gem extractions
 
 "pdf-core":http://github.com/prawnpdf/pdf-core: This gem provides low level PDF functionality for Prawn, and is meant for working with the PDF format directly. If you only are concerned with generating PDF documentations, you don't need to know anything more about this gem. But those who are looking to do low-level PDF work may want to check it out.
 
