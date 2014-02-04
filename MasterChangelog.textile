@@ -38,9 +38,11 @@ _The following changes have been merged into master_
 
 h4. Upgraded to ttfunk 1.1.0, which provides Unicode astral plane support in TTF files.
 
-TODO: more detail needed.
+This upgrade allows for the use of fonts that provide glyphs for characters that have 
+codepoints larger than 16 bits. No special options are needed, these fonts should
+"just work" like any other TTF file.
 
-https://github.com/prawnpdf/ttfunk/pull/10
+("TTFunk #10":https://github.com/prawnpdf/ttfunk/pull/10, Robert Pelkey) 
 
 h4. Gem extractions
 
