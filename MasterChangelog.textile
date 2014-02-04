@@ -42,17 +42,11 @@ TODO: more detail needed.
 
 https://github.com/prawnpdf/ttfunk/pull/10
 
-h4. PDF::Core has been extracted into a gem
+h4. Internal gem extractions
 
-TODO: more detail needed.
+"pdf-core":http://github.com/prawnpdf/pdf-core: This gem provides low level PDF functionality for Prawn, and is meant for working with the PDF format directly. If you only are concerned with generating PDF documentations, you don't need to know anything more about this gem. But those who are looking to do low-level PDF work may want to check it out.
 
-https://github.com/prawnpdf/prawn/pull/613
-
-h4. Prawn::Templates have been extracted into a gem
-
-TODO: more detail here. Completely unsupported!
-
-https://github.com/prawnpdf/prawn-templates
+*prawn-templates*:http://github.com/prawnpdf/prawn-templates: This gem provides the template functionality that existed in earlier versions of Prawn. It is completely unsupported, and has only been extracted to make it easier for someone to pick up maintenance on it if they'd like. Use at your own risk, but get in touch if you want to work on maintaining it.
 
 ---
 
