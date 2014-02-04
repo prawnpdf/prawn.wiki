@@ -29,8 +29,7 @@ This fix should make it so that minor float rounding errors won't affect the com
 
 h4. Low-level features related to templates have been extracted
 
-After this change, the *lib/prawn/templates.rb* file is pretty much equivalent to what is in the **prawn-templates** gem that will need to be used for Prawn 0.15+. Keep in mind that this is still totally unsupported code, and that unless someone steps up to maintain it, you should not expect it to work
-reliably.
+After this change, the *lib/prawn/templates.rb* file is pretty much equivalent to what is in the **prawn-templates** gem that will need to be used for Prawn 0.15+. Keep in mind that this is still totally unsupported code, and that unless someone steps up to maintain it, you should not expect it to work reliably.
 
 ("#647":https://github.com/prawnpdf/prawn/pull/647, Gregory Brown)
 
