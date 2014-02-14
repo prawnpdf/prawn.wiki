@@ -9,3 +9,9 @@ If you are writing a Prawn application, it's recommended to stick to Stable APIs
 
 Using experimental APIs is encouraged for testers and folks working on projects they don't mind updating when new stuff breaks old code.
 
+
+
+| Module Name   | Stable Features | Experimental Features  | Extension Points |
+| ------------- |-----------------| ---------------------- | ---------------- |
+| BoundingBox   | YES             | NO                     | NO               |
+
