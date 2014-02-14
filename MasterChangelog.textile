@@ -6,9 +6,9 @@ Keep in mind that no decisions on these changes are final until we actually cut 
 
 h3. Scheduled for Prawn 0.15.0
 
-_This release is a stepping stone to next month's 1.0 release, and it involves more internal restructuring and policy updates than it does new fixes or features. However, there are a few minor fixes and improvements that shipped with this code, and we may do one or two more maintenance releases of 0.15.x before 1.0 ships in mid-March._ 
+This release is a stepping stone to next month's 1.0 release, and it involves more internal restructuring and policy updates than it does new fixes or features. However, there are a few minor fixes and improvements that shipped with this code, and we may do one or two more maintenance releases of 0.15.x before 1.0 ships in mid-March.
 
-_It should be safe to upgrade to 0.15 if you've been using 0.13 or 0.14. If you're still using 0.12 or earlier, you should either invest the time to upgrade those projects now, or treat them as legacy code indefinitely._
+It should be safe to upgrade to 0.15 if you've been using 0.13 or 0.14. If you're still using 0.12 or earlier, you should either invest the time to upgrade those projects now, or treat them as legacy code indefinitely. Extension authors are encouraged to try out 0.15, as it's going to be our last major release before 1.0, and is a good snapshot of where we currently are with things.
 
 h4. We've laid out a plan for post-1.0 API compatibility
 
