@@ -1,6 +1,6 @@
 Prawn consists of a mixture of stable, well-supported features and more experimental features that are likely to change over time. We are going to spend a good amount of effort throughout our 1.x release line stabilizing things, but this document should give you an idea of what to expect when upgrading Prawn to newer versions.
 
-In addition to the information on this page, you should check out [Prawn's API documentation](http://prawnpdf.org/api-docs/) for a feature-by-feature reference.
+In addition to the information on this page, you should check out [Prawn's API documentation](http://prawnpdf.org/api-docs/) for a feature-by-feature reference, and also look at the [Prawn manual](http://prawnpdf.org/manual.pdf) for usage instructions.
 
 #### Levels of backwards-compatibility support
 
