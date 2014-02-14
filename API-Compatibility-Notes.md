@@ -6,9 +6,9 @@ In addition to the information on this page, you should check out [Prawn's API d
 
 Prawn's version numbers consist of the usual version format, i.e. MAJOR.MINOR.TINY.
 
-* **Stable API** follows semantic versioning, and will only break compatibility when the MAJOR version changes.
-* **Extension API** can break compatibility on MINOR releases, but deprecation warnings will be displayed in an official stable release for at least 30 days before a change is made.
-* **Experimental API** can break compatibility on any MINOR release, without advanced notice.
+* **Stable API** features will only break compatibility when the MAJOR version changes.
+* **Extension API** features can break compatibility on MINOR releases, but deprecation warnings will be displayed in an official stable release for at least 30 days before a change is made.
+* **Experimental API** features can break compatibility on any MINOR release, without advanced notice.
 * **Prawn Internals** are subject to change at any time, even in TINY releases. Do not depend on them. Any features not included in our API documentation should be considered internals.
 
 #### Recommendations
