@@ -47,6 +47,6 @@ Using experimental APIs is encouraged for testers and folks working on projects 
 [Graphics]: http://prawnpdf.org/api-docs/Prawn/Graphics.html
 [Images::Image]: http://prawnpdf.org/api-docs/Prawn/Images/Image.html
 [Images::JPG]: http://prawnpdf.org/api-docs/Prawn/Images/JPG.html
-[Image::PNG]: http://prawnpdf.org/api-docs/Prawn/Images/PNG.html
+[Images::PNG]: http://prawnpdf.org/api-docs/Prawn/Images/PNG.html
 [ImageHandler]: http://prawnpdf.org/api-docs/Prawn/ImageHandler.html
 [Images]: http://prawnpdf.org/api-docs/Prawn/Images.html
