@@ -11,7 +11,10 @@ Using experimental APIs is encouraged for testers and folks working on projects 
 
 
 
-| Namespace     | Stable API | Experimental API  | Extension API |
-| ------------- |------------| ----------------- | ------------- |
-| BoundingBox   | YES        | -                 | YES           |
+| Namespace                | Stable API | Experimental API  | Extension API |
+| ------------------------ |------------| ----------------- | ------------- |
+| BoundingBox              | YES        | -                 | YES           |
+| Text::Formatted::Box     | -          | YES               | YES           |
+| Text::Box                | -          | YES               | -             |
+
 
