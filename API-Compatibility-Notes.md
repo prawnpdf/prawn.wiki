@@ -58,3 +58,4 @@ Using experimental APIs is encouraged for testers and folks working on projects 
 [Measurements]: http://prawnpdf.org/api-docs/Prawn/Measurements.html
 [::Numeric]: http://prawnpdf.org/api-docs/Numeric.html
 [Text::Formatted::Parser]: http://prawnpdf.org/api-docs/Prawn/Text/Formatted/Parser.html
+[Graphics::Patterns]: http://prawnpdf.org/api-docs/Prawn/Graphics/Patterns.html
