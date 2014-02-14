@@ -1,3 +1,5 @@
+Prawn consists of a mixture of stable, well-supported features and more experimental features that are likely to change over time. We are going to spend a good amount of effort throughout our 1.x release line stabilizing things, but this document should give you an idea of what to expect when upgrading Prawn to newer versions.
+
 #### Levels of backwards-compatibility support
 
 * **Stable API** follows semantic versioning, and will only change when the MAJOR version changes.
