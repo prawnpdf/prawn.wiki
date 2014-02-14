@@ -38,7 +38,7 @@ Hartwig Brandl continues on his quest to rid the world of bugs in our table cell
 
 ("#639":https://github.com/prawnpdf/prawn/pull/639, Hartwig Brandl)
 
-h4. Upgraded to ttfunk 1.1.0, which provides Unicode astral plane support in TTF files.
+h4. TTFunk has been upgraded to 1.1.0, which provides Unicode astral plane support in TTF files.
 
 This upgrade allows for the use of fonts that provide glyphs for characters that have codepoints larger than 16 bits. No special options are needed, these Astral-plane fonts should "just work" like any other TTF font.
 
