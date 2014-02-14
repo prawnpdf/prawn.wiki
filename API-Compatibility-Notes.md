@@ -21,6 +21,10 @@ Using experimental APIs is encouraged for testers and folks working on projects 
 | [Table::Cells]           | -          | YES               | -             |
 | [Graphics::Color]        | YES        | -                 | -             |
 | [Document::ColumnBox]    | -          | YES               | -             |
+| [Document]               | YES        | YES               | YES           |
+| [Font]                   | -          | YES               | -             |
+| [Text::Formatted]        | -          | YES               | -             |
+| [Graphics]               | YES        | -                 | -             |
 
 
 [BoundingBox]: http://prawnpdf.org/api-docs/Prawn/Document/BoundingBox.html
@@ -31,3 +35,6 @@ Using experimental APIs is encouraged for testers and folks working on projects 
 [Table::Cells]: http://prawnpdf.org/api-docs/Prawn/Table/Cells.html
 [Graphics::Color]: http://prawnpdf.org/api-docs/Prawn/Graphics/Color.html
 [Document::ColumnBox]: http://prawnpdf.org/api-docs/Prawn/Document/ColumnBox.html
+[Document]: http://prawnpdf.org/api-docs/Prawn/Document.html
+[Text:Formatted]: http://prawnpdf.org/api-docs/Prawn/Text/Formatted.html
+[Graphics]: http://prawnpdf.org/api-docs/Prawn/Graphics.html
