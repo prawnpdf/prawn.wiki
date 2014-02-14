@@ -76,3 +76,4 @@ Using experimental APIs is encouraged for testers and folks working on projects 
 [Table]: http://prawnpdf.org/api-docs/Prawn/Table.html
 [Text]: http://prawnpdf.org/api-docs/Prawn/Text.html
 [Graphics::Transformation]: http://prawnpdf.org/api-docs/Prawn/Graphics/Transformation.html
+[Graphics::Transparency]: http://prawnpdf.org/api-docs/Prawn/Graphics/Transparency.html
