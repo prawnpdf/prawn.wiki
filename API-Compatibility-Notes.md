@@ -36,6 +36,6 @@ Using experimental APIs is encouraged for testers and folks working on projects 
 [Graphics::Color]: http://prawnpdf.org/api-docs/Prawn/Graphics/Color.html
 [Document::ColumnBox]: http://prawnpdf.org/api-docs/Prawn/Document/ColumnBox.html
 [Document]: http://prawnpdf.org/api-docs/Prawn/Document.html
-[Text:Formatted]: http://prawnpdf.org/api-docs/Prawn/Text/Formatted.html
+[Text::Formatted]: http://prawnpdf.org/api-docs/Prawn/Text/Formatted.html
 [Font]: http://prawnpdf.org/api-docs/Prawn/Font.html
 [Graphics]: http://prawnpdf.org/api-docs/Prawn/Graphics.html
