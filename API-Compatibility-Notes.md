@@ -37,8 +37,10 @@ Using experimental APIs is encouraged for testers and folks working on projects 
 | [Graphics::Patterns]     | YES        | -                 | -                |
 | [::Prawn]                | -          | YES               | -                |
 | [Repeater]               | -          | -                 | YES              |
-| [Document::Security]     | -          | YES               | -                |
+| [Document::Security]     | -          | -                 | YES              |
 | [SoftMask]               | YES        | -                 | -                |
+| [Stamp]                  | YES        | -                 | -                |
+| [Table]                  | -          | -                 | YES              |
 
 
 [BoundingBox]: http://prawnpdf.org/api-docs/Prawn/Document/BoundingBox.html
@@ -67,3 +69,5 @@ Using experimental APIs is encouraged for testers and folks working on projects 
 [Repeater]: http://prawnpdf.org/api-docs/Prawn/Repeater.html
 [Document::Security]: http://prawnpdf.org/api-docs/Prawn/Document/Security.html
 [SoftMask]: http://prawnpdf.org/api-docs/Prawn/SoftMask.html
+[Stamp]: http://prawnpdf.org/api-docs/Prawn/Stamp.html
+[Table]: http://prawnpdf.org/api-docs/Prawn/Table.html
