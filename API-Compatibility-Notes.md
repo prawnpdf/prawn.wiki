@@ -33,6 +33,7 @@ Using experimental APIs is encouraged for testers and folks working on projects 
 | [Graphics::JoinStyle]    | YES        | -                 | -                |
 | [Measurements]           | YES        | -                 | -                |
 | [::Numeric]              | -          | -                 | YES              |
+[ [Text::Formatted::Parser | -          | YES               | -                |
 
 
 [BoundingBox]: http://prawnpdf.org/api-docs/Prawn/Document/BoundingBox.html
