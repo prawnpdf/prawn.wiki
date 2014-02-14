@@ -25,6 +25,7 @@ Using experimental APIs is encouraged for testers and folks working on projects 
 | [Font]                   | -          | YES               | -             |
 | [Text::Formatted]        | -          | YES               | -             |
 | [Graphics]               | YES        | -                 | -             |
+| [Images]                 | -          | -                 | YES           |
 
 
 [BoundingBox]: http://prawnpdf.org/api-docs/Prawn/Document/BoundingBox.html
