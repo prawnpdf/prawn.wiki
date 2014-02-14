@@ -30,7 +30,7 @@ Using experimental APIs is encouraged for testers and folks working on projects 
 | [Images::JPG]            | -          | YES               | -                |
 | [Images::PNG]            | -          | YES               | -                |
 | [ImageHandler]           | -          | YES               | -                |
-| [Graphics::JoinStyle     | YES        | -                 | -                |
+| [Graphics::JoinStyle]    | YES        | -                 | -                |
 
 
 [BoundingBox]: http://prawnpdf.org/api-docs/Prawn/Document/BoundingBox.html
