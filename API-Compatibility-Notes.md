@@ -14,7 +14,7 @@ Using experimental APIs is encouraged for testers and folks working on projects 
 | Namespace                | Stable API | Experimental API  | Extension API |
 | ------------------------ |------------| ----------------- | ------------- |
 | [BoundingBox]            |            | -                 | YES           |
-| Text::Formatted::Box     | -          | YES               | YES           |
+| [Text::Formatted::Box]   | -          | YES               | YES           |
 | Text::Box                | -          | YES               | -             |
 | Graphics::CapStyle       | YES        | -                 | -             |
 | Graphics::Dash           | YES        | -                 | -             |
@@ -23,4 +23,5 @@ Using experimental APIs is encouraged for testers and folks working on projects 
 | Document::ColumnBox      | -          | YES               | -             |
 
 
-[BoundingBox]: http://prawnpdf.org/api-docs/Prawn/Document/BoundingBox.html 
+[BoundingBox]: http://prawnpdf.org/api-docs/Prawn/Document/BoundingBox.html
+[Text::Formatted::Box]: http://prawnpdf.org/api-docs/Prawn/Text/Formatted/Box.html
