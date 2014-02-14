@@ -41,6 +41,8 @@ Using experimental APIs is encouraged for testers and folks working on projects 
 | [SoftMask]               | YES        | -                 | -                |
 | [Stamp]                  | YES        | -                 | -                |
 | [Table]                  | -          | -                 | YES              |
+| [Text]                   | YES        | -                 | -                |
+| [Graphics::Transformation | YES       | -                 | -                | 
 
 
 [BoundingBox]: http://prawnpdf.org/api-docs/Prawn/Document/BoundingBox.html
@@ -71,3 +73,5 @@ Using experimental APIs is encouraged for testers and folks working on projects 
 [SoftMask]: http://prawnpdf.org/api-docs/Prawn/SoftMask.html
 [Stamp]: http://prawnpdf.org/api-docs/Prawn/Stamp.html
 [Table]: http://prawnpdf.org/api-docs/Prawn/Table.html
+[Text]: http://prawnpdf.org/api-docs/Prawn/Text.html
+[Graphics::Transformation]: http://prawnpdf.org/api-docs/Prawn/Graphics/Transformation.html
