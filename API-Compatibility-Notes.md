@@ -8,3 +8,4 @@ If you are writing a Prawn extension, it's recommended to stick to the Stable + 
 If you are writing a Prawn application, it's recommended to stick to Stable APIs only if you do not want to actively read release notes and possibly change your code on each MINOR update.
 
 Using experimental APIs is encouraged for testers and folks working on projects they don't mind updating when new stuff breaks old code.
+
