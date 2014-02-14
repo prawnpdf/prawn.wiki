@@ -31,6 +31,7 @@ Using experimental APIs is encouraged for testers and folks working on projects 
 | [Images::PNG]            | -          | YES               | -                |
 | [ImageHandler]           | -          | YES               | -                |
 | [Graphics::JoinStyle]    | YES        | -                 | -                |
+| [Measurements]           | YES        | -                 | -                |
 
 
 [BoundingBox]: http://prawnpdf.org/api-docs/Prawn/Document/BoundingBox.html
@@ -51,3 +52,4 @@ Using experimental APIs is encouraged for testers and folks working on projects 
 [ImageHandler]: http://prawnpdf.org/api-docs/Prawn/ImageHandler.html
 [Images]: http://prawnpdf.org/api-docs/Prawn/Images.html
 [Graphics::JoinStyle]: http://prawnpdf.org/api-docs/Prawn/Graphics/JoinStyle.html
+[Measurements]: http://prawnpdf.org/api-docs/Prawn/Measurements.html
