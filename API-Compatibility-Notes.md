@@ -27,7 +27,6 @@ Using experimental APIs is encouraged for testers and folks working on projects 
 | [SoftMask]               | YES        | -                 | -                |
 | [Stamp]                  | YES        | -                 | -                |
 | [Text]                   | YES        | -                 | -                |
-| ........................ | -          | -                 | -                |
 | [BoundingBox]            |            | YES               | -                |
 | [Images::Image]          | -          | YES               | -                |
 | [Images::JPG]            | -          | YES               | -                |
@@ -36,15 +35,15 @@ Using experimental APIs is encouraged for testers and folks working on projects 
 | [::Prawn]                | -          | YES               | -                |
 | [Text::Formatted::Box]   | -          | YES               | YES              |
 | [Text::Formatted::Parser]| -          | YES               | -                |
-| [Repeater]               | -          | -                 | YES              |
-| [Document::Security]     | -          | -                 | YES              |
-| [Table]                  | -          | -                 | YES              |
-| [Text::Box]              | -          | -                 | YES              |
-| [Table::Cells]           | -          | -                 | YES              |
 | [Document::ColumnBox]    | -          | -                 | YES              |
+| [Document::Security]     | -          | -                 | YES              |
 | [Font]                   | -          | -                 | YES              |
-| [Text::Formatted]        | -          | -                 | YES              |
 | [::Numeric]              | -          | -                 | YES              |
+| [Repeater]               | -          | -                 | YES              |
+| [Table]                  | -          | -                 | YES              |
+| [Table::Cells]           | -          | -                 | YES              |
+| [Text::Box]              | -          | -                 | YES              |
+| [Text::Formatted]        | -          | -                 | YES              |
 
 [BoundingBox]: http://prawnpdf.org/api-docs/Prawn/Document/BoundingBox.html
 [Text::Formatted::Box]: http://prawnpdf.org/api-docs/Prawn/Text/Formatted/Box.html
