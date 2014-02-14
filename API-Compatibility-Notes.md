@@ -34,7 +34,9 @@ Using experimental APIs is encouraged for testers and folks working on projects 
 | [Measurements]           | YES        | -                 | -                |
 | [::Numeric]              | -          | -                 | YES              |
 | [Text::Formatted::Parser]| -          | YES               | -                |
-| [Graphics::Patterns]     | YES        | -                 | -                | 
+| [Graphics::Patterns]     | YES        | -                 | -                |
+[ [::Prawn]                | -          | YES               | -                |
+| [Repeater]               | -          | -                 | YES              |
 
 
 [BoundingBox]: http://prawnpdf.org/api-docs/Prawn/Document/BoundingBox.html
@@ -59,3 +61,5 @@ Using experimental APIs is encouraged for testers and folks working on projects 
 [::Numeric]: http://prawnpdf.org/api-docs/Numeric.html
 [Text::Formatted::Parser]: http://prawnpdf.org/api-docs/Prawn/Text/Formatted/Parser.html
 [Graphics::Patterns]: http://prawnpdf.org/api-docs/Prawn/Graphics/Patterns.html
+[::Prawn]: http://prawnpdf.org/api-docs/Prawn.html
+[Repeater]: http://prawnpdf.org/api-docs/Prawn/Repeater.html
