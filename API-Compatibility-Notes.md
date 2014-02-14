@@ -1,4 +1,4 @@
-## API Definitions
+## Levels of support
 
 * **Stable API** follows semantic versioning, and will only change when the MAJOR version changes.
 * **Extension API** can change on MINOR releases, but deprecation warnings will be displayed for at least 30 days in most cases before a change is made.
