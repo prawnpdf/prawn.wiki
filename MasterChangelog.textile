@@ -20,7 +20,7 @@ We now test against MRI 2.1.0 in CI and use it in development, but if you run in
 
 MRI Ruby 1.9.3 and 2.0.0, as well as JRuby 1.7 (1.7.9+) will continue to be supported as well.
 
-h4. We've extracted a couple gems
+h4. We've extracted a couple new gems
 
 "pdf-core":http://github.com/prawnpdf/pdf-core: This gem provides low level PDF functionality for Prawn, and is meant for working with the PDF format directly. If you only are concerned with generating PDF documentations, you don't need to know anything more about this gem. But those who are looking to do low-level PDF work may want to check it out.
 
