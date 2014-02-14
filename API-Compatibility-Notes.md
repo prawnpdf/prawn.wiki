@@ -16,5 +16,5 @@ Using experimental APIs is encouraged for testers and folks working on projects 
 | BoundingBox              | YES        | -                 | YES           |
 | Text::Formatted::Box     | -          | YES               | YES           |
 | Text::Box                | -          | YES               | -             |
-
+| Graphics::CapStyle       | YES        | -                 | -             |
 
