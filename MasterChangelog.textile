@@ -4,9 +4,9 @@ This page contains notes about features and fixes that will be shipped in future
 
 Keep in mind that no decisions on these changes are final until we actually cut a release, but do try out new features and fixes and tell us what you think about them!
 
-h3. Scheduled for Prawn 0.14.1
+h3. Scheduled for Prawn 0.15.0
 
-_The following changes have been merged into stable and master_
+_The following changes have been merged into master_
 
 h4. We now officially now support Ruby 2.1.0
 
@@ -25,16 +25,6 @@ h4. Table column width calculations now tolerate minor floating point rounding e
 Hartwig Brandl continues on his quest to rid the world of bugs in our table cell width calculations. This fix should make it so that minor float rounding errors won't affect the computed size of a cell significantly, and comes in handy when you have to convert other units to PDF points, (i.e. mm to pt):
 
 ("#639":https://github.com/prawnpdf/prawn/pull/639, Hartwig Brandl)
-
-h4. Low-level features related to templates have been extracted
-
-After this change, the *lib/prawn/templates.rb* file is pretty much equivalent to what is in the **prawn-templates** gem that will need to be used for Prawn 0.15+. Keep in mind that this is still totally unsupported code, and that unless someone steps up to maintain it, you should not expect it to work reliably.
-
-("#647":https://github.com/prawnpdf/prawn/pull/647, Gregory Brown)
-
-h3. Scheduled for Prawn 0.15.0
-
-_The following changes have been merged into master_
 
 h4. Upgraded to ttfunk 1.1.0, which provides Unicode astral plane support in TTF files.
 
