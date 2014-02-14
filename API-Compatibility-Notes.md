@@ -1,11 +1,11 @@
-## Levels of backwards-compatibility support
+### Levels of backwards-compatibility support
 
 * **Stable API** follows semantic versioning, and will only change when the MAJOR version changes.
 * **Extension API** can change on MINOR releases, but deprecation warnings will be displayed for at least 30 days in most cases before a change is made.
 * **Experimental API** can change on any MINOR release, without advanced notice.
 * **Prawn Internals** are subject to change at any time, even in TINY releases. Do not depend on them. Any features not included in our API documentation should be considered internals.
 
-## Recommendations
+### Recommendations
 
 If you are writing a Prawn extension, it's recommended to stick to the Stable + Extension APIs.
 
