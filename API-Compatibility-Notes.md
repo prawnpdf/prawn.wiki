@@ -42,7 +42,7 @@ Using experimental APIs is encouraged for testers and folks working on projects 
 | [Stamp]                  | YES        | -                 | -                |
 | [Table]                  | -          | -                 | YES              |
 | [Text]                   | YES        | -                 | -                |
-| [Graphics::Transformation | YES       | -                 | -                | 
+| [Graphics::Transformation] | YES       | -                 | -                | 
 
 
 [BoundingBox]: http://prawnpdf.org/api-docs/Prawn/Document/BoundingBox.html
