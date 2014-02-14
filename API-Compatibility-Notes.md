@@ -35,7 +35,7 @@ Using experimental APIs is encouraged for testers and folks working on projects 
 | [::Numeric]              | -          | -                 | YES              |
 | [Text::Formatted::Parser]| -          | YES               | -                |
 | [Graphics::Patterns]     | YES        | -                 | -                |
-[ [::Prawn]                | -          | YES               | -                |
+| [::Prawn]                | -          | YES               | -                |
 | [Repeater]               | -          | -                 | YES              |
 
 
