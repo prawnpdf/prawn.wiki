@@ -11,7 +11,7 @@ Using experimental APIs is encouraged for testers and folks working on projects 
 
 
 
-| Module Name   | Stable Features | Experimental Features  | Extension Points |
-| ------------- |-----------------| ---------------------- | ---------------- |
-| BoundingBox   | YES             | NO                     | NO               |
+| Module Name   | Stable API | Experimental API  | Extension API |
+| ------------- |------------| ----------------- | ------------- |
+| BoundingBox   | YES        | NO                | NO            |
 
