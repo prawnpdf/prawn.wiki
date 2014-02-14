@@ -8,6 +8,12 @@ h3. Scheduled for Prawn 0.15.0
 
 _The following changes have been merged into master_
 
+h4. We've laid out a plan for post-1.0 API compatibility
+
+Every documented public-facing feature in Prawn has been assigned a level of API compatibility support. Stable API features will not break backwards-compatibility throughout the 1.x release, extension API features will only be updated after some period of deprecation warnings, and experimental API features are free to change on minor releases without warning.
+
+For a lot more details, and a compatibility matrix broken out by namespace, see our [[API Compatibility Notes]]
+
 h4. We now officially now support Ruby 2.1.0
 
 We now test against MRI 2.1.0 in CI and use it in development, but if you run into any problems please let us know. 
