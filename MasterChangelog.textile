@@ -26,7 +26,7 @@ MRI Ruby 1.9.3 and 2.0.0, as well as JRuby 1.7 (1.7.9+) will continue to be supp
 
 h4. We've extracted a couple new gems
 
-"pdf-core":http://github.com/prawnpdf/pdf-core: This gem provides low level PDF functionality for Prawn, and is meant for working with the PDF format directly. If you only are concerned with generating PDF documentations, you don't need to know anything more about this gem. But those who are looking to do low-level PDF work may want to check it out.
+"pdf-core":http://github.com/prawnpdf/pdf-core: This gem provides low level PDF functionality for Prawn, and is meant for working with the PDF format directly. If you only are concerned with generating PDF documents, you don't need to know anything more about this gem. But those who are looking to do low-level PDF work may want to check it out.
 
 "prawn-templates":http://github.com/prawnpdf/prawn-templates: This gem provides the template functionality that existed in earlier versions of Prawn. It is completely unsupported, and has only been extracted to make it easier for someone to pick up maintenance on it if they'd like. Use at your own risk, but get in touch if you want to work on maintaining it.
 
