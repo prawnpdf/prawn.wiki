@@ -10,7 +10,7 @@ _The following changes have been merged into master_
 
 h4. We've laid out a plan for post-1.0 API compatibility
 
-Every user-facing feature in Prawn has been assigned a level of API compatibility support. Stable API features will not break backwards-compatibility throughout the 1.x release, extension API features will only be updated after some period of deprecation warnings, and experimental API features are free to change on minor releases without warning.
+Every user-facing feature in Prawn has now been assigned a level of API compatibility support. Stable API features will not break backwards-compatibility throughout the 1.x release, extension API features will only be updated after some period of deprecation warnings, and experimental API features are free to change on minor releases without warning.
 
 For a lot more details, and a compatibility matrix broken out by namespace, see our [[API Compatibility Notes]]. Links are included to the API documentation for every namespace.
 
