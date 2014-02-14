@@ -13,38 +13,38 @@ Using experimental APIs is encouraged for testers and folks working on projects 
 
 | Namespace                | Stable API | Extension API     | Experimental API |
 | ------------------------ |------------| ----------------- | ---------------- |
-| [BoundingBox]            |            | YES               | -                |
-| [Text::Formatted::Box]   | -          | YES               | YES              |
-| [Text::Box]              | -          | -                 | YES              |
-| [Graphics::CapStyle]     | YES        | -                 | -                |
-| [Graphics::Dash]         | YES        | -                 | -                |
-| [Table::Cells]           | -          | -                 | YES              |
-| [Graphics::Color]        | YES        | -                 | -                |
-| [Document::ColumnBox]    | -          | -                 | YES              |
 | [Document]               | YES        | YES               | YES              |
-| [Font]                   | -          | -                 | YES              |
-| [Text::Formatted]        | -          | -                 | YES              |
 | [Graphics]               | YES        | -                 | -                |
+| [Graphics::CapStyle]     | YES        | -                 | -                |
+| [Graphics::Color]        | YES        | -                 | -                |
+| [Graphics::Dash]         | YES        | -                 | -                |
+| [Graphics::JoinStyle]    | YES        | -                 | -                |
+| [Graphics::Patterns]     | YES        | -                 | -                |
+| [Graphics::Transformation] | YES      | -                 | -                | 
+| [Graphics::Transparency] | YES        | -                 | -                |
 | [Images]                 | YES        | -                 | -                |
+| [Measurements]           | YES        | -                 | -                |
+| [SoftMask]               | YES        | -                 | -                |
+| [Stamp]                  | YES        | -                 | -                |
+| [Text]                   | YES        | -                 | -                |
+| ........................ | -          | -                 | -                |
+| [BoundingBox]            |            | YES               | -                |
 | [Images::Image]          | -          | YES               | -                |
 | [Images::JPG]            | -          | YES               | -                |
 | [Images::PNG]            | -          | YES               | -                |
 | [ImageHandler]           | -          | YES               | -                |
-| [Graphics::JoinStyle]    | YES        | -                 | -                |
-| [Measurements]           | YES        | -                 | -                |
-| [::Numeric]              | -          | -                 | YES              |
-| [Text::Formatted::Parser]| -          | YES               | -                |
-| [Graphics::Patterns]     | YES        | -                 | -                |
 | [::Prawn]                | -          | YES               | -                |
+| [Text::Formatted::Box]   | -          | YES               | YES              |
+| [Text::Formatted::Parser]| -          | YES               | -                |
 | [Repeater]               | -          | -                 | YES              |
 | [Document::Security]     | -          | -                 | YES              |
-| [SoftMask]               | YES        | -                 | -                |
-| [Stamp]                  | YES        | -                 | -                |
 | [Table]                  | -          | -                 | YES              |
-| [Text]                   | YES        | -                 | -                |
-| [Graphics::Transformation] | YES      | -                 | -                | 
-| [Graphics::Transparency] | YES        | -                 | -                |
-
+| [Text::Box]              | -          | -                 | YES              |
+| [Table::Cells]           | -          | -                 | YES              |
+| [Document::ColumnBox]    | -          | -                 | YES              |
+| [Font]                   | -          | -                 | YES              |
+| [Text::Formatted]        | -          | -                 | YES              |
+| [::Numeric]              | -          | -                 | YES              |
 
 [BoundingBox]: http://prawnpdf.org/api-docs/Prawn/Document/BoundingBox.html
 [Text::Formatted::Box]: http://prawnpdf.org/api-docs/Prawn/Text/Formatted/Box.html
