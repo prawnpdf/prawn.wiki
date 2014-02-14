@@ -11,21 +11,26 @@ Using experimental APIs is encouraged for testers and folks working on projects 
 
 
 
-| Namespace                | Stable API | Experimental API  | Extension API |
-| ------------------------ |------------| ----------------- | ------------- |
-| [BoundingBox]            |            | -                 | YES           |
-| [Text::Formatted::Box]   | -          | YES               | YES           |
-| [Text::Box]              | -          | YES               | -             |
-| [Graphics::CapStyle]     | YES        | -                 | -             |
-| [Graphics::Dash]         | YES        | -                 | -             |
-| [Table::Cells]           | -          | YES               | -             |
-| [Graphics::Color]        | YES        | -                 | -             |
-| [Document::ColumnBox]    | -          | YES               | -             |
-| [Document]               | YES        | YES               | YES           |
-| [Font]                   | -          | YES               | -             |
-| [Text::Formatted]        | -          | YES               | -             |
-| [Graphics]               | YES        | -                 | -             |
-| [Images]                 | -          | -                 | YES           |
+| Namespace                | Stable API | Extension API     | Experimental API |
+| ------------------------ |------------| ----------------- | ---------------- |
+| [BoundingBox]            |            | YES               | -                |
+| [Text::Formatted::Box]   | -          | YES               | YES              |
+| [Text::Box]              | -          | -                 | YES              |
+| [Graphics::CapStyle]     | YES        | -                 | -                |
+| [Graphics::Dash]         | YES        | -                 | -                |
+| [Table::Cells]           | -          | -                 | YES              |
+| [Graphics::Color]        | YES        | -                 | -                |
+| [Document::ColumnBox]    | -          | -                 | YES              |
+| [Document]               | YES        | YES               | YES              |
+| [Font]                   | -          | -                 | YES              |
+| [Text::Formatted]        | -          | -                 | YES              |
+| [Graphics]               | YES        | -                 | -                |
+| [Images]                 | YES        | -                 | -                |
+| [Images::Image]          | -          | YES               | -                |
+| [Images::JPG]            | -          | YES               | -                |
+| [Images::PNG]            | -          | YES               | -                |
+| [ImageHandler]           | -          | YES               | -                |
+| [
 
 
 [BoundingBox]: http://prawnpdf.org/api-docs/Prawn/Document/BoundingBox.html
@@ -40,3 +45,8 @@ Using experimental APIs is encouraged for testers and folks working on projects 
 [Text::Formatted]: http://prawnpdf.org/api-docs/Prawn/Text/Formatted.html
 [Font]: http://prawnpdf.org/api-docs/Prawn/Font.html
 [Graphics]: http://prawnpdf.org/api-docs/Prawn/Graphics.html
+[Images::Image]: http://prawnpdf.org/api-docs/Prawn/Images/Image.html
+[Images::JPG]: http://prawnpdf.org/api-docs/Prawn/Images/JPG.html
+[Image::PNG]: http://prawnpdf.org/api-docs/Prawn/Images/PNG.html
+[ImageHandler]: http://prawnpdf.org/api-docs/Prawn/ImageHandler.html
+[Images]: http://prawnpdf.org/api-docs/Prawn/Images.html
