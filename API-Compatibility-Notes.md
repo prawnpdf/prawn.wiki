@@ -9,7 +9,8 @@ If you are writing a Prawn application, it's recommended to stick to Stable APIs
 
 Using experimental APIs is encouraged for testers and folks working on projects they don't mind updating when new stuff breaks old code.
 
-
+Below is a list of all namespaces with public functionality in Prawn, based on the level of APIs 
+they support:
 
 | Namespace                | Stable API | Extension API     | Experimental API |
 | ------------------------ |------------| ----------------- | ---------------- |
