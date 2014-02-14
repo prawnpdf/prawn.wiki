@@ -6,6 +6,8 @@ Keep in mind that no decisions on these changes are final until we actually cut 
 
 h3. Scheduled for Prawn 0.15.0
 
+*This release is more-or-less a stepping stone to next month's 1.0 release, and it involves more internal restructuring and policy updates than it does new fixes or features. However, there are a few minor fixes and improvements that shipped with this code, and we may do one or two more maintenance releases of 0.15.x before 1.0 ships in mid-March*.
+
 h4. We've laid out a plan for post-1.0 API compatibility
 
 Every user-facing feature in Prawn has now been assigned a level of API compatibility support. Stable API features will not break backwards-compatibility throughout the 1.x release, extension API features will only be updated after some period of deprecation warnings, and experimental API features are free to change on minor releases without warning.
