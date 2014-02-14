@@ -13,7 +13,7 @@ Using experimental APIs is encouraged for testers and folks working on projects 
 
 | Namespace                | Stable API | Experimental API  | Extension API |
 | ------------------------ |------------| ----------------- | ------------- |
-| BoundingBox              | YES        | -                 | YES           |
+| BoundingBox              | [YES](http://prawnpdf.org/api-docs/Prawn/Document/BoundingBox.html)        | -                 | YES           |
 | Text::Formatted::Box     | -          | YES               | YES           |
 | Text::Box                | -          | YES               | -             |
 | Graphics::CapStyle       | YES        | -                 | -             |
