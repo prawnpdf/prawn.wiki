@@ -14,7 +14,7 @@ Every documented public-facing feature in Prawn has been assigned a level of API
 
 For a lot more details, and a compatibility matrix broken out by namespace, see our [[API Compatibility Notes]]. Links are included to the API documentation for every namespace.
 
-We will do our best to not break backwards compatibility between this release and 1.0 for anything marked stable. If you'd like to know why a certain feature is marked experimental rather than stable, please discuss it with us on our [mailing list](https://groups.google.com/forum/#!forum/prawn-ruby).
+We will do our best to not break backwards compatibility between this release and 1.0 for anything marked stable. If you'd like to know why a certain feature is marked experimental rather than stable, please discuss it with us on our "mailing list":https://groups.google.com/forum/#!forum/prawn-ruby.
 
 h4. We now officially now support Ruby 2.1.0
 
