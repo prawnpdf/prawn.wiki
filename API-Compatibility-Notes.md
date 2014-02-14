@@ -17,4 +17,7 @@ Using experimental APIs is encouraged for testers and folks working on projects 
 | Text::Formatted::Box     | -          | YES               | YES           |
 | Text::Box                | -          | YES               | -             |
 | Graphics::CapStyle       | YES        | -                 | -             |
+| Table::Cells             | -          | YES               | -             |
+| Graphics::Color          | YES        | -                 | -             |
+| Document::ColumnBox      | -          | YES               | -             |
 
