@@ -15,13 +15,19 @@ Using experimental APIs is encouraged for testers and folks working on projects 
 | ------------------------ |------------| ----------------- | ------------- |
 | [BoundingBox]            |            | -                 | YES           |
 | [Text::Formatted::Box]   | -          | YES               | YES           |
-| Text::Box                | -          | YES               | -             |
-| Graphics::CapStyle       | YES        | -                 | -             |
-| Graphics::Dash           | YES        | -                 | -             |
-| Table::Cells             | -          | YES               | -             |
-| Graphics::Color          | YES        | -                 | -             |
-| Document::ColumnBox      | -          | YES               | -             |
+| [Text::Box]              | -          | YES               | -             |
+| [Graphics::CapStyle]     | YES        | -                 | -             |
+| [Graphics::Dash]         | YES        | -                 | -             |
+| [Table::Cells]           | -          | YES               | -             |
+| [Graphics::Color]        | YES        | -                 | -             |
+| [Document::ColumnBox]    | -          | YES               | -             |
 
 
 [BoundingBox]: http://prawnpdf.org/api-docs/Prawn/Document/BoundingBox.html
 [Text::Formatted::Box]: http://prawnpdf.org/api-docs/Prawn/Text/Formatted/Box.html
+[Text::Box]: http://prawnpdf.org/api-docs/Prawn/Text/Box.html
+[Graphics::CapStyle]: http://prawnpdf.org/api-docs/Prawn/Graphics/CapStyle.html
+[Graphics::Dash]:  http://prawnpdf.org/api-docs/Prawn/Graphics/Dash.html
+[Table::Cells]: http://prawnpdf.org/api-docs/Prawn/Table/Cells.html
+[Graphics::Color]: http://prawnpdf.org/api-docs/Prawn/Graphics/Color.html
+[Document::ColumnBox]: http://prawnpdf.org/api-docs/Prawn/Document/ColumnBox.html
