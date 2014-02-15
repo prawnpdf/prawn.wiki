@@ -2,7 +2,7 @@ Please be sure to read through these changes carefully when migrating between ve
 
 For unreleased changes that will be included in future versions of Prawn, see [[MasterCHANGELOG]].
 
-h3. Prawn 0.14.0 -- 2014.01.15
+h2. Prawn 0.14.0 -- 2014.01.15
 
 _This release includes minor improvements, bugfixes, and cleanup. It is generally safe to upgrade to if you've been running 0.13.x, but if you are coming from 0.12.0 or one of the now obsolete 1.0 release candidates, keep in mind a lot has changed since then!_
 
