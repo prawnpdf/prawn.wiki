@@ -23,7 +23,7 @@ Prawn since August 2011. Work done in the now-defunct 1.0.0.rc1 and 1.0.0.rc2 ve
 
 This release will stabilize and clearly define our public API. The focus will be on improving the documentation and manual, deciding what features will be officially supported in 1.0, and making any final tweaks to external features.
 
-After this release, incompatibilities may only be introduced in Prawn's internals. Improvements may still be added, but existing public features will not be changed unless there is a very strong reason (#) to do so. In other words, everything documented in Prawn's manual for 0.15.0 should still work the same way on 1.0.0!
+After this release, incompatibilities may only be introduced in Prawn's non-stable APIs and internals. Improvements may still be added, but existing stable features will not be changed unless there is a very strong reason (#) to do so. In other words, everything documented as stable for 0.15.0 should still work the same way on 1.0.0!
 
 *(#): For example, a feature with a bad bug in it may be cut or simplified to improve overall stability, but we won't just change a method signature for aesthetic reasons.*
 
