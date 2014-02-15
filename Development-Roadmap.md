@@ -37,4 +37,4 @@ For Prawn's users, this release will guarantee a stable API that will continue t
 
 The first of hopefully many post-1.0 incremental improvement releases. Newly introduced features will probably be considered "experimental" until we label them otherwise, but we will do our best to keep backwards compatibility whenever it is practical to do so.
 
-For this and all future 1.x releases, you can assume that if your code runs on Prawn 1.0, it will work on any 1.x release.
+For this and all future 1.x releases, you can assume that if your code runs on Prawn 1.0's stable API, it will work on any 1.x release.
