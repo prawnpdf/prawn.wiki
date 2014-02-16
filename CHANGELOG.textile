@@ -2,6 +2,81 @@ Please be sure to read through these changes carefully when migrating between ve
 
 For unreleased changes that will be included in future versions of Prawn, see [[MasterCHANGELOG]].
 
+h3. Prawn 0.15.0 -- February 16, 2014
+
+_This release is a stepping stone to next month's 1.0 release, and it involves more internal restructuring and policy updates than it does new fixes or features. However, there are a few minor fixes and improvements that shipped with this code, and we may do one or two more maintenance releases of 0.15.x before 1.0 ships in mid-March._
+
+_It should be safe to upgrade to 0.15 if you've been using 0.13 or 0.14. If you're still using 0.12 or earlier, you should either invest the time to upgrade those projects now, or treat them as legacy code indefinitely. Extension authors are encouraged to try out 0.15, because it is our last major release before 1.0, and is a good snapshot of where we currently are with things._
+
+h4. We've laid out a plan for post-1.0 API compatibility
+
+Every user-facing feature in Prawn has now been assigned a level of API compatibility support. Stable API features will not break backwards-compatibility throughout the 1.x release, extension API features will only be updated after some period of deprecation warnings, and experimental API features are free to change on minor releases without warning.
+
+For a lot more details, and a compatibility matrix broken out by namespace, see our [[API Compatibility Notes]]. Links are included to the API documentation for every namespace.
+
+We will do our best to not break backwards compatibility between this release and 1.0 for anything marked stable. If you'd like to know why a certain feature is marked experimental rather than stable, please discuss it with us on our "mailing list":https://groups.google.com/forum/#!forum/prawn-ruby.
+
+h4. We now officially now support Ruby 2.1.0
+
+We now test against MRI 2.1.0 in CI and use it in development, but if you run into any problems please let us know. 
+
+MRI Ruby 1.9.3 and 2.0.0, as well as JRuby 1.7 (1.7.9+) will continue to be supported as well.
+
+h4. We've extracted a couple new gems
+
+"pdf-core":http://github.com/prawnpdf/pdf-core: This gem provides low level PDF functionality for Prawn, and is meant for working with the PDF format directly. If you only are concerned with generating PDF documents, you don't need to know anything more about this gem. But those who are looking to do low-level PDF work may want to check it out.
+
+"prawn-templates":http://github.com/prawnpdf/prawn-templates: This gem provides the template functionality that existed in earlier versions of Prawn. It is completely unsupported, and has only been extracted to make it easier for someone to pick up maintenance on it if they'd like. Use at your own risk, but get in touch if you want to work on maintaining it.
+
+h4. Grids can now be safely redefined
+
+In earlier versions of Prawn, it was not safe to call @define_grid@ multiple times, because we never invalidated the box dimensions cache.
+
+Now it is possible to redefine grids at any point in the document, as in the example below:
+
+```ruby
+Prawn::Document.generate("x.pdf") do
+  define_grid(:columns => 5, :rows => 8, :gutter => 10)
+
+  grid(4,0).show
+
+  start_new_page
+
+  define_grid(:columns => 3, :rows => 5, :gutter => 10)
+
+  # this box will be a different size than the first one!
+  grid(4,0).show
+end
+```
+
+Note that each call to @define_grid@ completely replaces the underlying @Grid@ object, and grids cannot be nested like bounding boxes. Still, this change should make the feature much more useful as it gets rid of an awkward undefined behavior.
+
+("#663":https://github.com/prawnpdf/prawn/pull/663, Simon Traels Ravn)
+
+h4. Document#render no longer raises encoding errors on JRuby+Windows
+
+This was a bit of weird edge case with our use of @StringIO@ objects internally, and it is not reproducible on MRI, nor is it reproducible in JRuby on OS X or Linux. But if you happen to be using JRuby on Windows, you should be able to safely use @Document#render@ now.
+
+("#661":https://github.com/prawnpdf/prawn/pull/661, Pierre Paridans)
+
+h4. Table column width calculations now tolerate minor floating point rounding errors
+
+Hartwig Brandl continues on his quest to rid the world of bugs in our table cell width calculations. This fix should make it so that minor float rounding errors won't affect the computed size of a cell significantly, and comes in handy when you have to convert other units to PDF points, (i.e. mm to pt):
+
+("#639":https://github.com/prawnpdf/prawn/pull/639, Hartwig Brandl)
+
+h4. TTFunk has been upgraded to 1.1.0, which provides Unicode astral plane support in TTF files.
+
+This upgrade allows for the use of fonts that provide glyphs for characters that have codepoints larger than 16 bits. No special options are needed, these Astral-plane fonts should "just work" like any other TTF font.
+
+("TTFunk #10":https://github.com/prawnpdf/ttfunk/pull/10, Robert Pelkey)
+
+h4. Prawn once again has no third-party runtime dependencies!
+
+The removal of the templates feature allows us to use PDF::Reader during development and testing only. We also went back to using our own implementation of the RC4 algorithm just for the sake of completeness.
+
+This probably does not matter to anyone at all, but it guarantees (for better or worse) that if you find a bug in Prawn, it's something in one of our own gems or in your Ruby interpreter!
+
 h2. Prawn 0.14.0 -- 2014.01.15
 
 _This release includes minor improvements, bugfixes, and cleanup. It is generally safe to upgrade to if you've been running 0.13.x, but if you are coming from 0.12.0 or one of the now obsolete 1.0 release candidates, keep in mind a lot has changed since then!_
