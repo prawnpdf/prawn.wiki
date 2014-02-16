@@ -71,4 +71,10 @@ h4. TTFunk has been upgraded to 1.1.0, which provides Unicode astral plane suppo
 
 This upgrade allows for the use of fonts that provide glyphs for characters that have codepoints larger than 16 bits. No special options are needed, these Astral-plane fonts should "just work" like any other TTF font.
 
-("TTFunk #10":https://github.com/prawnpdf/ttfunk/pull/10, Robert Pelkey) 
+("TTFunk #10":https://github.com/prawnpdf/ttfunk/pull/10, Robert Pelkey)
+
+h4. Prawn once again has no third-party runtime dependencies!
+
+The removal of the templates feature allows us to use PDF::Reader during development and testing only. We also went back to using our own implementation of the RC4 algorithm just for the sake of completeness.
+
+This probably does not matter to anyone at all, but it guarantees (for better or worse) that if you find a bug in Prawn, it's something in one of our own gems or in your Ruby interpreter!
