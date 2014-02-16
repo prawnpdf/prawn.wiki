@@ -17,6 +17,8 @@ Prawn since August 2011. Work done in the now-defunct 1.0.0.rc1 and 1.0.0.rc2 ve
 
 * 2014-01-15: [Prawn 0.14.0 was released](https://github.com/prawnpdf/prawn/wiki/CHANGELOG#prawn-0140--20140115).
 
+* 2014-02-16: [Prawn 0.15.0 was released](https://github.com/prawnpdf/prawn/wiki/CHANGELOG#prawn-0150--20140216)
+
 ### Upcoming releases
 
 **0.15.0 (February 16, 2014)**
