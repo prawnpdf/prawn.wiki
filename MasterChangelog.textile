@@ -53,7 +53,7 @@ end
 
 Note that each call to @define_grid@ completely replaces the underlying @Grid@ object, and grids cannot be nested like bounding boxes. Still, this change should make the feature much more useful as it gets rid of an awkward undefined behavior.
 
-("#663":https://github.com/prawnpdf/prawn/pull/661, Simon Traels Ravn)
+("#663":https://github.com/prawnpdf/prawn/pull/663, Simon Traels Ravn)
 
 h4. Document#render no longer raises encoding errors on JRuby+Windows
 
