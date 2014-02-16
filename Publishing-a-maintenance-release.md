@@ -12,3 +12,4 @@
 * Prepare a blog post for elmcitycraftworks.org (we'll later move these announcements to prawnpdf.org)
 * Announce on prawn-ruby mailing list and on Twitter. See previous announcements for examples.
 * Update [[development roadmap]] with a note about the release.
+* If you have the time to do it, now would be a good time to delete any branches that have either been merged or rejected.
