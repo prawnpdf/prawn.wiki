@@ -32,8 +32,7 @@ h4. We've extracted a couple new gems
 
 h4. Grids can now be redefined
 
-In earlier versions of Prawn, it was not safe to call @define_grid@ multiple times, due to faulty 
-caching of box dimensions that never got invalidated.
+In earlier versions of Prawn, it was not safe to call @define_grid@ multiple times, due to faulty caching of box dimensions that never got invalidated.
 
 Now it is possible to redefine grids at any point in the document, as in the example below:
 
@@ -52,6 +51,8 @@ end
 ```
 
 Note that each call to @define_grid@ completely replaces the underlying @Grid@ object, and grids cannot be nested like bounding boxes. Still, this change should make the feature much more useful as it gets rid of an awkward undefined behavior.
+
+("#663":https://github.com/prawnpdf/prawn/pull/661, Simon Traels Ravn)
 
 h4. Document#render no longer raises encoding errors on JRuby+Windows
 
