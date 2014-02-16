@@ -21,14 +21,6 @@ Prawn since August 2011. Work done in the now-defunct 1.0.0.rc1 and 1.0.0.rc2 ve
 
 ### Upcoming releases
 
-**0.15.0 (February 16, 2014)**
-
-This release will stabilize and clearly define our public API. The focus will be on improving the documentation and manual, deciding what features will be officially supported in 1.0, and making any final tweaks to external features.
-
-After this release, incompatibilities may only be introduced in Prawn's non-stable APIs and internals. Improvements may still be added, but existing stable features will not be changed unless there is a very strong reason (#) to do so. In other words, everything documented as stable for 0.15.0 should still work the same way on 1.0.0!
-
-*(#): For example, a feature with a bad bug in it may be cut or simplified to improve overall stability, but we won't just change a method signature for aesthetic reasons.*
-
 **1.0.0  (March 16, 2014)**
 
 At this point, we should have very clear documentation that defines the dividing lines between our "official" public API, our experimental features, and our internals. We will begin using semantic versioning for our public API, or something very close to it.
