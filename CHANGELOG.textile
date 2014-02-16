@@ -4,6 +4,8 @@ For unreleased changes that will be included in future versions of Prawn, see [[
 
 h2. Prawn 0.15.0 -- 2014.02.16
 
+[Complete diff from 0.14.0 to 0.15.0](https://github.com/prawnpdf/prawn/compare/0.14.0...0.15.0)
+
 _This release is a stepping stone to next month's 1.0 release, and it involves more internal restructuring and policy updates than it does new fixes or features. However, there are a few minor fixes and improvements that shipped with this code, and we may do one or two more maintenance releases of 0.15.x before 1.0 ships in mid-March._
 
 _It should be safe to upgrade to 0.15 if you've been using 0.13 or 0.14. If you're still using 0.12 or earlier, you should either invest the time to upgrade those projects now, or treat them as legacy code indefinitely. Extension authors are encouraged to try out 0.15, because it is our last major release before 1.0, and is a good snapshot of where we currently are with things._
