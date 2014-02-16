@@ -46,6 +46,7 @@ Prawn::Document.generate("x.pdf") do
 
   define_grid(:columns => 3, :rows => 5, :gutter => 10)
 
+  # this box will be a different size than the first one!
   grid(4,0).show
 end
 ```
