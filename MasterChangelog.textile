@@ -32,7 +32,7 @@ h4. We've extracted a couple new gems
 
 h4. Grids can now be redefined
 
-In earlier versions of Prawn, it was not safe to call @define_grid@ multiple times, because we never properly invalidated our caching of box dimensions.
+In earlier versions of Prawn, it was not safe to call @define_grid@ multiple times, because we never invalidated the box dimensions cache.
 
 Now it is possible to redefine grids at any point in the document, as in the example below:
 
