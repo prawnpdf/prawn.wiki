@@ -4,7 +4,7 @@ For unreleased changes that will be included in future versions of Prawn, see [[
 
 h2. Prawn 0.15.0 -- 2014.02.16
 
-> "Complete diff from 0.14.0 to 0.15.0"(https://github.com/prawnpdf/prawn/compare/0.14.0...0.15.0)
+> "Complete diff from 0.14.0 to 0.15.0":https://github.com/prawnpdf/prawn/compare/0.14.0...0.15.0
 
 _This release is a stepping stone to next month's 1.0 release, and it involves more internal restructuring and policy updates than it does new fixes or features. However, there are a few minor fixes and improvements that shipped with this code, and we may do one or two more maintenance releases of 0.15.x before 1.0 ships in mid-March._
 
