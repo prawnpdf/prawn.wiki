@@ -30,6 +30,29 @@ h4. We've extracted a couple new gems
 
 "prawn-templates":http://github.com/prawnpdf/prawn-templates: This gem provides the template functionality that existed in earlier versions of Prawn. It is completely unsupported, and has only been extracted to make it easier for someone to pick up maintenance on it if they'd like. Use at your own risk, but get in touch if you want to work on maintaining it.
 
+h4. Grids can now be redefined
+
+In earlier versions of Prawn, it was not safe to call @define_grid@ multiple times, due to faulty 
+caching of box dimensions that never got invalidated.
+
+Now it is possible to redefine grids at any point in the document, as in the example below:
+
+```ruby
+Prawn::Document.generate("x.pdf") do
+  define_grid(:columns => 5, :rows => 8, :gutter => 10)
+
+  grid(4,0).show
+
+  start_new_page
+
+  define_grid(:columns => 3, :rows => 5, :gutter => 10)
+
+  grid(4,0).show
+end
+```
+
+Note that each call to @define_grid@ completely replaces the underlying @Grid@ object, and grids cannot be nested like bounding boxes. Still, this change should make the feature much more useful as it gets rid of an awkward undefined behavior.
+
 h4. Document#render no longer raises encoding errors on JRuby+Windows
 
 This was a bit of weird edge case with our use of @StringIO@ objects internally, and it is not reproducible on MRI, nor is it reproducible in JRuby on OS X or Linux. But if you happen to be using JRuby on Windows, you should be able to safely use @Document#render@ now.
