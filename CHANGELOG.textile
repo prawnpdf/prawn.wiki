@@ -16,13 +16,13 @@ For a lot more details, and a compatibility matrix broken out by namespace, see 
 
 We will do our best to not break backwards compatibility between this release and 1.0 for anything marked stable. If you'd like to know why a certain feature is marked experimental rather than stable, please discuss it with us on our "mailing list":https://groups.google.com/forum/#!forum/prawn-ruby.
 
-h4. We now officially now support Ruby 2.1.0
+h4. Prawn now officially now support Ruby 2.1.0
 
 We now test against MRI 2.1.0 in CI and use it in development, but if you run into any problems please let us know. 
 
 MRI Ruby 1.9.3 and 2.0.0, as well as JRuby 1.7 (1.7.9+) will continue to be supported as well.
 
-h4. We've extracted a couple new gems
+h4. A couple new gems have been extracted
 
 "pdf-core":http://github.com/prawnpdf/pdf-core: This gem provides low level PDF functionality for Prawn, and is meant for working with the PDF format directly. If you only are concerned with generating PDF documents, you don't need to know anything more about this gem. But those who are looking to do low-level PDF work may want to check it out.
 
