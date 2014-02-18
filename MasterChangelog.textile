@@ -6,8 +6,12 @@ Keep in mind that no decisions on these changes are final until we actually cut 
 
 h3. Scheduled for Prawn 0.15.1
 
+*The following changes have been merged into the stable branch*
+
 (TBD)
 
 h3. Scheduled for Prawn 1.0.0
 
-* Deprecated method signatures @fill_gradient(point, width, height,...)@ and @fill_gradient(point, width, height,...)@ have been removed. Use @fill_gradient(from, to, ...)@ instead
+*The following changes have been merged into the master branch*
+
+* Deprecated method signatures @fill_gradient(point, width, height,...)@ and @stroke_gradient(point, width, height,...)@ have been removed. Use @fill_gradient(from, to, ...)@  and @stroke_gradient(from, to, ...)@ instead. https://github.com/prawnpdf/prawn/pull/674#issuecomment-35382726 (TODO EXPAND)
