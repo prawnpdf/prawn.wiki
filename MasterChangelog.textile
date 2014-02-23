@@ -10,6 +10,9 @@ h3. Scheduled for Prawn 0.15.1
 
 (TBD)
 
+* After exiting the top level bounding box, restore the current margins, not an old copy of them
+https://github.com/prawnpdf/prawn/pull/679 (TODO EXPAND)
+
 h3. Scheduled for Prawn 1.0.0
 
 *The following changes have been merged into the master branch*
