@@ -37,6 +37,7 @@ they support (as of Prawn 0.15):
 | [Graphics::Transparency] | YES        | -                 | -                |
 | [Images]                 | YES        | -                 | -                |
 | [Measurements]           | YES        | -                 | -                |
+| [Outline]                | YES        | -                 | -                |
 | [SoftMask]               | YES        | -                 | -                |
 | [Stamp]                  | YES        | -                 | -                |
 | [Text]                   | YES        | -                 | -                |
@@ -89,3 +90,4 @@ they support (as of Prawn 0.15):
 [Text]: http://prawnpdf.org/api-docs/Prawn/Text.html
 [Graphics::Transformation]: http://prawnpdf.org/api-docs/Prawn/Graphics/Transformation.html
 [Graphics::Transparency]: http://prawnpdf.org/api-docs/Prawn/Graphics/Transparency.html
+[Outline]: [Graphics::Transparency]: http://prawnpdf.org/api-docs/Prawn/Outline.html
