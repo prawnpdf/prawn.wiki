@@ -20,7 +20,7 @@ cause and an obvious solution, as long as decent tests are provided.
 - Contributors can freely merge documentation improvements and other 
 kinds of "safe changes" that wouldn't require much discussion. 
 
-- Core team members will still be responsible for release management and 
+- Prawn's maintainers are responsible for release management and 
 also for making final decisions on things, but contributors 
 can take a more active role in those discussions and help out 
 in a supporting role as much as they'd like. 
