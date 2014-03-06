@@ -56,6 +56,7 @@ they support (as of Prawn 0.15):
 | [Repeater]               | -          | -                 | YES              |
 | [Table]                  | -          | -                 | YES              |
 | [Table::Cells]           | -          | -                 | YES              |
+| [Table::Cell]            | -          | -                 | YES              |
 | [Text::Box]              | -          | -                 | YES              |
 | [Text::Formatted]        | -          | -                 | YES              |
 
@@ -91,3 +92,4 @@ they support (as of Prawn 0.15):
 [Graphics::Transformation]: http://prawnpdf.org/api-docs/Prawn/Graphics/Transformation.html
 [Graphics::Transparency]: http://prawnpdf.org/api-docs/Prawn/Graphics/Transparency.html
 [Outline]: http://prawnpdf.org/api-docs/Prawn/Outline.html
+[Table::Cell]:  http://prawnpdf.org/api-docs/Prawn/Table/Cell.html
