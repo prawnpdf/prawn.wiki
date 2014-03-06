@@ -3,7 +3,7 @@ Thanks for contributing to Prawn!
 You're now able to commit directly to our repositories, but please keep 
 the following guidelines in mind:
 
-- Every incoming pull request still needs to be reviewed from one of Prawn's maintainers(*), but contributors can help with the testing, tweaking, 
+- Every incoming pull request still needs to be reviewed from one of Prawn's maintainers, but contributors can help with the testing, tweaking, 
 and merging of those requests as long as someone on 
 core has signed off on the work. 
 
@@ -28,5 +28,3 @@ in a supporting role as much as they'd like.
 - If in doubt about any of this, just ask us! These are not 
 commandments, but instead just guidelines to keep us organized. 
 We can tweak them over time. 
-
-(*): Gregory Brown, James Healy, Brad Ediger, Daniel Nelson, and Jonathan Greenberg
