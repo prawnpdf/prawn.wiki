@@ -12,7 +12,7 @@ Prawn repository, which will make it easier for other contributors and
 core team members to make revisions to a pull request. 
 
 - Contributors can revert any code that gets put into master that is 
-clearly broken in some way. 
+clearly broken in some way, without waiting for a review. 
 
 - Contributors can directly merge fixes for any bugs that have a clear 
 cause and an obvious solution. 
