@@ -15,7 +15,7 @@ core team members to make revisions to a pull request.
 clearly broken in some way, without waiting for a review. 
 
 - Contributors can directly merge fixes for any bugs that have a clear 
-cause and an obvious solution. 
+cause and an obvious solution, as long as they also include tests. 
 
 - Contributors can freely merge documentation improvements and other 
 kinds of "safe changes" that wouldn't require much discussion. 
