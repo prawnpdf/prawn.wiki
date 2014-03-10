@@ -8,10 +8,11 @@ h3. Scheduled for Prawn 0.15.1
 
 *The following changes have been merged into the stable branch*
 
-(TBD)
-
 * After exiting the top level bounding box, restore the current margins, not an old copy of them
 https://github.com/prawnpdf/prawn/pull/679 (TODO EXPAND)
+
+* Remove garbage file from git that was breaking windows clones:
+https://github.com/prawnpdf/prawn/pull/692 (TODO EXPAND)
 
 h3. Scheduled for Prawn 1.0.0
 
