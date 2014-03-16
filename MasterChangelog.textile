@@ -4,9 +4,13 @@ This page contains notes about features and fixes that will be shipped in future
 
 Keep in mind that no decisions on these changes are final until we actually cut a release, but do try out new features and fixes and tell us what you think about them!
 
-h3. Prawn 1.0.0
+h2. Prawn 1.0.0
 
-*The following changes have been merged into the stable branch*
+h3. Margins are now properly restored after a multi-page bounding box is rendered.
+
+Prawn supports resetting page margins on each newly created page, i.e. @start_new_page(:margin => 64)@.
+
+A bug in bounding boxes has prevented margin boxes from being restored prope
 
 * After exiting the top level bounding box, restore the current margins, not an old copy of them
 https://github.com/prawnpdf/prawn/pull/679 (TODO EXPAND)
