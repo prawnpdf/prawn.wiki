@@ -15,7 +15,7 @@ This problem typically would reveal itself indirectly, as in the following examp
 ```ruby
 pdf = Prawn::Document.new(:margin => 200)
 pdf.table [["Foo"]] * 20, position: :center
-pdf.start_new_page(:margin => 0) # should update margin but doesn't
+pdf.start_new_page(:margin => 0) # should have updated margins but didn't
 pdf.text "Foo " * 100
 ```
 
