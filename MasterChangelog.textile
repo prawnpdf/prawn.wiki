@@ -8,7 +8,18 @@ h2. Prawn 1.0.0
 
 h3. Margins are now properly restored after a multi-page bounding box is rendered.
 
-Prawn supports resetting page margins on each newly created page, i.e. @start_new_page(:margin => 64)@.
+In a Prawn document, it's possible to reset the page margins on each newly created page: i.e. @start_new_page(:margin => 64)@. But due to a very old bug, this feature did not work correctly any time that any top-level bounding box spanned more than one page.
+
+This problem typically would reveal itself indirectly, as in the following example from Malte Schmitz:
+
+```ruby
+pdf = Prawn::Document.new(:margin => 200)
+pdf.table [["Foo"]] * 20, position: :center
+pdf.start_new_page(:margin => 0) # should update margin but doesn't
+pdf.text "Foo " * 100
+```
+
+
 
 A bug in bounding boxes has prevented margin boxes from being restored prope
 
