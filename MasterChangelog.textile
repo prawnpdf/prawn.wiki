@@ -8,7 +8,7 @@ h2. Prawn 1.0.0
 
 h3. Margins are now properly restored after a multi-page bounding box is rendered.
 
-In a Prawn document, it's possible to reset the page margins on each newly created page: i.e. @start_new_page(:margin => 64)@. But due to a very old bug, this feature did not work correctly any time that any top-level bounding box spanned more than one page.
+In a Prawn document, it's possible to reset the page margins on each newly created page: i.e. @doc.start_new_page(:margin => 64)@. But due to a very old bug, this feature did not work correctly any time that any top-level bounding box spanned more than one page.
 
 This problem typically would reveal itself indirectly, as in the following example from Malte Schmitz:
 
