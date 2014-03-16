@@ -3,7 +3,7 @@ Thanks for contributing to Prawn!
 You're now able to commit directly to our repositories, but please keep 
 the following guidelines in mind:
 
-- Every incoming pull request still needs to be reviewed from one of [Prawn's maintainers](https://github.com/prawnpdf/prawn#maintenance-team), but contributors can help with the testing, tweaking, 
+- Most incoming pull requests still needs to be reviewed from one of [Prawn's maintainers](https://github.com/prawnpdf/prawn#maintenance-team), but contributors can help with the testing, tweaking, 
 and merging of those requests as long as someone on 
 the maintenance team has signed off on the work. 
 
