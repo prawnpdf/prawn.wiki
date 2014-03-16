@@ -19,7 +19,7 @@ pdf.start_new_page(:margin => 0) # should have updated margins but didn't
 pdf.text "Foo " * 100
 ```
 
-The root cause of this problem has been found and fixed, and there should no longer be unexpected issues when using the `:margin` parameter to `start_new_page`.
+The root cause of this problem has been found and fixed, and there should no longer be unexpected issues when using the @:margin@ parameter to @start_new_page@.
 
 A bug in bounding boxes has prevented margin boxes from being restored prope
 
