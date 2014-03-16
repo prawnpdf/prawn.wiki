@@ -5,7 +5,7 @@ the following guidelines in mind:
 
 - Every incoming pull request still needs to be reviewed from one of [Prawn's maintainers](https://github.com/prawnpdf/prawn#maintenance-team), but contributors can help with the testing, tweaking, 
 and merging of those requests as long as someone on 
-core has signed off on the work. 
+the maintenance team has signed off on the work. 
 
 - Contributors can create their own feature branches directly on the 
 Prawn repository, which will make it easier for other contributors and 
