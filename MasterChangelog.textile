@@ -25,7 +25,7 @@ h3. Transaction support has been removed from Prawn, and the @Document#group@ fe
 
 We've discovered some very serious flaws in Prawn's transaction support which can easily cause documents to become corrupted. The only thing transactions were used internally for in Prawn was to support the @Document#group@ feature, but the underlying defects were severe enough to make Document#group unsafe for use whenever a page boundary is crossed.
 
-We're open to re-implementing both transactions and grouping functionality, but it's going to involve some major work to do so cleanly. Until that happens, we've decided its better not to provide the feature at all than it is to have folks try to use something that will likely result in hard to hunt down bugs.
+We'd like to bring back both transactions and grouping functionality, but it's going to involve some major work to do so cleanly. Until that happens, we've decided its better not to provide the feature at all than it is to have folks try to use something that will likely result in hard to hunt down bugs.
 
 An experiment to restore grouping functionality without relying on transactions has already been released by Daniel Dengler in the "prawn-grouping":https://github.com/ddengler/prawn-grouping extension, so you may want to give that a try if you need grouping functionality.
 
