@@ -42,6 +42,6 @@ calls are no longer supported. Use @fill_gradient(from, to, ...)@  and @stroke_g
 
 ( "#674":https://github.com/prawnpdf/prawn/pull/674, Alexander Mankuta )
 
-h3. PDF::Core::Outline has been moved to Prawn::Outline and made part of the Prawn 1.0 stable API.
+h3. PDF::Core::Outline has been moved back to Prawn::Outline
 
 When we first broke out the PDF::Core namespace from Prawn's internals, our outline support ended going along with it. That was accidental, and so we've now restored Prawn::Outline and marked it as part of our stable API.
