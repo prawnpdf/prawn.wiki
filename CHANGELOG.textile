@@ -4,7 +4,7 @@ For unreleased changes that will be included in future versions of Prawn, see [[
 
 h2. Prawn 1.0.0 -- 2014.03.16
 
-NOTE: A MORE DETAILED ANNOUNCEMENT WILL BE LINKED HERE SOON, WE'RE WORKING ON WRAPPING THIS RELEASE UP NOW!
+NOTE: A MORE DETAILED ANNOUNCEMENT WILL BE LINKED HERE ON MONDAY, MARCH 17
 
 h3. Margins are now properly restored after a multi-page bounding box is rendered.
 
