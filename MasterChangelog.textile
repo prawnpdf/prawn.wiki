@@ -21,6 +21,14 @@ pdf.text "Foo " * 100
 
 The root cause of this problem has been found and fixed, and there should no longer be unexpected issues when using the @:margin@ parameter to @start_new_page@.
 
+h3. Transaction support has been removed from Prawn, and the @Document#group@ feature has been temporarily disabled.
+
+We've discovered some very serious flaws in Prawn's transaction support which can easily cause documents to become corrupted. The only thing transactions were used internally for in Prawn was to support the @Document#group@ feature, but the underlying defects were severe enough to make Document#group unsafe for use whenever a page boundary is crossed.
+
+We're open to re-implementing both transactions and grouping functionality, but it's going to involve some major work to do so cleanly. Until that happens, we've decided its better not to provide the feature at all than it is to have folks try to use something that will likely result in hard to hunt down bugs.
+
+An experiment to restore grouping functionality without relying on transactions has already been released by Daniel Dengler in the "prawn-grouping":https://github.com/ddengler/prawn-grouping extension, so you may want to give that a try if you need grouping functionality.
+
 h3. Fixed broken git clone of Prawn repository for Windows
 
 A useless file named @..@ was accidentally checked into the repository, which was causing failures with cloning Prawn on Windows. That file has been removed, resolving the problem.
@@ -34,6 +42,6 @@ calls are no longer supported. Use @fill_gradient(from, to, ...)@  and @stroke_g
 
 ( "#674":https://github.com/prawnpdf/prawn/pull/674, Alexander Mankuta )
 
-* Transactions have been removed, along with GC (:optimize_options). Document#group has been temporarily disabled https://github.com/prawnpdf/prawn/pull/676 (Expand this with explanation of problem and reason for change)
+
 
 * PDF::Core::Outline has been moved to Prawn::Outline and made part of the Prawn 1.0 stable API. (TODO EXPAND)
