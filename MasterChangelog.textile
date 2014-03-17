@@ -25,7 +25,7 @@ h3. Fixed broken git clone of Prawn repository for Windows
 
 A file named `..` was accidentally checked into the repository, which was causing failures with cloning Prawn on Windows. That file has been removed, resolving the problem.
 
-( "https://github.com/prawnpdf/prawn/pull/692":#692, Johnny Shields) 
+( "#692":https://github.com/prawnpdf/prawn/pull/692, Johnny Shields) 
 
 h3. Deprecated method signatures @fill_gradient(point, width, height,...)@ and @stroke_gradient(point, width, height,...)@ have been removed. 
 
