@@ -23,7 +23,7 @@ The root cause of this problem has been found and fixed, and there should no lon
 
 h3. Fixed broken git clone of Prawn repository for Windows
 
-A file named `..` was accidentally checked into the repository, which was causing failures with cloning Prawn on Windows. That file has been removed, resolving the problem.
+A useless file named @..@ was accidentally checked into the repository, which was causing failures with cloning Prawn on Windows. That file has been removed, resolving the problem.
 
 ( "#692":https://github.com/prawnpdf/prawn/pull/692, Johnny Shields) 
 
