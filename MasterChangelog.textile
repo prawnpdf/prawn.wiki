@@ -27,11 +27,12 @@ A useless file named @..@ was accidentally checked into the repository, which wa
 
 ( "#692":https://github.com/prawnpdf/prawn/pull/692, Johnny Shields) 
 
-h3. Deprecated method signatures @fill_gradient(point, width, height,...)@ and @stroke_gradient(point, width, height,...)@ have been removed. 
+h3. Deprecated gradient method signatures have been removed.
 
-Use @fill_gradient(from, to, ...)@  and @stroke_gradient(from, to, ...)@ instead. 
+The  @fill_gradient(point, width, height,...)@ and @stroke_gradient(point, width, height,...)@ 
+calls are no longer supported. Use @fill_gradient(from, to, ...)@  and @stroke_gradient(from, to, ...)@ instead.
 
-https://github.com/prawnpdf/prawn/pull/674#issuecomment-35382726
+( "#674":https://github.com/prawnpdf/prawn/pull/674, Alexander Mankuta )
 
 * Transactions have been removed, along with GC (:optimize_options). Document#group has been temporarily disabled https://github.com/prawnpdf/prawn/pull/676 (Expand this with explanation of problem and reason for change)
 
