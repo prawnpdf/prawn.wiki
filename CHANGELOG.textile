@@ -29,20 +29,20 @@ We'd like to bring back both transactions and grouping functionality, but it's g
 
 An experiment to restore grouping functionality without relying on transactions has already been released by Daniel Dengler in the "prawn-grouping":https://github.com/ddengler/prawn-grouping extension, so you may want to give that a try if you need grouping functionality.
 
-h3. Fixed broken git clone of Prawn repository for Windows
+h4. Fixed broken git clone of Prawn repository for Windows
 
 A useless file named @..@ was accidentally checked into the repository, which was causing failures with cloning Prawn on Windows. That file has been removed, resolving the problem.
 
 ( "#692":https://github.com/prawnpdf/prawn/pull/692, Johnny Shields) 
 
-h3. Deprecated gradient method signatures have been removed.
+h4. Deprecated gradient method signatures have been removed.
 
 The  @fill_gradient(point, width, height,...)@ and @stroke_gradient(point, width, height,...)@ 
 calls are no longer supported. Use @fill_gradient(from, to, ...)@  and @stroke_gradient(from, to, ...)@ instead.
 
 ( "#674":https://github.com/prawnpdf/prawn/pull/674, Alexander Mankuta )
 
-h3. PDF::Core::Outline has been moved back to Prawn::Outline
+h4. PDF::Core::Outline has been moved back to Prawn::Outline
 
 When we first broke out the PDF::Core namespace from Prawn's internals, our outline support ended going along with it. That was accidental, and so we've now restored Prawn::Outline and marked it as part of our stable API.
 
