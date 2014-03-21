@@ -19,13 +19,9 @@ Prawn since August 2011. Work done in the now-defunct 1.0.0.rc1 and 1.0.0.rc2 ve
 
 * 2014-02-16: [Prawn 0.15.0 was released](https://github.com/prawnpdf/prawn/wiki/CHANGELOG#prawn-0150--20140216)
 
+* 2014-03-16: [Prawn 1.0.0 was released](https://github.com/prawnpdf/prawn/wiki/CHANGELOG#prawn-100--20140316)
+
 ### Upcoming releases
-
-**1.0.0  (March 16, 2014)**
-
-At this point, we should have very clear documentation that defines the dividing lines between our "official" public API, our experimental features, and our internals. We will begin using semantic versioning for our public API, or something very close to it.
-
-For Prawn's users, this release will guarantee a stable API that will continue to work for a long time. For extension authors, we may not be able to offer something reliable until much later, but we will certainly do our best to make Prawn easier to extend in a reliable way.
 
 **1.1.0  (April 15, 2014)**
 
