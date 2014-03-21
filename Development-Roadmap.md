@@ -1,6 +1,6 @@
-We are taking yet another crack at getting Prawn to a stable 1.0 release. See the notes below for what we've accomplished so far, and what our plans for the future are. These notes may be a bit vague and hazy initially, but will become more clear in time.
+We hit our 1.0 release! Hooray! There is a lot to be done with Prawn still, and this page will eventually be replaced with an updated roadmap that will carry us through 2014. But for now I've left the old 1.0 roadmap in place until we have something to replace it with...
 
-### Our progress so far (since November 2013)
+### The path to 1.0
 
 * In November 2013, [Gregory Brown](https://github.com/sandal) resumed active maintenance work on Prawn, ending a long period of core team inactivity. This was made possible thanks to funding from Madriska -- a consulting company run by Prawn core team member [Brad Ediger](https://github.com/bradediger).
 
