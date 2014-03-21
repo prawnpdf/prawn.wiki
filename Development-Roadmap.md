@@ -1,6 +1,8 @@
-We hit our 1.0 release! Hooray! There is a lot to be done with Prawn still, and this page will eventually be replaced with an updated roadmap that will carry us through 2014. But for now I've left the old 1.0 roadmap in place until we have something to replace it with...
+We hit our 1.0 release! Hooray! There is a lot to be done with Prawn still, and this page will eventually be replaced with an updated roadmap that will carry us through 2014.
 
-### The path to 1.0
+Until then, the history from the old roadmap has been preserved below.
+
+### History
 
 * In November 2013, [Gregory Brown](https://github.com/sandal) resumed active maintenance work on Prawn, ending a long period of core team inactivity. This was made possible thanks to funding from Madriska -- a consulting company run by Prawn core team member [Brad Ediger](https://github.com/bradediger).
 
@@ -20,11 +22,3 @@ Prawn since August 2011. Work done in the now-defunct 1.0.0.rc1 and 1.0.0.rc2 ve
 * 2014-02-16: [Prawn 0.15.0 was released](https://github.com/prawnpdf/prawn/wiki/CHANGELOG#prawn-0150--20140216)
 
 * 2014-03-16: [Prawn 1.0.0 was released](https://github.com/prawnpdf/prawn/wiki/CHANGELOG#prawn-100--20140316)
-
-### Upcoming releases
-
-**1.1.0  (April 15, 2014)**
-
-The first of hopefully many post-1.0 incremental improvement releases. Newly introduced features will probably be considered "experimental" until we label them otherwise, but we will do our best to keep backwards compatibility whenever it is practical to do so.
-
-For this and all future 1.x releases, you can assume that if your code runs on Prawn 1.0's stable API, it will work on any 1.x release.
