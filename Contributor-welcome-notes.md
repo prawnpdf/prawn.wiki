@@ -9,7 +9,7 @@ the maintenance team has signed off on the work.
 
 - Contributors can create their own feature branches directly on the 
 Prawn repository, which will make it easier for other contributors and 
-core team members to make revisions to a pull request. 
+maintainers to make revisions to a pull request. 
 
 - Contributors can revert any code that gets put into master or stable that is 
 clearly broken in some way, without waiting for a review. 
