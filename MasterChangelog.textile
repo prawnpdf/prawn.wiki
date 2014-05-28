@@ -4,15 +4,14 @@ This page contains notes about features and fixes that will be shipped in future
 
 Keep in mind that no decisions on these changes are final until we actually cut a release, but do try out new features and fixes and tell us what you think about them!
 
+h4. Manual is now build using extracted Prawn::ManualBuilder library
+
+[[https://github.com/prawnpdf/prawn/pull/728]]
 
 h4. Omit table header if no rows are rendered on the current page.
 
 [[https://github.com/prawnpdf/prawn/issues/707]]
 [[https://github.com/prawnpdf/prawn/pull/717]]
-
-h4. Manual is now build using extracted Prawn::ManualBuilder library
-
-[[https://github.com/prawnpdf/prawn/pull/728]]
 
 h4. Fixed a table bug with row-spans in multi-row headers
 
