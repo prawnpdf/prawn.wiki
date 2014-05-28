@@ -12,4 +12,4 @@ h3. Omit table header if no rows are rendered on the current page.
 
 h3. Manual is now build using extracted Prawn::ManualBuilder library
 
-https://github.com/prawnpdf/prawn/pull/728
+[[https://github.com/prawnpdf/prawn/pull/728]]
