@@ -16,5 +16,5 @@ h4. Manual is now build using extracted Prawn::ManualBuilder library
 
 h4. Fix table bug with row-spans in multi-row headers
 
-https://github.com/prawnpdf/prawn/issues/721
-https://github.com/prawnpdf/prawn/pull/723
+[[https://github.com/prawnpdf/prawn/issues/721]]
+[[https://github.com/prawnpdf/prawn/pull/723]]
