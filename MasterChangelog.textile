@@ -10,10 +10,7 @@ h4. Manual is now built using extracted Prawn::ManualBuilder library
 
 h4. Table support now disabled by default
 
-We're planning to extract table generation into its own 
-semi-officially supported gem in a future release. Until
-then, you can enable it in Prawn 1.1 by adding the
-following line to your projects:
+We're planning to extract table generation into its own semi-officially supported gem in a future release. Until then, you can enable the tables features in Prawn 1.1 by adding the following line to your projects:
 
 ```
 require "prawn/tables"
