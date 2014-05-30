@@ -54,18 +54,12 @@ they support (as of Prawn 0.15):
 | [Font]                   | -          | -                 | YES              |
 | [::Numeric]              | -          | -                 | YES              |
 | [Repeater]               | -          | -                 | YES              |
-| [Table]                  | -          | -                 | YES              |
-| [Table::Cells]           | -          | -                 | YES              |
-| [Table::Cell]            | -          | -                 | YES              |
-| [Text::Box]              | -          | -                 | YES              |
-| [Text::Formatted]        | -          | -                 | YES              |
 
 [BoundingBox]: http://prawnpdf.org/api-docs/Prawn/Document/BoundingBox.html
 [Text::Formatted::Box]: http://prawnpdf.org/api-docs/Prawn/Text/Formatted/Box.html
 [Text::Box]: http://prawnpdf.org/api-docs/Prawn/Text/Box.html
 [Graphics::CapStyle]: http://prawnpdf.org/api-docs/Prawn/Graphics/CapStyle.html
 [Graphics::Dash]:  http://prawnpdf.org/api-docs/Prawn/Graphics/Dash.html
-[Table::Cells]: http://prawnpdf.org/api-docs/Prawn/Table/Cells.html
 [Graphics::Color]: http://prawnpdf.org/api-docs/Prawn/Graphics/Color.html
 [Document::ColumnBox]: http://prawnpdf.org/api-docs/Prawn/Document/ColumnBox.html
 [Document]: http://prawnpdf.org/api-docs/Prawn/Document.html
@@ -87,9 +81,7 @@ they support (as of Prawn 0.15):
 [Document::Security]: http://prawnpdf.org/api-docs/Prawn/Document/Security.html
 [SoftMask]: http://prawnpdf.org/api-docs/Prawn/SoftMask.html
 [Stamp]: http://prawnpdf.org/api-docs/Prawn/Stamp.html
-[Table]: http://prawnpdf.org/api-docs/Prawn/Table.html
 [Text]: http://prawnpdf.org/api-docs/Prawn/Text.html
 [Graphics::Transformation]: http://prawnpdf.org/api-docs/Prawn/Graphics/Transformation.html
 [Graphics::Transparency]: http://prawnpdf.org/api-docs/Prawn/Graphics/Transparency.html
 [Outline]: http://prawnpdf.org/api-docs/Prawn/Outline.html
-[Table::Cell]:  http://prawnpdf.org/api-docs/Prawn/Table/Cell.html
