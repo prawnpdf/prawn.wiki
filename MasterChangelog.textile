@@ -16,6 +16,7 @@ We're planning to extract table generation into its own semi-officially supporte
 require "prawn/tables"
 ```
 
+As of right now tables are still supported as an experimental public future -- we only disabled it by default to make sure people are aware that it will be extracted into its own gem soon.
 
 h4. Omit table header if no rows are rendered on the current page.
 
