@@ -18,7 +18,7 @@ require "prawn/tables"
 
 As of right now tables are still supported as an experimental public feature -- we only disabled it by default to make sure people are aware that it will be extracted into its own gem soon.
 
-h4. Omit table header if no rows are rendered on the current page.
+h4. Table headers are no longer rendered unless there is also room for non-header rows on the current page
 
 [[https://github.com/prawnpdf/prawn/issues/707]]
 [[https://github.com/prawnpdf/prawn/pull/717]]
