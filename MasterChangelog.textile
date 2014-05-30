@@ -4,9 +4,20 @@ This page contains notes about features and fixes that will be shipped in future
 
 Keep in mind that no decisions on these changes are final until we actually cut a release, but do try out new features and fixes and tell us what you think about them!
 
-h4. Manual is now build using extracted Prawn::ManualBuilder library
+h4. Manual is now built using extracted Prawn::ManualBuilder library
 
 [[https://github.com/prawnpdf/prawn/pull/728]]
+
+h4. Table support now disabled by default
+
+We're planning to extract table generation into its own 
+semi-officially supported gem in a future release. Until
+then, you can enable it in Prawn 1.1 by adding the
+following line to your projects:
+
+```
+require "prawn/tables"
+```
 
 h4. Omit table header if no rows are rendered on the current page.
 
