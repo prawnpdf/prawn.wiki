@@ -20,9 +20,7 @@ As of right now tables are still supported as an experimental public feature -- 
 
 h4. Table headers are no longer rendered unless there is also room for non-header rows.
 
-Orphaned header rows look bad and could be considered a rendering bug, and so this change fixes that problem
-by making sure there is enough room for at least one row of non-header data before attempting to render
-headers.
+Orphaned header rows look bad and could be considered a rendering bug, and so this change fixes that problem by making sure there is enough room for at least one row of non-header data before attempting to render headers.
 
 ("#717":https://github.com/prawnpdf/prawn/pull/717, Uwe Kubosch)
 
