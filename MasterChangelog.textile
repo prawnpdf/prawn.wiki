@@ -18,10 +18,13 @@ require "prawn/tables"
 
 As of right now tables are still supported as an experimental public feature -- we only disabled it by default to make sure people are aware that it will be extracted into its own gem soon.
 
-h4. Table headers are no longer rendered unless there is also room for non-header rows on the current page.
+h4. Table headers are no longer rendered unless there is also room for non-header rows.
 
-[[https://github.com/prawnpdf/prawn/issues/707]]
-[[https://github.com/prawnpdf/prawn/pull/717]]
+Orphaned header rows look bad and could be considered a rendering bug, and so this change fixes that problem
+by making sure there is enough room for at least one row of non-header data before attempting to render
+headers.
+
+("#717":https://github.com/prawnpdf/prawn/pull/717, Uwe Kubosch)
 
 h4. Fixed a table bug with row-spans in multi-row headers
 
