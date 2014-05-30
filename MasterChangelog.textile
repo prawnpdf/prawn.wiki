@@ -24,7 +24,7 @@ Orphaned header rows look bad and could be considered a rendering bug, and so th
 
 ("#717":https://github.com/prawnpdf/prawn/pull/717, Uwe Kubosch)
 
-h4. Fixed a table bug with row-spans in multi-row headers
+h4. Row-spans in multi-row headers are no longer lost after pagebreak
 
 [[https://github.com/prawnpdf/prawn/issues/721]]
 [[https://github.com/prawnpdf/prawn/pull/723]]
