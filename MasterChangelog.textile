@@ -6,8 +6,6 @@ Keep in mind that no decisions on these changes are final until we actually cut 
 
 h4. Pass fonts in as IO Objects
 
-**not yet merged, will be shortly**
-
 You can now pass a fully formed Prawn::Font object in addition to a file path when adding a font family to your document. Prawn::Font.load will also now accept an IO object so the font does not need to be accessible via a local file path.
 
 For example
@@ -22,6 +20,7 @@ io = File.open "#{Prawn::DATADIR}/fonts/DejaVuSans.ttf"
 @pdf.text "In DejaVu Sans"
 ```
 
+("#730":https://github.com/prawnpdf/prawn/pull/730, Evan Sharp)
 h4. Table support now disabled by default.
 
 We're planning to extract table generation into its own semi-officially supported gem in a future release. Until then, you can use the following line to enable table support in your projects:
