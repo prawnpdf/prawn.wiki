@@ -4,7 +4,7 @@ This page contains notes about features and fixes that will be shipped in future
 
 Keep in mind that no decisions on these changes are final until we actually cut a release, but do try out new features and fixes and tell us what you think about them!
 
-h4. Pass fonts in as IO Objects
+h4. Support for I/O objects in font system
 
 You can now pass a fully formed Prawn::Font object in addition to a file path when adding a font family to your document. @Prawn::Font.load@ now also accepts IO object as an alternative to explicitly specifying a path on the filesystem. For example:
 
