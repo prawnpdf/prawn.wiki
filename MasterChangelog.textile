@@ -21,6 +21,7 @@ io = File.open "#{Prawn::DATADIR}/fonts/DejaVuSans.ttf"
 ```
 
 ("#730":https://github.com/prawnpdf/prawn/pull/730, Evan Sharp)
+
 h4. Table support now disabled by default.
 
 We're planning to extract table generation into its own semi-officially supported gem in a future release. Until then, you can use the following line to enable table support in your projects:
