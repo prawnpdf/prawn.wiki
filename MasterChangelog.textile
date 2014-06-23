@@ -6,7 +6,8 @@ Keep in mind that no decisions on these changes are final until we actually cut 
 
 h4. Pass fonts in as IO Objects
 
-You can now pass a fully formed Prawn::Font object in addition to a file path when adding a font family to your document. Prawn::Font.load will also now accept an IO object so the font does not need to be accessible via a local file path. For example:
+You can now pass a fully formed Prawn::Font object in addition to a file path when adding a font family to your document. @Prawn::Font.load@ now also accepts IO object as an alternative to explicitly specifying
+a path on the filesystem. For example:
 
 ```ruby
 io = File.open "#{Prawn::DATADIR}/fonts/DejaVuSans.ttf"
