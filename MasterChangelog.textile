@@ -46,8 +46,11 @@ Orphaned header rows look bad and could be considered a rendering bug, and so th
 
 h4. Row-spans in multi-row headers are no longer lost after pagebreak
 
-[[https://github.com/prawnpdf/prawn/issues/721]]
-[[https://github.com/prawnpdf/prawn/pull/723]]
+In previous versions of Prawn, multi-row headers with rowspan would render incorrectly in multi-page tables.
+This bug has now been fixed.
+
+
+("#721":https://github.com/prawnpdf/prawn/issues/721, "#723":https://github.com/prawnpdf/prawn/pull/723, Deron Meranda + Hartwig Brandl)
 
 h4. Fixed a table bug when using an array of column widths
 
