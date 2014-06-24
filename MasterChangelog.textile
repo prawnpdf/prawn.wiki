@@ -34,6 +34,8 @@ h4. We're now using Prawn::ManualBuilder to generate our manual.
 
 In previous releases, the system that generated Prawn's manual was bundled directly with Prawn and not usable by third party extensions. We've now extracted that system into its own project "prawnpdf/prawn-manual_builder":https://github.com/prawnpdf/prawn-manual_builder so that it can be used by anyone who wants to ship PDF-based documentation for their Prawn code.
 
+@Prawn::ManualBuilder@ is still a bit rough around the edges because it wasn't originally meant for general purpose use, but extracting out the code is an important first step in making it more useful for everyone.
+
 ("#728":https://github.com/prawnpdf/prawn/pull/728, Gregory Brown)
 
 h4. Table headers are no longer rendered unless there is also room for non-header rows.
