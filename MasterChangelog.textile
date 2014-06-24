@@ -53,5 +53,6 @@ In previous versions of Prawn, multi-row headers with rowspan would render incor
 
 h4. Fixed a table bug when using an array of column widths
 
-[[https://github.com/prawnpdf/prawn/issues/710]]
-[[https://github.com/prawnpdf/prawn/pull/712]]
+This is a fix for yet another edge case in cell width calculations. See tickets for details/
+
+("#710":https://github.com/prawnpdf/prawn/issues/710, "#712":https://github.com/prawnpdf/prawn/pull/712. Hartwig Brandl)
