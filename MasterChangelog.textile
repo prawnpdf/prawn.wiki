@@ -30,7 +30,7 @@ io = File.open "#{Prawn::DATADIR}/fonts/DejaVuSans.ttf"
 
 ("#730":https://github.com/prawnpdf/prawn/pull/730, Evan Sharp)
 
-h4. Manual is now built using extracted Prawn::ManualBuilder library
+h4. We're now using Prawn::ManualBuilder to generate our manual.
 
 [[https://github.com/prawnpdf/prawn/pull/728]]
 
