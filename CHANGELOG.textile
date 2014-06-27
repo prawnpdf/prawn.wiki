@@ -4,6 +4,8 @@ For unreleased changes that will be included in future versions of Prawn, see [[
 
 h2. Prawn 1.1.0 -- 2014.06.27
 
+In addition to the notes below, please see the <a href="FIXME">Prawn 1.1 blog post</a>
+
 h4. Table support now disabled by default, moving to its own gem soon.
 
 We're planning to extract table generation into its own semi-officially supported gem in a future release. Until then, you can use the following line to enable table support in your projects:
