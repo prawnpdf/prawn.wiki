@@ -12,7 +12,7 @@ In earlier versions of Prawn, using the fallback font system caused styling info
 
 Now that this issue has been resolved, it is safe to use the `font` method to set styles globally, even if fallback fonts are in use.
 
-"#743":https://github.com/prawnpdf/prawn/pull/743, Pete Sharum
+("#743":https://github.com/prawnpdf/prawn/pull/743, Pete Sharum)
 
 h3. To be released in 1.2 (merged in master)
 
