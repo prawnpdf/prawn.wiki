@@ -8,11 +8,15 @@ h3. To be released in 1.1.1 (merged in stable and master)
 
 h4. Fallback fonts no longer break global font styling.
 
-In earlier versions of Prawn, using the fallback font system caused styling information (i.e. bold, italic) for fonts to be lost, and the only workaround to this problem was to specify style explicitly for each individual text fragment.
+In earlier versions of Prawn, using the fallback font system caused styling information (i.e. bold, italic) for all fonts to be lost, and the only workaround to this problem was to specify style explicitly for each individual text fragment.
 
 Now that this issue has been resolved, it is safe to use the `font` method to set styles globally, even if fallback fonts are in use.
 
 ("#743":https://github.com/prawnpdf/prawn/pull/743, Pete Sharum)
+
+h4. Manual now builds properly on Ruby 1.9.3
+
+A regression snuck in when we extracted Prawn::ManualBuilder that broke support on Ruby 1.9.3 for generating Prawn's manual. That issue has been resolved, and a new version of the `prawn-manual_builder` gem has been released.
 
 h3. To be released in 1.2 (merged in master)
 
