@@ -6,6 +6,14 @@ Keep in mind that no decisions on these changes are final until we actually cut 
 
 h3. To be released in 1.1.1 (merged in stable and master)
 
+h4. Fallback fonts no longer break global font styling.
+
+In earlier versions of Prawn, using the fallback font system caused styling information (i.e. bold, italic) for fonts to be lost, and the only workaround to this problem was to specify style explicitly for each individual text fragment.
+
+Now that this issue has been resolved, it is safe to use the `font` method to set styles globally, even if fallback fonts are in use.
+
+"#743":https://github.com/prawnpdf/prawn/pull/743, Pete Sharum
+
 h3. To be released in 1.2 (merged in master)
 
 TBD
