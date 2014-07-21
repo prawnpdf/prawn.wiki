@@ -14,6 +14,12 @@ Now that this issue has been resolved, it is safe to use the `font` method to se
 
 ("#743":https://github.com/prawnpdf/prawn/pull/743, Pete Sharum)
 
+h4. Formatted text box dry runs no longer modify graphics state
+
+Dry runs are supposed to be a side-effect-free way of simulating text rendering, but a bug in earlier versions of Prawn caused the graphics state to be modified if colors were set on text fragments. This patch resolves that issue.
+
+("#736":https://github.com/prawnpdf/prawn/pull/736, Christian Hieke)
+
 h4. Manual now builds properly on Ruby 1.9.3
 
 A regression snuck in when we extracted Prawn::ManualBuilder that broke support on Ruby 1.9.3 for generating Prawn's manual. That issue has been resolved, and a new version of the `prawn-manual_builder` gem has been released.
