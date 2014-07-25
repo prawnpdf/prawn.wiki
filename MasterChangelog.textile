@@ -27,3 +27,4 @@ A regression snuck in when we extracted Prawn::ManualBuilder that broke support 
 h3. To be released in 1.2 (merged in master)
 
 * Disable wrap by char ("#752":https://github.com/prawnpdf/prawn/pull/752, James Coleman)
+* Table code removed.
