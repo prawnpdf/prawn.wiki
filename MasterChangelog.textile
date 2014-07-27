@@ -4,7 +4,7 @@ This page contains notes about features and fixes that will be shipped in future
 
 Keep in mind that no decisions on these changes are final until we actually cut a release, but do try out new features and fixes and tell us what you think about them!
 
-h3. To be released in 1.2.1 (merged in stable and master)
+h3. To be released in 1.2.2 (merged in stable and master)
 
 TBD
 
