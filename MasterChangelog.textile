@@ -13,7 +13,7 @@ In addition to adding @require "prawn/table"@ to your code, you will need to ins
 The @prawn-table@ gem will be maintained by Hartwig Brandl, and is semi-officially supported by the Prawn maintenance team. That means that we'll continue to watch its CI builds against each Prawn release, and help to resolve any compatibility issues as soon as possible.
 
 You can find the repository for Prawn::Table here:
-https://github.com/prawnpdf/prawn-table
+[[https://github.com/prawnpdf/prawn-table]]
 
 h4. Text box now has an option to disable wrapping by character.
 
