@@ -57,7 +57,7 @@ Dry runs are supposed to be a side-effect-free way of simulating text rendering,
 
 h4. Manual now builds properly on Ruby 1.9.3
 
-A regression snuck in when we extracted Prawn::ManualBuilder that broke support on Ruby 1.9.3 for generating Prawn's manual. That issue has been resolved, and a new version of the @prawn-manual_builder@ gem has been released.
+When we extracted Prawn::ManualBuilder, we accidentally broke its support for Ruby 1.9.3. That issue has been resolved, and a new version of the @prawn-manual_builder@ gem has been released.
 
 h2. Prawn 1.1.0 -- 2014.06.27
 
