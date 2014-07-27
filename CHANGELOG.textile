@@ -2,6 +2,63 @@ Please be sure to read through these changes carefully when migrating between ve
 
 For unreleased changes that will be included in future versions of Prawn, see [[MasterCHANGELOG]].
 
+h2. Prawn 1.2.0 -- 2014.07.27
+
+h4. Prawn::Table has been moved into an optional gem extension.
+
+In addition to adding @require "prawn/table"@ to your code, you will need to install the @prawn-table@ gem to make use of table and cell rendering functionality in Prawn 1.2+.
+
+The @prawn-table@ gem will be maintained by Hartwig Brandl, and is semi-officially supported by the Prawn maintenance team. That means that we'll continue to watch its CI builds against each Prawn release, and help to resolve any compatibility issues as soon as possible.
+
+You can find the repository for Prawn::Table here:
+[[https://github.com/prawnpdf/prawn-table]]
+
+h4. Text box now has an option to disable wrapping by character.
+
+This feature is useful for preventing mid-word breaks when used in combination with the @:shink_to_fit@ overflow option. See the following example practical use case:
+
+```ruby
+# An example shared by Simon Mansfield
+Prawn::Document.generate("x.pdf") do
+  stroke_rectangle [0, bounds.top], 100, 50
+
+  font('Helvetica', size: 50) do
+    formatted_text_box(
+      [{text: 'VEGETARIAN'}],
+      at: [0, bounds.top],
+      width: 100,
+      height: 50,
+      overflow: :shrink_to_fit,
+      disable_wrap_by_char: true  # <---- newly added in 1.2
+    )
+  end
+end
+```
+
+Without setting @:disable_wrap_by_char@, the code above will break the word "VEGETARIAN" into two lines rather than shrinking it all the way down to fit on a single unbroken line.        
+
+To maintain backwards compatibility, @:disable_wrap_by_char@ is implemented as an optional behavior that is off by default.
+
+("#752":https://github.com/prawnpdf/prawn/pull/752, James Coleman)
+
+h4. Fallback fonts no longer break global font styling.
+
+In earlier versions of Prawn, using the fallback font system caused styling information (i.e. bold, italic) for all fonts to be lost, and the only workaround to this problem was to specify style explicitly for each individual text fragment.
+
+Now that this issue has been resolved, it is safe to use the `font` method to set styles globally, even if fallback fonts are in use.
+
+("#743":https://github.com/prawnpdf/prawn/pull/743, Pete Sharum)
+
+h4. Formatted text box dry runs no longer modify graphics state
+
+Dry runs are supposed to be a side-effect-free way of simulating text rendering, but a bug in earlier versions of Prawn caused the graphics state to be modified if colors were set on text fragments. This patch resolves that issue.
+
+("#736":https://github.com/prawnpdf/prawn/pull/736, Christian Hieke)
+
+h4. Manual now builds properly on Ruby 1.9.3
+
+A regression snuck in when we extracted Prawn::ManualBuilder that broke support on Ruby 1.9.3 for generating Prawn's manual. That issue has been resolved, and a new version of the @prawn-manual_builder@ gem has been released.
+
 h2. Prawn 1.1.0 -- 2014.06.27
 
 In addition to the notes below, please see the <a href="http://elmcitycraftworks.org/post/90062338793/prawn-1-1-0-released">Prawn 1.1 blog post</a>.
