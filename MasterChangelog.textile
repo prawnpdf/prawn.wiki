@@ -37,7 +37,7 @@ Prawn::Document.generate("x.pdf") do
 end
 ```
 
-Without setting `:disable_wrap_by_char`, the code above will break the word "VEGETARIAN" into two lines rather than shrinking it all the way down to fit on a single unbroken line.        
+Without setting @:disable_wrap_by_char@, the code above will break the word "VEGETARIAN" into two lines rather than shrinking it all the way down to fit on a single unbroken line.        
 
 To maintain backwards compatibility, @:disable_wrap_by_char@ is implemented as an optional behavior that is off by default.
 
