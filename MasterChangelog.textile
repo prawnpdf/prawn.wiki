@@ -8,7 +8,7 @@ h3. To be released in 1.2 (merged in stable and master)
 
 h4. Prawn::Table has been moved into an optional gem extension.
 
-In addition to adding @require "prawn/table"@ to your code, you will need to install the @prawn-table@ gem to make use of our table and cell rendering functionality in Prawn 1.2+.
+In addition to adding @require "prawn/table"@ to your code, you will need to install the @prawn-table@ gem to make use of table and cell rendering functionality in Prawn 1.2+.
 
 The @prawn-table@ gem will be maintained by Hartwig Brandl, and is semi-officially supported by the Prawn maintenance team. That means that we'll continue to watch its CI builds against each Prawn release, and help to resolve any compatibility issues as soon as possible.
 
