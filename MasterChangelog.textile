@@ -4,7 +4,7 @@ This page contains notes about features and fixes that will be shipped in future
 
 Keep in mind that no decisions on these changes are final until we actually cut a release, but do try out new features and fixes and tell us what you think about them!
 
-h3. To be released in 1.1.1 (merged in stable and master)
+h3. To be released in 1.2 (merged in stable and master)
 
 h4. Fallback fonts no longer break global font styling.
 
@@ -24,7 +24,29 @@ h4. Manual now builds properly on Ruby 1.9.3
 
 A regression snuck in when we extracted Prawn::ManualBuilder that broke support on Ruby 1.9.3 for generating Prawn's manual. That issue has been resolved, and a new version of the @prawn-manual_builder@ gem has been released.
 
-h3. To be released in 1.2 (merged in master)
+h4. Text box now has an option to disable wrapping by character.
 
-* Disable wrap by char ("#752":https://github.com/prawnpdf/prawn/pull/752, James Coleman)
-* Table code removed.
+This feature is useful for preventing mid-word breaks when used in combination with the `:shink_to_fit` overflow option. See this example from Simon Mansfield for a practical use case:
+
+```ruby
+Prawn::Document.generate("x.pdf") do
+  stroke_rectangle [0, bounds.top], 100, 50
+
+  font('Helvetica', size: 50) do
+    formatted_text_box(
+      [{text: 'VEGETARIAN'}],
+      at: [0, bounds.top],
+      width: 100,
+      height: 50,
+      overflow: :shrink_to_fit,
+      disable_wrap_by_char: true  # <---- newly added in 1.2
+    )
+  end
+end
+````
+
+Without setting `:disable_wrap_by_char`, the code above will break the word "VEGETARIAN" into two lines rather than shrinking it all the way down to fit on a single unbroken line.        
+
+To maintain backwards compatibility, `:disable_wrap_by_char` is implemented as an optional behavior that is off by default.
+
+("#752":https://github.com/prawnpdf/prawn/pull/752, James Coleman)
