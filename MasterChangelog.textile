@@ -26,7 +26,7 @@ A regression snuck in when we extracted Prawn::ManualBuilder that broke support 
 
 h4. Text box now has an option to disable wrapping by character.
 
-This feature is useful for preventing mid-word breaks when used in combination with the `:shink_to_fit` overflow option. See this example from Simon Mansfield for a practical use case:
+This feature is useful for preventing mid-word breaks when used in combination with the @:shink_to_fit@ overflow option. See this example from Simon Mansfield for a practical use case:
 
 ```ruby
 Prawn::Document.generate("x.pdf") do
