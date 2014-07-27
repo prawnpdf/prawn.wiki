@@ -4,7 +4,7 @@ For unreleased changes that will be included in future versions of Prawn, see [[
 
 h2. Prawn 1.2.1 -- 2014.07.27
 
-*NOTE: The 1.2.0 release contained a packaging error and was yanked. 1.2.1 includes all of its changes with the packaging error fixed*
+_NOTE: The 1.2.0 release contained a packaging error and was yanked. 1.2.1 includes all of its changes with the packaging error fixed._
 
 h4. Prawn::Table has been moved into an optional gem extension.
 
