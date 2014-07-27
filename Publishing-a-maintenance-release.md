@@ -1,5 +1,5 @@
 * Verify that the code in the `stable` branch is what you actually want to release.
-* Make sure that the VERSION file and the constant in lib/prawn.rb match the release you want to make.
+* Make sure that the VERSION file matches the release you want to make.
 * Run the tests on the stable branch. Make sure you can get a passing local build.
 * Check the latest [Travis CI builds](https://travis-ci.org/prawnpdf/prawn/branches) for the stable branch and make sure they match the current latest commit, and are green across all supported Rubies.
 * Copy relevant notes from [[MasterCHANGELOG]] to [[CHANGELOG]].
