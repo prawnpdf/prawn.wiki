@@ -54,6 +54,7 @@ they support (as of Prawn 0.15):
 | [Font]                   | -          | -                 | YES              |
 | [::Numeric]              | -          | -                 | YES              |
 | [Repeater]               | -          | -                 | YES              |
+| View                     | -          | -                 | YES              |
 
 [BoundingBox]: http://prawnpdf.org/api-docs/Prawn/Document/BoundingBox.html
 [Text::Formatted::Box]: http://prawnpdf.org/api-docs/Prawn/Text/Formatted/Box.html
