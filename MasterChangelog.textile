@@ -11,4 +11,4 @@ TBD
 h3. To be released in 1.3.0 (merged in master)
 
 @Prawn::View@
-https://github.com/prawnpdf/prawn/pull/756
+[[https://github.com/prawnpdf/prawn/pull/756]]
