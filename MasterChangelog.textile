@@ -41,11 +41,7 @@ greeter.say_goodbye
 greeter.save_as("greetings.pdf")
 ```
 
-`Prawn::Document` subclasses
-
-
-[[https://github.com/prawnpdf/prawn/pull/756]]
-
+Wherever possible, please convert your @Prawn::Document@ subclasses to use @Prawn::View@ instead. It is much less invasive, and is nearly a drop-in replacement.
 
 h4. Fonts will no longer attempt to use unsupported cmap tables.
 
