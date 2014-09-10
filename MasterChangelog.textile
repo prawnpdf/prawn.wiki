@@ -50,7 +50,7 @@ and so most users would never run into issues by using them.
 
 This issue has been resolved, and should help improve compatibility for CJK-based fonts in particular.
 
-("TTFUnk #20":https://github.com/prawnpdf/ttfunk/pull/20 -- Dan Allen) 
+("TTFunk #20":https://github.com/prawnpdf/ttfunk/pull/20 -- Dan Allen) 
 
 h4. Prawn no longer triggers Ruby warnings when loaded
 
