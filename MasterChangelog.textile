@@ -6,7 +6,7 @@ Keep in mind that no decisions on these changes are final until we actually cut 
 
 h3. To be released in 1.3.0 (merged in master)
 
-h4. Prawn no longer triggers any Ruby warnings when loaded
+h4. Prawn no longer triggers Ruby warnings when loaded
 
 Some minor issues in our TTFunk dependency was causing many warnings to be generated upon loading Prawn. As of this release, you should now be able to run Ruby with warnings on and see no warnings generated from Prawn or its dependencies.
 
