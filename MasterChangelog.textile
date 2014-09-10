@@ -43,7 +43,7 @@ greeter.save_as("greetings.pdf")
 
 Wherever possible, please convert your @Prawn::Document@ subclasses to use @Prawn::View@ instead. It is much less invasive, and is nearly a drop-in replacement for the existing common practice.
 
-h4. Unsupported cmap tables will no longer prevent fonts from being used.
+h4. Unsupported character maps will no longer prevent fonts from being used, as long as they still contain maps that we do support.
 
 A bug in TTFunk prevented certain fonts from being used because they contained unsupported character map information. In most cases, this information would only be needed to render a handful of obscure glyphs,
 and so most users would never run into issues by using them.
