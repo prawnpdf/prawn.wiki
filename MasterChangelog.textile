@@ -8,6 +8,39 @@ h3. To be released in 1.3.0 (merged in master)
 
 h4. Added the @Prawn::View@ mixin for using Prawn's DSL in your own classes.
 
+In complex Prawn-based documents, it is a common pattern to create subclasses of @Prawn::Document@ to isolate different components from one another, or to provide some customized rendering methods. However, the sprawling nature of the @Prawn::Document@ object makes this an unsafe practice: it implements hundreds of methods and contains dozens of instance variables, all of which can conflict with any subclass functionality.
+
+@Prawn::View@ provides a safer alternative by using object composition instead of inheritance. This will keep your state and methods separate from Prawn's internals, while still allowing you to directly call any methods provided by the @Prawn::Document@ object.
+
+Here's an example of @Prawn::View@ in use:
+
+```ruby
+class Greeter
+  include Prawn::View
+
+  def initialize(name)
+    @name = name
+  end
+
+  def say_hello
+    text "Hello, #{@name}!"
+  end
+
+  def say_goodbye
+    font("Courier") do
+      text "Goodbye, #{@name}!"
+    end
+  end
+ end
+
+greeter = Greeter.new("Gregory")
+
+greeter.say_hello
+greeter.say_goodbye
+
+greeter.save_as("greetings.pdf")
+```
+
 `Prawn::Document` subclasses
 
 
