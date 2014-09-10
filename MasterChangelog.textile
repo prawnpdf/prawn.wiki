@@ -12,5 +12,5 @@ https://github.com/prawnpdf/ttfunk/pull/21 -- Jesse Doyle
 * TTFunk now avoids loading unsupported cmap tables.
 https://github.com/prawnpdf/ttfunk/pull/20 -- Dan Allen
 
-@Prawn::View@
+* @Prawn::View@
 [[https://github.com/prawnpdf/prawn/pull/756]]
