@@ -10,8 +10,6 @@ h4. Prawn no longer triggers Ruby warnings when loaded
 
 Some minor issues in our TTFunk dependency was causing many warnings to be generated upon loading Prawn. As of this release, you should now be able to run Ruby with warnings on and see no warnings generated from Prawn or its dependencies.
 
-> As a note of appreciation to the pro-warning crowd, fixing these issues helped us uncover some other subtle bugs!
-
 ("TTFunk #21":https://github.com/prawnpdf/ttfunk/pull/21 -- Jesse Doyle)
 
 * TTFunk now avoids loading unsupported cmap tables.
