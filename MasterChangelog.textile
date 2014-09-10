@@ -6,9 +6,10 @@ Keep in mind that no decisions on these changes are final until we actually cut 
 
 h3. To be released in 1.2.2 (merged in stable and master)
 
-* TTFunk update to prevent loading unsupported cmap tables.
+
 
 h3. To be released in 1.3.0 (merged in master)
+
 
 @Prawn::View@
 [[https://github.com/prawnpdf/prawn/pull/756]]
