@@ -7,8 +7,8 @@ these guidelines in mind:
 and merging of those requests as long as someone on 
 the maintenance team has signed off on the work. 
 
-- Contributors can create their own feature branches directly on the 
-Prawn repository, which will make it easier for other contributors and 
+- Contributors can create their own feature branches directly on
+PrawnPDF repositories, which will make it easier for other contributors and 
 maintainers to make revisions to a pull request. 
 
 - Contributors can revert any code that gets put into master or stable that is 
