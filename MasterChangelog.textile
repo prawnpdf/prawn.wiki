@@ -2,6 +2,7 @@
 
 TODO: Double check ttfunk / pdf-core for relevant changes.
 Merge #773
+Copy changes onto release tags in Github (back import to 1.0, too)
 
 This page contains notes about features and fixes that will be shipped in future releases. For notes on already released Prawn versions, see our regular [[CHANGELOG]]. 
 
