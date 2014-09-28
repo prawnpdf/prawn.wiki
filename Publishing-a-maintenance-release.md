@@ -9,7 +9,7 @@
 * If any new documentation was added to the manual in this release, upload a new version of the manual to the github pages website. (TODO: explain this in more detail)
 * If any new API docs were written, upload a new version to the github pages site.  (TODO: explain this in more detail)
 * Tag the new release in git
-* Copy relevant portion of release notes to github release tag
+* Add a link to the relevant portion of the CHANGELOG on the github release tag
 * Build a new gem and upload to rubygems.org
 * Try to find someone else to install the gem and run it if possible, or at least do a "hello world" test at the minimum yourself.
 * Bump the stable version in `lib/prawn/version.rb` (for the next release).
