@@ -53,6 +53,8 @@ h4. Soft hyphenation no longer renders unnecessary hyphens in the last word of p
 A defect in our text rendering system was to blame for this bad behavior. 
 For more details, see "#347":https://github.com/prawnpdf/prawn/issues/347.
 
+("#773":https://github.com/prawnpdf/prawn/pull/773, "#774":https://github.com/prawnpdf/prawn/pull/774 -- Mario Albert)
+
 h4. Fonts with unsupported character mappings will now only fail if you use unsupported glyphs.
 
 A bug in TTFunk prevented certain fonts from being used because they contained unsupported character map information. In most cases, this information would only be needed to render a handful of obscure glyphs,
