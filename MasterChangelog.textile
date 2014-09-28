@@ -50,7 +50,8 @@ Wherever possible, please convert your @Prawn::Document@ subclasses to use @Praw
 
 h4. Soft hyphenation no longer renders unnecessary hyphens in the last word of paragraphs.
 
-For more details on this defect, see "#347":https://github.com/prawnpdf/prawn/issues/347.
+A defect in our text rendering system was to blame for this bad behavior. 
+For more details, see "#347":https://github.com/prawnpdf/prawn/issues/347.
 
 h4. Fonts with unsupported character mappings will now only fail if you use unsupported glyphs.
 
