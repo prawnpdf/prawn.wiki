@@ -10,7 +10,7 @@
 * Tag the new release in git
 * Build a new gem and upload to rubygems.org
 * Try to find someone else to install the gem and run it if possible, or at least do a "hello world" test at the minimum yourself.
-* Bump the stable version in VERSION file and in lib/prawn.rb (for the next release).
+* Bump the stable version in lib/prawn/version.rb (for the next release).
 * Prepare a blog post for elmcitycraftworks.org (we'll later move these announcements to prawnpdf.org)
 * Announce on prawn-ruby mailing list and on Twitter. See previous announcements for examples.
 * Update [[development roadmap]] with a note about the release.
