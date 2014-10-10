@@ -15,6 +15,8 @@ or removed from Prawn entirely before the 2.0 release. (This doesn't imply that 
 
 * Prawn's extension API should be comprehensively documented (perhaps even give it its own manual or a top-level section in the main manual) along with YARD docs. A guide and/or reference project should be given for creating extensions.
 
+* All stable features should be checked for design flaws, because we have an opportunity to correct them before 2.0. Still, when in doubt, preserve API compatibility.
+
 * [All features currently marked "experimental"](https://github.com/prawnpdf/prawn/wiki/API-Compatibility-Notes) in Prawn 1.x need to either be stabilized, cut, or extracted before the 2.0 release.
 
 * Do what it takes to commit to [full semantic versioning](http://semver.org/) for 2.0 and onward. This includes the extension API.
