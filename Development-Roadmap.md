@@ -9,5 +9,14 @@ or removed from Prawn entirely before the 2.0 release. (This doesn't imply that 
 
 * PDF::Core should not implement derived functionality or state. For example, PDF::Core should implement `curve` but not `circle`, should implement `draw_text!` but not `text_direction`, etc. Every feature and piece of state in `PDF::Core` should be documented with a reference to a section of the PDF specification... if that doesn't exist, it doesn't belong there!
 
+* Prawn-specific tests found in PDF::Core (if any) should be moved up into Prawn. PDF::Core specific tests (which there are many) in Prawn should be moved into PDF::Core.
 
- 
+* PDF::Core should have at least basic documentation and a clear README for those who want to use it outside of Prawn. (Even if we don't officially support external use at the time Prawn 2.0 is released)
+
+* Prawn's extension API should be comprehensively documented (perhaps even give it its own manual or a top-level section in the main manual) along with YARD docs. A guide and/or reference project should be given for creating extensions.
+
+* All features currently marked "experimental" in Prawn 1.x need to either be stabilized, cut, or extracted before the 2.0 release.
+
+* Do whatever's necessary to commit to [full semantic versioning](http://semver.org/) for 2.0 and onward
+
+* "Creating PDF with Ruby" book completed in time for the 2.0 release (this is for Greg and isn't an absolute blocker, but would be nice!)
