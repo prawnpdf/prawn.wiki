@@ -17,6 +17,6 @@ or removed from Prawn entirely before the 2.0 release. (This doesn't imply that 
 
 * All features currently marked "experimental" in Prawn 1.x need to either be stabilized, cut, or extracted before the 2.0 release.
 
-* Do whatever's necessary to commit to [full semantic versioning](http://semver.org/) for 2.0 and onward
+* Do what it takes to commit to [full semantic versioning](http://semver.org/) for 2.0 and onward. This includes the extension API.
 
 * "Creating PDF with Ruby" book completed in time for the 2.0 release (this is for Greg and isn't an absolute blocker, but would be nice!)
