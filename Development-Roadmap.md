@@ -1,24 +1,8 @@
-We hit our 1.0 release! Hooray! There is a lot to be done with Prawn still, and this page will eventually be replaced with an updated roadmap that will carry us through 2014.
+This roadmap will outline the path to Prawn 2.0. It's a work in progress!
 
-Until then, the history from the old roadmap has been preserved below.
+Things that need to be done:
 
-### History
+* All features with open [confirmed bugs](https://github.com/prawnpdf/prawn/issues?q=is%3Aopen+is%3Aissue+label%3Abug-confirmed) need to either be fixed, gracefully degraded, extracted, 
+or removed from Prawn entirely before the 2.0 release. (This doesn't imply that prawn will be bug free (far from it!), but that we won't go into 2.0 with a backlog of unresolved issues).
 
-* In November 2013, [Gregory Brown](https://github.com/sandal) resumed active maintenance work on Prawn, ending a long period of core team inactivity. This was made possible thanks to funding from Madriska -- a consulting company run by Prawn core team member [Brad Ediger](https://github.com/bradediger).
-
-* Prawn's contribution policies were made significantly more liberal, allowing anyone who gets a pull request accepted to get [commit access as a contributor](https://groups.google.com/forum/#!searchin/prawn-ruby/contributor/prawn-ruby/BKrw67vyEtA/Wsik4nXnQiMJ). A dozen contributors were given access by the end of November.
-
-* On December 15, 2013, [Prawn 0.13.0 was released](https://github.com/prawnpdf/prawn/wiki/CHANGELOG#prawn-0130--20131215). This gem was the first official release of 
-Prawn since August 2011. Work done in the now-defunct 1.0.0.rc1 and 1.0.0.rc2 versions was rolled into the 0.13.0 gem, along with some additional improvements. This release brought Prawn's official gem in sync with our master branch for the first time in over two years.
-
-* Starting with  0.13.0, Gregory has committed to publish feature releases monthly, and bug fixes releases on an as-needed basis until the end of April 2014. Some checklists and release management guidelines will also be written up so that others can assist with cutting Prawn releases in the future.
-
-* 2013-12-23: [Prawn 0.13.1 was released](https://github.com/prawnpdf/prawn/wiki/CHANGELOG#prawn-0131--20131223).
-
-* 2014-01-06: [Prawn 0.13.2 was released](https://github.com/prawnpdf/prawn/wiki/CHANGELOG#prawn-0132--20140106).
-
-* 2014-01-15: [Prawn 0.14.0 was released](https://github.com/prawnpdf/prawn/wiki/CHANGELOG#prawn-0140--20140115).
-
-* 2014-02-16: [Prawn 0.15.0 was released](https://github.com/prawnpdf/prawn/wiki/CHANGELOG#prawn-0150--20140216)
-
-* 2014-03-16: [Prawn 1.0.0 was released](https://github.com/prawnpdf/prawn/wiki/CHANGELOG#prawn-100--20140316)
+ 
