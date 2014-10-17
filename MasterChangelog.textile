@@ -13,3 +13,9 @@ This should improve compatibility across viewers that do not support arbitrarily
 https://github.com/prawnpdf/prawn/pull/782
 
 This patch was added in response to certain PDFs on certain versions of Adobe Reader raising errors when viewed.
+
+h4. Fix text width calculation to prevent unnecessary soft hyphen
+
+(Elaborate here)
+
+https://github.com/prawnpdf/prawn/pull/786
