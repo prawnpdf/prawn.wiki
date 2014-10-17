@@ -19,3 +19,7 @@ h4. Fix text width calculation to prevent unnecessary soft hyphen
 (Elaborate here)
 
 https://github.com/prawnpdf/prawn/pull/786
+
+h4. Fix broken valign for center and bottom
+
+https://github.com/prawnpdf/prawn/pull/788
