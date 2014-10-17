@@ -6,4 +6,8 @@ Keep in mind that no decisions on these changes are final until we actually cut 
 
 h3. To be released in 1.4.0 (merged in master)
 
-Nothing yet!
+* All decimals in PDF output are now rounded to a fixed precision of 4 decimal places (https://github.com/prawnpdf/prawn/pull/782). This should improve compatibility across viewers that do not support arbitrarily long decimal numbers, without effecting practical use at all. (A PDF point is 1/72 inch, so 0.0001 PDF point is a very, very small number).
+
+https://github.com/prawnpdf/prawn/pull/782
+
+This patch was added in response to certain PDFs on certain versions of Adobe Reader raising errors when viewed.
