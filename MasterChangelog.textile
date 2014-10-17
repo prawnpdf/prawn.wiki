@@ -22,4 +22,8 @@ https://github.com/prawnpdf/prawn/pull/786
 
 h4. Fix broken valign for center and bottom
 
+(Elaborate here)
+
+Note that because this has been broken for so long, folks may have assumed the original behavior was intentional. Check your code to see if you've been working around this issue, because if so it may cause breakage.
+
 https://github.com/prawnpdf/prawn/pull/788
