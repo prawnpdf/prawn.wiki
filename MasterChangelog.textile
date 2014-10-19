@@ -28,6 +28,6 @@ Note that because this has been broken for so long, folks may have assumed the o
 
 https://github.com/prawnpdf/prawn/pull/788
 
-h4. Calling `dash(0)` now raises an error instead of generating a corrupt PDF
+h4. Calling @dash(0)@ now raises an error instead of generating a corrupt PDF
 
 https://github.com/prawnpdf/prawn/commit/e65c24411c451918718a8e8cb35631c98ccc5517
