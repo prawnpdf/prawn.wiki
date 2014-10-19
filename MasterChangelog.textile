@@ -27,3 +27,7 @@ h4. Fix broken valign for center and bottom
 Note that because this has been broken for so long, folks may have assumed the original behavior was intentional. Check your code to see if you've been working around this issue, because if so it may cause breakage.
 
 https://github.com/prawnpdf/prawn/pull/788
+
+h4. Calling `dash(0)` now raises an error instead of generating a corrupt PDF
+
+https://github.com/prawnpdf/prawn/commit/e65c24411c451918718a8e8cb35631c98ccc5517
