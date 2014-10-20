@@ -32,6 +32,6 @@ h4. Calling @dash(0)@ now raises an error instead of generating a corrupt PDF
 
 https://github.com/prawnpdf/prawn/commit/e65c24411c451918718a8e8cb35631c98ccc5517
 
-h4. Excess text returned by @text_box@, @formatted_text_box@, etc. is now returned as @UTF-8@ instead of @Windows-1252@. (Not yet merged)
+h4. Excess text returned by text_box(), formatted_text_box(), etc. is now returned as UTF-8 instead of Windows-1252. (Not yet merged)
 
 https://github.com/prawnpdf/prawn/pull/793
