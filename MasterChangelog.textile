@@ -4,7 +4,7 @@ This page contains notes about features and fixes that will be shipped in future
 
 Keep in mind that no decisions on these changes are final until we actually cut a release, but do try out new features and fixes and tell us what you think about them!
 
-h3. To be released in 1.4.0 (merged in master)
+h3. To be released in 2.0.0 (merged in master)
 
 h4. All decimals in PDF output are now rounded to a fixed precision of 4 decimal places 
 
