@@ -38,6 +38,6 @@ https://github.com/prawnpdf/prawn/pull/793
 
 h4. Margins are now restored properly when using go_to_page()
 
-For a detailed discussion of the problem, see "#272":https://github.com/prawnpdf/prawn/issues/272
+For a detailed discussion of the problem, see "#272":https://github.com/prawnpdf/prawn/issues/272.
 
 (Alexander Gitter / Gregory Brown, "#794":https://github.com/prawnpdf/prawn/pull/794)
