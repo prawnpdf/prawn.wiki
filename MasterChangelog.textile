@@ -32,8 +32,31 @@ h4. Calling @dash(0)@ now raises an error instead of generating a corrupt PDF
 
 https://github.com/prawnpdf/prawn/commit/e65c24411c451918718a8e8cb35631c98ccc5517
 
-h4. Excess text returned by text_box(), formatted_text_box(), etc. is now returned as UTF-8 instead of Windows-1252. (Not yet merged)
+h4. Vastly improved handling of encodings for PDF built in (AFM) fonts
 
+* Text for all Prawn methods is now UTF-8-in, UTF-8-out, so the user
+does not need to handle Windows-1252 strings.
+
+* Internally, we're now using Ruby's M17n system to handle the encoding
+into Windows-1252, so text.encoding will come back as Windows-1252
+when `AFM#normalize_encoding` is called, rather than `ASCII-8Bit`
+
+* When using AFM fonts + ASCII only text, no warning will be seen.
+
+* When using AFM fonts + non-ASCII characters that are supported in
+ Windows-1252, users will see a warning about the limited
+internationalization support, along with a recommendation to use a TTF
+ font instead.
+
+* The warning includes instructions on how to disable it (just set
+`Prawn::Font::AFM.hide_m17_warning = true`)
+
+* When using AFM fonts + non-ASCII characters that are NOT supported in
+* WIndows-1252, an exception will be raised rather than replacing w.
+ `_`.
+
+* None of the above will apply to anyone using TTF fonts with sane UTF-8
+support, everything should "just work" for those folks.
 https://github.com/prawnpdf/prawn/pull/793
 
 h4. Margins are now restored properly when using go_to_page()
