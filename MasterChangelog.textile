@@ -57,7 +57,8 @@ internationalization support, along with a recommendation to use a TTF
 
 * None of the above will apply to anyone using TTF fonts with sane UTF-8
 support, everything should "just work" for those folks.
-https://github.com/prawnpdf/prawn/pull/793
+
+(Gregory Brown, "#793":https://github.com/prawnpdf/prawn/pull/793)
 
 h4. Margins are now restored properly when using go_to_page()
 
