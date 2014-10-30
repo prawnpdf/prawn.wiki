@@ -41,3 +41,7 @@ h4. Margins are now restored properly when using go_to_page()
 For a detailed discussion of the problem, see "#272":https://github.com/prawnpdf/prawn/issues/272.
 
 (Alexander Gitter / Gregory Brown, "#794":https://github.com/prawnpdf/prawn/pull/794)
+
+h4. Using :indent_paragraphs now inserts indentation on the right side of the text when using RTL text rendering mode.
+
+(Gregory Brown, "#795":https://github.com/prawnpdf/prawn/pull/795)
