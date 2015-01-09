@@ -6,6 +6,10 @@ Keep in mind that no decisions on these changes are final until we actually cut 
 
 h3. To be released in 2.0.0 (merged in master)
 
+h4. TODO: Describe updates to supported Ruby version (+ MRI 2.2.0, - Ruby 1.9.3, - JRuby 1.7 in 1.9 mode, + JRuby 1.7 (>= 1.7.18) in 2.0 mode)
+
+h4. TODO: Note update to versioning policy, and link to (updated) API Compatibility wiki pages
+
 h4. All decimals in PDF output are now rounded to a fixed precision of 4 decimal places 
 
 This should improve compatibility across viewers that do not support arbitrarily long decimal numbers, without effecting practical use at all. (A PDF point is 1/72 inch, so 0.0001 PDF point is a very, very small number).
