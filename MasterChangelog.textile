@@ -10,6 +10,8 @@ h3. To be released in 2.0.0 (merged in master)
 
 * TODO: Note update to versioning policy, and link to (updated) API Compatibility wiki pages
 
+* TODO: Audit all prawnpdf/* repo commit logs for missing CHANGELOG entries.
+
 h4. All decimals in PDF output are now rounded to a fixed precision of 4 decimal places 
 
 This should improve compatibility across viewers that do not support arbitrarily long decimal numbers, without effecting practical use at all. (A PDF point is 1/72 inch, so 0.0001 PDF point is a very, very small number).
