@@ -74,4 +74,4 @@ For a detailed discussion of the problem, see "#272":https://github.com/prawnpdf
 
 h4. Using :indent_paragraphs now inserts indentation on the right side of the text when using RTL text rendering mode.
 
-(Gregory Brown, "#795":https://github.com/prawnpdf/prawn/pull/795)
+(Gregory Brown, Elad Efrat "#795":https://github.com/prawnpdf/prawn/pull/795, "#815":https://github.com/prawnpdf/prawn/pull/815)
