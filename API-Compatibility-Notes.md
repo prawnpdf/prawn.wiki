@@ -1,4 +1,4 @@
-The versioning policy for Prawn is as follows:
+**The versioning policy for Prawn is as follows:**
 
 * Whenever a documented feature is modified in a backwards-incompatible way, 
 we'll bump our major version number.
