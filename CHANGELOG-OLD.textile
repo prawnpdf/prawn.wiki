@@ -1,3 +1,5 @@
+h1. Pre-1.0 PrawnPDF Changelog
+
 h2. Prawn 0.15.0 -- 2014.02.16
 
 bq. Summarized notes follow, but you can also check out the "complete diff from 0.14.0 to 0.15.0.":https://github.com/prawnpdf/prawn/compare/0.14.0...0.15.0
