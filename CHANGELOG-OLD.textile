@@ -1,4 +1,4 @@
-<title>Pre-1.0 PrawnPDF Changelog</title>
+h1. Pre-1.0 PrawnPDF Changelog
 
 h2. Prawn 0.15.0 -- 2014.02.16
 
