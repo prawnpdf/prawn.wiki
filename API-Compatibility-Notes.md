@@ -12,7 +12,7 @@ documentation, and internal improvements), we'll bump our tiny version number.
 This policy is similar in spirit to [Semantic Versioning](http://semver.org/), 
 and we may end up formally adopting SemVer in the future.
 
-The main caveat is that if a feature is not documented (either in our [API documentation](http://prawnpdf.org/api-docs/) or in the [Prawn manual](http://prawnpdf.org/manual.pdf)), you cannot assume anything about its
+The main caveat is that if a feature is not documented ( either in our [API documentation](http://prawnpdf.org/api-docs/) or in the [Prawn manual](http://prawnpdf.org/manual.pdf) ), you cannot assume anything about its
 intended behavior. Prawn has a lot of cruft left in it due to piecewise
 development over nearly a decade, so the APIs have not been designed as
 much as they have been organically grown.
