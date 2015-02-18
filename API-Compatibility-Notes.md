@@ -1,4 +1,4 @@
-Prawn consists of a mixture of stable, well-supported features and more experimental features that are likely to change over time.
+The versioning policy for Prawn is as follows:
 
 * Whenever a documented feature is modified in a backwards-incompatible way, 
 we'll bump our major version number.
