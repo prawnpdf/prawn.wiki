@@ -1,3 +1,5 @@
+> NOTE: This document is out of date. However, many of the things below remain on the TODO list for future Prawn releases.
+
 This roadmap will outline the path to Prawn 2.0. It's a work in progress!
 
 * All features with open [confirmed bugs](https://github.com/prawnpdf/prawn/issues?q=is%3Aopen+is%3Aissue+label%3Abug-confirmed) need to either be fixed, gracefully degraded, extracted, 
