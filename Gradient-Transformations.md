@@ -23,7 +23,7 @@ end
 
 ```
 
-If you see the following method, you are still using the incorrect gradient transformation inside a transformed block.
+If you see the following output, you are still using the incorrect gradient transformation and need to upgrade.
 
 > Gradients in Prawn 2.x and lower are not correctly positioned when a transformation has been made to the document.   Pass 'apply_transformations: true' to correctly transform the gradient, or see > https://github.com/prawnpdf/prawn/wiki/Gradient-Transformations for more information.
 
