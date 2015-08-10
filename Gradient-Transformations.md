@@ -13,7 +13,7 @@ Prawn::Document.generate("before.pdf") do
   end
 end
 
-# Before
+# After
 Prawn::Document.generate("after.pdf") do
   rotate(45) do
     fill_gradient [50, 100], [150, 200], 'ff0000', '0000ff', apply_transformations: true
