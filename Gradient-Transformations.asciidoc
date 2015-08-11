@@ -1,4 +1,4 @@
-By default, Prawn 2.x and earlier failed to position gradients correctly when created inside a transformation, such as in a `#scale` block. Starting during the 2.x development we added an `apply_transformations: true` option to the `#fill_gradient` and `#stroke_gradient` methods. Setting this value to true will correctly apply all transformations to that gradient, and will be the default behavior starting with Prawn 3, to be released some time in the future.
+By default, Prawn 2.x and earlier failed to position gradients correctly when created inside a transformation, such as in a `#scale` block. During the 2.x development cycle we added an `apply_transformations: true` option to the `#fill_gradient` and `#stroke_gradient` methods. Setting this value to true will correctly apply all transformations to that gradient, and will be the default behavior starting with Prawn 3, to be released some time in the future.
 
 To upgrade your code, just pass the additional option.
 
